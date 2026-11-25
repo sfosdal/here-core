@@ -100,6 +100,10 @@ These live here, not in a city's repo:
   through the Chromium container in `browser/` and pushes one `soldout.json`
   to this repo's `soldout` branch. Every city's build reads that file
   (`SOLDOUT_URL` in `scripts/build.mjs`). A run has a budget in minutes and
-  asks the events longest unasked first. The events lqa-events' own job
-  answers for (Seattle Center's venues and the clubs' away games) are left to
-  it; a city's own file is laid over the shared one in its build.
+  asks the events longest unasked first. A site's own checked venues (city.js
+  `soldOut: 'tm'` / `'ticketweb'`) are looked at 400 days ahead, the rest 30;
+  for the `AWAY_SITES` (lqa and Seattle) it also finds the clubs' away games of
+  the next 45 days, each answer naming every site's own club slug (`for`).
+  It also writes `capacity.json` (the seat-count seed lqa's build reads) on the
+  same branch. It took over from lqa-events' own job in 2026-11; a city's own
+  file (`soldoutUrl`) can still be laid over the shared one in its build.

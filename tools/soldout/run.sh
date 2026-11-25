@@ -8,9 +8,11 @@
 #   tools/soldout/run.sh [--limit N]      NO_PUSH=1 leaves the file uncommitted
 # Log: ~/Library/Logs/here-soldout.log
 #
-# The list is every live site in site/cities.js. The events lqa-events' own job
-# already answers for (scripts/soldout-run.sh there: Seattle Center's venues, and
-# the clubs' away games) are left to it: SKIP_URL is its file.
+# The list is every live site in site/cities.js: its events of the next DAYS days, its
+# own checked venues (city.js soldOut 'tm' / 'ticketweb') FAR_DAYS ahead, and for the
+# AWAY_SITES the clubs' away games (TICKETMASTER_API_KEY from this repo's .env). The
+# seat-count seed (scripts/capacity-seed.mjs, CAPACITY_FEED's events) goes beside it
+# as capacity.json. Both took over from lqa-events' own job (retired 2026-11).
 # About 10 s an event and thousands of events, so a run has a budget
 # (BUDGET_MIN) and asks the events longest unasked first: run after run works
 # round the list. DAYS is how far ahead it looks.
@@ -27,7 +29,10 @@ LOCK=/tmp/here-soldout.lock
 BUDGET_MIN=${BUDGET_MIN:-150}
 DAYS=${DAYS:-30}
 SKIP_SITES=${SKIP_SITES-}                  # hosts to leave out, space-separated
-SKIP_URL=${SKIP_URL-https://raw.githubusercontent.com/sfosdal/lqa-events/main/scripts/data/soldout.json}
+FAR_DAYS=${FAR_DAYS:-400}
+AWAY_SITES=${AWAY_SITES-lqa.seattle.here.events seattle.here.events}
+CAPACITY_FEED=${CAPACITY_FEED-https://lqa.seattle.here.events/events.json}
+SKIP_URL=${SKIP_URL-}                      # a soldout.json whose events are left to another checker
 exec >>"$LOG" 2>&1
 echo "== $(date '+%Y-%m-%d %H:%M:%S') start ($*)"
 if ! mkdir "$LOCK" 2>/dev/null; then echo "another run holds $LOCK — skipped"; exit 0; fi
@@ -54,6 +59,11 @@ SITES=$(node -e '
 ' "$CORE" "$SKIP_SITES") || { echo "site list not read"; exit 1; }
 [[ -n $SITES ]] || { echo "no sites"; exit 1; }
 
+# the seat-count seed first: plain reads of Ticketmaster's seat maps, no browser
+if [[ -n $CAPACITY_FEED ]]; then
+  (cd "$CORE" && CAPACITY_OUT=$RUN/capacity.json FEED=$CAPACITY_FEED node scripts/capacity-seed.mjs) || echo "capacity seed failed"
+fi
+
 if ! "${DOCKER[@]}" info >/dev/null 2>&1; then
   echo "OrbStack not answering — starting it"
   orb start >/dev/null 2>&1
@@ -75,18 +85,18 @@ for i in {1..30}; do curl -sf -m 2 http://127.0.0.1:$PORT/json/version >/dev/nul
 # little past the budget so a hung run never blocks the next fire
 WATCHDOG_SECS=$(( BUDGET_MIN * 60 + 900 ))
 cd "$CORE" || exit 1
-CDP_URL=http://127.0.0.1:$PORT SOLDOUT_FEEDS=$SITES SOLDOUT_OUT=$RUN/soldout.json SOLDOUT_DAYS=$DAYS SOLDOUT_BUDGET_MIN=$BUDGET_MIN SOLDOUT_SKIP_URL=$SKIP_URL \
+CDP_URL=http://127.0.0.1:$PORT SOLDOUT_FEEDS=$SITES SOLDOUT_OUT=$RUN/soldout.json SOLDOUT_DAYS=$DAYS SOLDOUT_FAR_DAYS=$FAR_DAYS SOLDOUT_AWAY_SITES=$AWAY_SITES SOLDOUT_BUDGET_MIN=$BUDGET_MIN SOLDOUT_SKIP_URL=$SKIP_URL \
   node scripts/soldout-check.mjs "$@" & CHECK=$!
 caffeinate -i -w $CHECK &
 ( for ((s = 0; s < WATCHDOG_SECS; s += 30)); do sleep 30; kill -0 $CHECK 2>/dev/null || exit 0; done
   kill $CHECK 2>/dev/null && echo "watchdog: checker still running after ${WATCHDOG_SECS}s — killed" ) &
 wait $CHECK; RC=$?
 "${DOCKER[@]}" rm -f "$NAME" >/dev/null 2>&1
-(( RC == 0 )) || { echo "checker failed (exit $RC) — nothing committed"; exit 1; }
+(( RC == 0 )) || { echo "checker failed (exit $RC) — its answers not committed"; git -C "$RUN" checkout -q -- soldout.json 2>/dev/null; }
 
-if [[ -n "${NO_PUSH:-}" ]]; then echo "NO_PUSH set — not committing"; ls -l "$RUN/soldout.json"; exit 0; fi
+if [[ -n "${NO_PUSH:-}" ]]; then echo "NO_PUSH set — not committing"; ls -l "$RUN/soldout.json" "$RUN/capacity.json"; exit 0; fi
 cd "$RUN" || exit 1
-git add soldout.json
+git add soldout.json; [[ -f capacity.json ]] && git add capacity.json
 if git diff --cached --quiet; then echo "no change"; exit 0; fi
-git -c user.name="Steve Fosdal" -c user.email=steve@fosdal.net commit -q -m "Sold-out status, $(date '+%b %-d %H:%M')" || { echo "commit failed"; exit 1; }
+git -c user.name="Steve Fosdal" -c user.email=steve@fosdal.net commit -q -m "Sold-out status and seat counts, $(date '+%b %-d %H:%M')" || { echo "commit failed"; exit 1; }
 git push -q origin HEAD:soldout && echo "pushed $(git rev-parse --short HEAD)" || echo "push failed — will retry next run"
