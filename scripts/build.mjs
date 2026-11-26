@@ -334,8 +334,8 @@ export async function build(cfg = {}) {
   // when the box office has nothing left. One file for every site (SOLDOUT_URL: here-core's `soldout` branch,
   // written from a Mac by tools/soldout/run.sh, keyed by event id).
   try {
-    // the shared file first, then the city's own on top (its answers win): `soldoutUrl` a URL (Seattle: lqa's file,
-    // for the clubs' away games), or '' for this repo's scripts/data/soldout.json (lqa). A file that cannot be
+    // the shared file first, then the city's own on top (its answers win): `soldoutUrl` a URL, or '' for this
+    // repo's scripts/data/soldout.json. A file that cannot be
     // read says nothing; the other still counts. Never a copy here, which froze on 2026-10-15 and kept calling
     // games sold out (Kraken–Red Wings, 2026-10-20).
     const readUrl = async (url) => {
