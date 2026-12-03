@@ -217,6 +217,13 @@
         var barOnly = {};
         list.forEach(function (e) { barOnly[e.venue] = (barOnly[e.venue] !== false) && e.type === 'bar'; });
         state.venues = Object.keys(vs).filter(function (v) { return !barOnly[v]; }).sort(venueOrder(vs));
+        if (firstView !== null) {
+          var today = todayStr(), soon = {}, untouched = firstView === filterSnap();
+          list.forEach(function (e) { if (e.date >= today) soon[e.venue] = true; });
+          HOME = homeFor(state.venues.filter(function (v) { return soon[v]; }));
+          if (untouched) applyDefaultFilters();
+          firstView = null;
+        }
         var now = new Date();
         state.month = new Date(now.getFullYear(), now.getMonth(), 1);
         // forget saved venues that no longer appear in the feed
@@ -287,7 +294,13 @@
   function bigHere(v) { return v !== CITY.groundsVenue && (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; }
   function parkingVenue(v) { return bigHere(v) && venueArea(v) !== 'town'; }
   function crowdVenue(v) { return bigHere(v) && (CITY.venues[v] || {}).type !== 'expo' && (venueArea(v) !== 'town' || VENUE_CAPACITY[v] >= CROWD_SEATS || !!LQAFilter.VENUE_FESTIVAL[v]); }
-  var HOME = PRESETS.filter(function (p) { return p.key === (CITY.defaultPreset || 'default'); })[0] || PRESETS[0];
+  function presetByKey(k) { return PRESETS.filter(function (p) { return p.key === k; })[0]; }
+  function homeFor(pool) {
+    var h = presetByKey(CITY.defaultPreset || 'crowds') || presetByKey('default');
+    return h.key === 'crowds' && !pool.some(crowdVenue) ? presetByKey('all') : h;
+  }
+  var HOME = homeFor(Object.keys(CITY.venues)), firstView = null;
+  function filterSnap() { return JSON.stringify([state.venueMode, state.badgeMode, state.teamMode, state.capMode, state.holidays, state.soldOnly]); }
   var BIG_VENUES = Object.keys(CITY.venues).filter(function (v) { return (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; });
   var SMALL_COUNT = Object.keys(CITY.venues).length - BIG_VENUES.length;
   function applyPreset(p) { // a preset is X's only — nothing checked
@@ -336,7 +349,7 @@
     });
   }
   function applyDefaultFilters() {
-    if (HOME.key !== 'default') { applyPreset(HOME); return; }
+    if (HOME.key !== 'default') { var so = state.soldOnly, hol = state.holidays; applyPreset(HOME); state.soldOnly = so; state.holidays = state.holidays || hol; return; }
     state.badgeMode = { movie: 'ex' };
     state.venueMode = {}; state.teamMode = {}; state.capMode = {};
     DEFAULT_VENUES_OFF.forEach(function (v) { state.venueMode[v] = 'ex'; });
@@ -594,7 +607,7 @@
   function loadFilters() {
     var raw = null;
     try { raw = localStorage.getItem('lqa-filters'); } catch (e) { /* unreadable storage */ }
-    if (raw == null) { applyDefaultFilters(); return; } // first visit
+    if (raw == null) { applyDefaultFilters(); firstView = filterSnap(); return; } // first visit
     try {
       var s = JSON.parse(raw);
       if (s.v === 4 || s.v === 3 || s.v === 2) {
