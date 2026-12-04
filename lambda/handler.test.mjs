@@ -51,6 +51,8 @@ test('search and the sold-out switch travel too', async () => {
   assert.equal(vevents(res), (res.body.match(/SUMMARY:.*Steelheads/g) || []).length);
   const sold = await call({ site: 'twinpeaks.here.events', so: '1' });
   assert.ok(vevents(sold) < total);
+  const night = await call({ site: 'twinpeaks.here.events', n: '1' });
+  assert.ok(vevents(night) > 0 && vevents(night) < total);
 });
 
 test('a bad host or code is refused; a site that will not answer is a 502', async () => {

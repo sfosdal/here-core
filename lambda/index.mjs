@@ -1,4 +1,4 @@
-// The filtered calendar feed — https://cal.here.events/?site=<host>&f=<code>[&s=<search>][&so=1]
+// The filtered calendar feed — https://cal.here.events/?site=<host>&f=<code>[&s=<search>][&so=1][&n=1]
 //
 // GitHub Pages can only serve the feeds the build wrote, so "Add To My
 // Calendar" offered a ready-made file for four filter shapes and the whole
@@ -67,6 +67,7 @@ export function makeHandler({ fetchText = defaultFetchText, now = () => Date.now
     const mode = F.parseFilterCode(q.f || '0');
     if (!mode) return text(400, 'f: a filter code from the site\'s Copy Filter Link\n');
     mode.soldOnly = q.so === '1';
+    mode.nightOnly = q.n === '1';
     const search = q.s ? F.decodeSearch(q.s).trim() : '';
     const picked = events.filter((e) => F.matchesFilter(e, mode) && F.matchesSearch(e, search));
     const body = ics.buildIcs(picked, new Date(now()), { calname: `${CITY.ics.short} — filtered` });
