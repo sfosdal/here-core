@@ -28,7 +28,7 @@
 //       # SOLDOUT_BUDGET_MIN stops the browser after that many minutes: the events longest unasked go first,
 //       # so run after run works round the whole list, and the rest keep their last answers.
 //       # A site's own checked venues (soldOut 'tm' or 'ticketweb' in its city.js) are looked at SOLDOUT_FAR_DAYS
-//       # ahead (400), and the sites in SOLDOUT_AWAY_SITES (hosts) have their clubs' away games found too
+//       # ahead (90), and the sites in SOLDOUT_AWAY_SITES (hosts) have their clubs' away games found too
 //       # (TICKETMASTER_API_KEY from .env, the site's own city.js and teams.json): what lqa-events' own job did.
 //       # drive a Chrome that is already running with --remote-debugging-port
 //       # (e.g. the Chromium-on-Xvfb container in docker/soldout-browser/)
@@ -49,7 +49,7 @@ import { tmFetch } from './tm-fetch.mjs'; // paced, and a 429, 5xx or dropped co
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FEEDS = (process.env.SOLDOUT_FEEDS || '').split(',').map((s) => s.trim()).filter(Boolean).map((s) => s.replace(/\/?$/, '/')); // feed mode: these sites' live feeds are the list
 const FEED_DAYS = Number(process.env.SOLDOUT_DAYS) || 45;
-const FAR_DAYS = Number(process.env.SOLDOUT_FAR_DAYS) || 400; // a site's own checked venues: months ahead
+const FAR_DAYS = Number(process.env.SOLDOUT_FAR_DAYS) || 90; // a site's own checked venues: three months ahead (400 until 2026-12-04: a round of the list took ~1.4 days)
 const AWAY_SITES = new Set((process.env.SOLDOUT_AWAY_SITES || '').split(/[\s,]+/).filter(Boolean));
 const BUDGET_MS = (Number(process.env.SOLDOUT_BUDGET_MIN) || 0) * 60000;
 const OUT = process.env.SOLDOUT_OUT ? path.resolve(process.env.SOLDOUT_OUT) : path.join(ROOT, 'scripts', 'data', 'soldout.json'); // committed — the build (fetch-events.mjs) stamps it onto the feed
