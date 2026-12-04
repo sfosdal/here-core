@@ -8,6 +8,7 @@ always  site/app.js
 always  site/filter.js
 always  site/qrcode.js
 always  site/cities.js
+always  site/embed.js
 present site/local-map.js
 present scripts/*.mjs
 present scripts/cffi-fetch.py

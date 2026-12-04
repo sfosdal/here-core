@@ -56,11 +56,18 @@ the same 40 rows fixed at 2026-11-05.
 
 `~/Desktop/projects/here-core/sync-shared.sh` runs `tools/sync.py`.
 
-Not shared yet: `index.html`, `faq.html`, `about.html`, `advertise.html` and
-`embed.js`. Cities have their own copies. The ones here are lqa's as of the
-seed: only `index.html` is reworded for Twin Peaks, while `about.html`,
-`advertise.html` and `embed.js` still say Lower Queen Anne. Templating their
-shared parts is a later step.
+`embed.js` is shared (since 2026-12-04): it reads the site from its own
+address, so the widget's default box is `#<first name of the host>-events`
+(`#seattle-events`, `#lqa-events`, `#curling-events`); an older snippet whose
+box has another id (Omaha's and Lincoln's `#nebraska-events`) still fills the
+box written just before the script. It carries both the `evt-ev-` and the old
+`lqa-ev-` classes, so either stylesheet applies.
+
+Not shared yet: `index.html`, `faq.html`, `about.html` and `advertise.html`.
+Cities have their own copies. The ones here are lqa's as of the seed: only
+`index.html` is reworded for Twin Peaks, while `about.html` and
+`advertise.html` still say Lower Queen Anne. Templating their shared parts is
+a later step.
 
 ## Jobs that serve every site
 
