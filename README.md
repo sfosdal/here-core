@@ -34,6 +34,21 @@ To see the page in a browser:
 `node demo/make-events.mjs --fixture` rewrites `lambda/fixture-events.json`,
 the same 40 rows fixed at 2026-11-05.
 
+## No comments in what a site serves
+
+`scripts/strip-comments.mjs` is the last build step before a site's files are
+uploaded to Pages, in every city and on the map:
+
+    node scripts/strip-comments.mjs site
+
+It removes every HTML, SVG, CSS and JavaScript comment under the folder,
+inline `<script>` and `<style>` blocks included, and keeps only a leading
+licence notice (the vendored QR code library's MIT notice) and `/*!` blocks.
+It reads each file with a small tokenizer (strings, template literals and
+regular expressions are left alone), and the step fails the build if a
+comment is left or a file cannot be read, so a page with comments is never
+published. Its tests are in `scripts/strip-comments.test.mjs`.
+
 ## Copying the shared files into cities
 
     tools/sync.py [--check] <city repo> ...
