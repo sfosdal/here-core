@@ -1,7 +1,852 @@
 {
- "generated": "2026-12-12T19:11:17.842Z",
+ "generated": "2026-12-13T01:47:18.734Z",
  "_": "scripts/soldout-check.mjs (a local run — Ticketmaster inventory as a real Chrome sees it, TicketWeb pages (TW… keys, the Crocodile) by plain fetch; committed by scripts/soldout-run.sh). status: available = box-office tickets on sale; soldout = only resale left; none = the inventory call and the page both showed nothing (not treated as sold out); presale = public sale not started; unknown = the page gave no answer; a none/unknown run keeps the last real answer, its own checked time, note says so.",
  "events": {
+  "TW15057053": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 29.55,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "earlier - a dance party that happens earlier",
+   "date": "2027-01-12",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:07:27.044Z"
+  },
+  "TW15057813": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 40.69,
+   "note": "2 of 2 ticket types on sale, availability H, no count",
+   "name": "The Carole King & James Taylor Story",
+   "date": "2027-01-12",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:07:28.959Z"
+  },
+  "TW15057823": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 40.69,
+   "note": "2 of 2 ticket types on sale, availability H, no count",
+   "name": "The Carole King & James Taylor Story",
+   "date": "2027-01-12",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:07:30.934Z"
+  },
+  "TW14001614": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 51.46,
+   "note": "2 of 2 ticket types on sale, availability L/H, no count",
+   "name": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-18",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:07:32.881Z"
+  },
+  "TW14288574": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 33.7,
+   "note": "2 of 3 ticket types on sale, availability H/M, no count",
+   "name": "Delvon Lamarr Organ Trio, David Zollo & the Body Electric",
+   "date": "2026-12-18",
+   "venue": "Reggies",
+   "checked": "2026-12-13T00:07:34.927Z"
+  },
+  "TW14300064": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32.55,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Desperado (The Nation's Premier Eagles Tribute), Fleetwood Max",
+   "date": "2027-01-02",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:07:36.875Z"
+  },
+  "TW14394344": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 25.21,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Jerry Joseph & The Jackmormons with Lordymama",
+   "date": "2027-01-02",
+   "venue": "Star Theater",
+   "checked": "2026-12-13T00:07:38.857Z"
+  },
+  "TW14420614": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 15.47,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Pilot Seat, Lawn Darts, Silversmith",
+   "date": "2027-01-02",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:07:40.867Z"
+  },
+  "TW14437424": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 0,
+   "note": "4 of 4 ticket types on sale, availability H, no count",
+   "name": "Dance The Decades",
+   "date": "2027-01-02",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:07:42.758Z"
+  },
+  "TW15083333": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 16.21,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Candy Cigarette / Nothing of Consequence / Fakeout",
+   "date": "2027-01-02",
+   "venue": "Shank Hall",
+   "checked": "2026-12-13T00:07:44.655Z"
+  },
+  "TW14382754": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "note": "page says Sold Out",
+   "name": "Steel Pulse - Reggae Against Racism Tour",
+   "date": "2026-12-30",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:07:46.468Z"
+  },
+  "TW14958343": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 74.04,
+   "note": "2 of 2 ticket types on sale, availability L/M, no count",
+   "name": "WAR",
+   "date": "2026-12-30",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:07:48.651Z"
+  },
+  "TW14958353": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 74.04,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "WAR",
+   "date": "2026-12-30",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:07:50.741Z"
+  },
+  "TW14001574": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 51.46,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-18",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:07:53.158Z"
+  },
+  "TW14320454": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 41,
+   "note": "2 of 8 ticket types on sale, availability M, no count",
+   "name": "Dogs In A Pile presented by Thalia Hall and Deep Cut",
+   "date": "2026-12-18",
+   "venue": "Thalia Hall",
+   "checked": "2026-12-13T00:07:55.202Z"
+  },
+  "TW15084413": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 15.1,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Dyke NYE 2027",
+   "date": "2026-12-31",
+   "venue": "WOW Hall",
+   "checked": "2026-12-13T00:07:57.148Z"
+  },
+  "TW15085803": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 31.39,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Mother NYE Drag Extravaganza starring Raja!",
+   "date": "2026-12-31",
+   "venue": "Star Theater",
+   "checked": "2026-12-13T00:07:59.094Z"
+  },
+  "TW14890173": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 38.3,
+   "note": "1 of 2 ticket types on sale, availability M, no count",
+   "name": "Patrick Warburton - Patrick Warburton is still Catholic w/ Talon Warburton",
+   "date": "2027-01-03",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:08:01.013Z"
+  },
+  "TW14386994": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 51.46,
+   "note": "3 of 3 ticket types on sale, availability H/M, no count",
+   "name": "Jon B.",
+   "date": "2027-01-03",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:02.990Z"
+  },
+  "TW14387004": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 51.46,
+   "note": "3 of 3 ticket types on sale, availability H, no count",
+   "name": "Jon B.",
+   "date": "2027-01-03",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:05.078Z"
+  },
+  "TW14428444": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 8.73,
+   "note": "2 of 2 ticket types on sale, availability H, no count",
+   "name": "Raised By TV Presents: Mario Kart 64 Tourney",
+   "date": "2027-01-03",
+   "venue": "Clock-Out Lounge",
+   "checked": "2026-12-13T00:08:07.082Z"
+  },
+  "TW14360854": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 31.55,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Yob",
+   "date": "2026-12-18",
+   "venue": "WOW Hall",
+   "checked": "2026-12-13T00:08:08.949Z"
+  },
+  "TW14262924": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "note": "page says Sold Out",
+   "name": "Gin Blossoms, Honeygirl",
+   "date": "2026-12-19",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:08:10.948Z"
+  },
+  "TW14373104": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 14.95,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Mishell",
+   "date": "2026-12-19",
+   "venue": "Club Vinyl",
+   "checked": "2026-12-13T00:08:12.908Z"
+  },
+  "TW14881863": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 40.69,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Chico Bean",
+   "date": "2026-12-19",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:14.826Z"
+  },
+  "TW15062983": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 11.76,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "MOVE: Where Faith Finds Its Rhythm",
+   "date": "2026-12-16",
+   "venue": "WOW Hall",
+   "checked": "2026-12-13T00:08:16.777Z"
+  },
+  "TW14342244": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 18.8,
+   "note": "23 of 23 ticket types on sale, availability H, no count",
+   "name": "Nancarrow, Brawley, Matt Axton & Badmoon",
+   "date": "2026-12-21",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:08:18.713Z"
+  },
+  "TW14364624": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Liza Treyger",
+   "date": "2026-12-21",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:20.727Z"
+  },
+  "TW14438894": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 11.82,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Raised By TV Events Presents: all ages The Office Trivia Night",
+   "date": "2026-12-21",
+   "venue": "Clock-Out Lounge",
+   "checked": "2026-12-13T00:08:22.589Z"
+  },
+  "TW15014513": {
+   "status": "unknown",
+   "note": "not a TicketWeb event page",
+   "name": "Tractor Square Dance! Gabe Morehouse and Friends w/ Alex Douglass calling",
+   "date": "2026-12-21",
+   "venue": "Tractor Tavern",
+   "checked": "2026-12-13T00:08:24.897Z"
+  },
+  "TW14215624": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 30.37,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "The Sleighriders",
+   "date": "2026-12-21",
+   "venue": "Shank Hall",
+   "checked": "2026-12-13T00:08:26.845Z"
+  },
+  "TW14881873": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 40.69,
+   "note": "2 of 2 ticket types on sale, availability M/H, no count",
+   "name": "Chico Bean",
+   "date": "2026-12-19",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:28.791Z"
+  },
+  "TW14363094": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 20.87,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "The Handsome Devilz Holiday Tribute Show: a Tribute To the Cure, the S",
+   "date": "2026-12-19",
+   "venue": "Reggies",
+   "checked": "2026-12-13T00:08:30.739Z"
+  },
+  "TW15000693": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 27.3,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Easy Wind - A Jerry Christmas",
+   "date": "2026-12-27",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:08:32.686Z"
+  },
+  "TW15071493": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability H, no count",
+   "name": "Red Nova & Friends",
+   "date": "2027-01-05",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:34.663Z"
+  },
+  "TW14386214": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 39.96,
+   "note": "2 of 8 ticket types on sale, availability M, no count",
+   "name": "Pivot Gang x Saba - John Walt Day + 10 years of Bucket List Celebration",
+   "date": "2026-12-19",
+   "venue": "Thalia Hall",
+   "checked": "2026-12-13T00:08:36.402Z"
+  },
+  "TW14305304": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 19.3,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Southbound - Allman Bros tribute",
+   "date": "2026-12-19",
+   "venue": "Shank Hall",
+   "checked": "2026-12-13T00:08:38.565Z"
+  },
+  "TW15073273": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 20,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Torture, Draped In Black, Traumatization, Phyxation, Soaked In Torment",
+   "date": "2026-12-20",
+   "venue": "Reggies",
+   "checked": "2026-12-13T00:08:40.468Z"
+  },
+  "TW14176764": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Eric Bellinger",
+   "date": "2026-12-27",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:42.417Z"
+  },
+  "TW14002404": {
+   "status": "unknown",
+   "note": "page says Protected",
+   "name": "Flammable",
+   "date": "2026-12-27",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:08:44.560Z"
+  },
+  "TW14300534": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 30.55,
+   "note": "1 of 2 ticket types on sale, availability M, no count",
+   "name": "Never Die Young - The James Taylor and Carole King Holiday Show",
+   "date": "2026-12-22",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:08:46.529Z"
+  },
+  "TW14265074": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 60.8,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Buckethead",
+   "date": "2026-12-22",
+   "venue": "Music Box",
+   "checked": "2026-12-13T00:08:49.857Z"
+  },
+  "TW14383124": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 46.08,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Chrisette Michele",
+   "date": "2026-12-22",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:51.939Z"
+  },
+  "TW14383134": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 46.08,
+   "note": "2 of 2 ticket types on sale, availability H, no count",
+   "name": "Chrisette Michele",
+   "date": "2026-12-22",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:08:53.737Z"
+  },
+  "TW14414984": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 19.31,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Home For The Holidays VI",
+   "date": "2026-12-22",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:08:55.744Z"
+  },
+  "TW14437984": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 20.03,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Clock-Out Lounge Presents: Collide-O-Scope Xmess 2026",
+   "date": "2026-12-23",
+   "venue": "Clock-Out Lounge",
+   "checked": "2026-12-13T00:08:57.665Z"
+  },
+  "TW15068903": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.95,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "UNIIQU3",
+   "date": "2026-12-19",
+   "venue": "Club Vinyl",
+   "checked": "2026-12-13T00:08:59.658Z"
+  },
+  "TW14221484": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32.55,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Jimmy's Buffet: A Pirate Looks at 80 Birthday Bash w/ Toga Party Band",
+   "date": "2026-12-26",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:09:01.713Z"
+  },
+  "TW14176754": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Eric Bellinger",
+   "date": "2026-12-26",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:09:03.712Z"
+  },
+  "TW14993403": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 33.7,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Holiday of Horror 2026 Edition",
+   "date": "2026-12-26",
+   "venue": "Reggies",
+   "checked": "2026-12-13T00:09:05.593Z"
+  },
+  "TW15056573": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 19.31,
+   "note": "2 of 3 ticket types on sale, availability M/H, no count",
+   "name": "Soul Food",
+   "date": "2026-12-26",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:09:07.603Z"
+  },
+  "TW14416244": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 15.94,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Ceremony Presents: 80's and Beyond Dance Party w/ DJ Evan Blackstone ",
+   "date": "2026-12-26",
+   "venue": "Clock-Out Lounge",
+   "checked": "2026-12-13T00:09:09.558Z"
+  },
+  "TW15101583": {
+   "status": "unknown",
+   "note": "page says Protected",
+   "name": "We are closing early tonight",
+   "date": "2026-12-31",
+   "venue": "Clock-Out Lounge",
+   "checked": "2026-12-13T00:09:11.424Z"
+  },
+  "TW15103093": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 0,
+   "note": "3 of 3 ticket types on sale, availability H, no count",
+   "name": "Candi Pop! (Christmas Party!)",
+   "date": "2027-01-01",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:09:13.598Z"
+  },
+  "TW14409314": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 33.05,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Earlybirds Club - Dance Party",
+   "date": "2027-01-09",
+   "venue": "Music Box",
+   "checked": "2026-12-13T00:09:15.588Z"
+  },
+  "TW14359964": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 44.3,
+   "note": "2 of 2 ticket types on sale, availability L/H, no count",
+   "name": "The English Beat, Smoke & Mirrors Sound System",
+   "date": "2027-01-09",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:09:17.585Z"
+  },
+  "TW14367284": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 27.75,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Ned Ledoux",
+   "date": "2027-01-09",
+   "venue": "Grizzly Rose",
+   "checked": "2026-12-13T00:09:19.579Z"
+  },
+  "TW15021893": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Long Beach Dub Allstars",
+   "date": "2027-01-09",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:09:21.512Z"
+  },
+  "TW15021903": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability M, no count",
+   "name": "Long Beach Dub Allstars",
+   "date": "2027-01-09",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:09:23.474Z"
+  },
+  "TW14421214": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "note": "page says Sold Out",
+   "name": "*Sold Out* Earlybirds Club",
+   "date": "2027-01-09",
+   "venue": "Thalia Hall",
+   "checked": "2026-12-13T00:09:25.250Z"
+  },
+  "TW15102953": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 20.87,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Damaged Justice, Pale Grey Sky, Ruin",
+   "date": "2027-01-09",
+   "venue": "Reggies",
+   "checked": "2026-12-13T00:09:27.146Z"
+  },
+  "TW14375934": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 17.16,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Metal 4 Meals",
+   "date": "2027-01-09",
+   "venue": "WOW Hall",
+   "checked": "2026-12-13T00:09:29.098Z"
+  },
+  "TW14419734": {
+   "status": "unknown",
+   "note": "not a TicketWeb event page",
+   "name": "School of Rock - The Beatles",
+   "date": "2027-01-09",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:09:31.410Z"
+  },
+  "TW14419744": {
+   "status": "unknown",
+   "note": "not a TicketWeb event page",
+   "name": "School of Rock - Metallica vs Megadeath",
+   "date": "2027-01-09",
+   "venue": "Chop Suey",
+   "checked": "2026-12-13T00:09:33.453Z"
+  },
+  "TW14378194": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 46.08,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "DIO Rules: Tribute to Rainbow, Sabbath and Dio",
+   "date": "2027-01-09",
+   "venue": "Shank Hall",
+   "checked": "2026-12-13T00:09:35.459Z"
+  },
+  "TW14243844": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.96,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "No Can Do A Tribute To The Music Of Daryl Hall & John Oates",
+   "date": "2026-12-26",
+   "venue": "Shank Hall",
+   "checked": "2026-12-13T00:09:37.391Z"
+  },
+  "TW14411804": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 0,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Tuesdays With Kev- Gremlins (free movie night)",
+   "date": "2026-12-22",
+   "venue": "Clock-Out Lounge",
+   "checked": "2026-12-13T00:09:39.274Z"
+  },
+  "TW14335094": {
+   "status": "unknown",
+   "note": "not a TicketWeb event page",
+   "name": "Magic Theater Presents: Eyes Wide Shut",
+   "date": "2026-12-22",
+   "venue": "Tractor Tavern",
+   "checked": "2026-12-13T00:09:41.761Z"
+  },
+  "TW14221404": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 29.55,
+   "note": "2 of 2 ticket types on sale, availability M/H, no count",
+   "name": "Abbey Road Christmas Show",
+   "date": "2026-12-23",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:09:43.735Z"
+  },
+  "TW14345674": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 56.85,
+   "note": "3 of 3 ticket types on sale, availability M/H, no count",
+   "name": "The Magical Mystery Show!",
+   "date": "2026-12-23",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:09:45.764Z"
+  },
+  "TW14448634": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.28,
+   "note": "2 of 2 ticket types on sale, availability H/M, no count",
+   "name": "David Yamasaki & Friends 'A Christmas Wish'",
+   "date": "2026-12-28",
+   "venue": "Blue Note Hawaii",
+   "checked": "2026-12-13T00:09:47.743Z"
+  },
+  "TW15071593": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.95,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Madam X",
+   "date": "2026-12-26",
+   "venue": "Club Vinyl",
+   "checked": "2026-12-13T00:09:49.584Z"
+  },
+  "TW15056353": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.95,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Time Machine 80s, 90s, 2000s",
+   "date": "2026-12-31",
+   "venue": "Club Vinyl",
+   "checked": "2026-12-13T00:09:51.477Z"
+  },
+  "TW14351694": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 17.8,
+   "note": "2 of 2 ticket types on sale, availability H, no count",
+   "name": "New Year's Day: The After Party Dance Party Happy Hour",
+   "date": "2027-01-01",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:09:53.480Z"
+  },
+  "TW15084203": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.95,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Simon Doty",
+   "date": "2027-01-02",
+   "venue": "Club Vinyl",
+   "checked": "2026-12-13T00:09:55.387Z"
+  },
+  "TW14366524": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 27.3,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "No Duh, Fooz Fighters",
+   "date": "2027-01-01",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:09:57.262Z"
+  },
+  "TW14439214": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.95,
+   "note": "1 of 1 ticket type on sale, availability H, no count",
+   "name": "Emorfik & Brandon",
+   "date": "2027-01-01",
+   "venue": "Club Vinyl",
+   "checked": "2026-12-13T00:09:59.125Z"
+  },
+  "TW14291754": {
+   "status": "unknown",
+   "note": "HTTP 401",
+   "name": "2026 ONEUS World Tour: Full Moon",
+   "date": "2026-12-18",
+   "venue": "Center Stage",
+   "checked": "2026-12-13T00:10:01.222Z"
+  },
+  "TW14391924": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32.55,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Atomic Groove Happy Hour (2-day Ticket)",
+   "date": "2026-12-31",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:10:03.103Z"
+  },
   "TW14369984": {
    "status": "available",
    "primary": null,
@@ -11,7 +856,7 @@
    "name": "The Floozies - NYE! w/ Kaipora & Bray Radbury",
    "date": "2026-12-31",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:13:58.390Z"
+   "checked": "2026-12-13T00:10:05.152Z"
   },
   "TW14391904": {
    "status": "available",
@@ -22,7 +867,7 @@
    "name": "Atomic Groove's Special Edition Thursday New Year's Eve Bash Dance Party Happy Hour",
    "date": "2026-12-31",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:14:00.325Z"
+   "checked": "2026-12-13T00:10:07.098Z"
   },
   "TW15035993": {
    "status": "unknown",
@@ -30,7 +875,7 @@
    "name": "Tribal Seeds, Dubbest, Eureka Sound",
    "date": "2026-12-31",
    "venue": "The Sound",
-   "checked": "2026-12-12T17:14:03.384Z"
+   "checked": "2026-12-13T00:10:09.359Z"
   },
   "TW14958363": {
    "status": "available",
@@ -41,7 +886,7 @@
    "name": "WAR",
    "date": "2026-12-31",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:05.433Z"
+   "checked": "2026-12-13T00:10:11.305Z"
   },
   "TW14958373": {
    "status": "available",
@@ -52,7 +897,7 @@
    "name": "WAR",
    "date": "2026-12-31",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:07.436Z"
+   "checked": "2026-12-13T00:10:13.151Z"
   },
   "TW14407594": {
    "status": "available",
@@ -63,7 +908,7 @@
    "name": "House Calls 'In the Round' with Paul Woolford AKA. Special Request",
    "date": "2026-12-31",
    "venue": "Thalia Hall",
-   "checked": "2026-12-12T17:14:09.696Z"
+   "checked": "2026-12-13T00:10:14.981Z"
   },
   "TW15049843": {
    "status": "available",
@@ -74,7 +919,7 @@
    "name": "Full Strength",
    "date": "2027-01-08",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:14:11.563Z"
+   "checked": "2026-12-13T00:10:16.902Z"
   },
   "TW14221594": {
    "status": "available",
@@ -85,7 +930,7 @@
    "name": "Trouble Man - Marvin Gaye Tribute, Kogee Soul Presents: The Sounds of Philly Soul",
    "date": "2027-01-08",
    "venue": "Music Box",
-   "checked": "2026-12-12T17:14:13.466Z"
+   "checked": "2026-12-13T00:10:18.871Z"
   },
   "TW14359954": {
    "status": "available",
@@ -96,7 +941,7 @@
    "name": "The English Beat, The Amalgamated",
    "date": "2027-01-08",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:14:15.384Z"
+   "checked": "2026-12-13T00:10:20.841Z"
   },
   "TW14356294": {
    "status": "available",
@@ -107,7 +952,7 @@
    "name": "Josh Weathers Band",
    "date": "2027-01-08",
    "venue": "Grizzly Rose",
-   "checked": "2026-12-12T17:14:17.313Z"
+   "checked": "2026-12-13T00:10:22.772Z"
   },
   "TW14452164": {
    "status": "available",
@@ -118,7 +963,7 @@
    "name": "A-TRAK",
    "date": "2027-01-08",
    "venue": "Club Vinyl",
-   "checked": "2026-12-12T17:14:19.174Z"
+   "checked": "2026-12-13T00:10:24.710Z"
   },
   "TW14452174": {
    "status": "available",
@@ -129,7 +974,7 @@
    "name": "Gene Farris",
    "date": "2027-01-08",
    "venue": "Club Vinyl",
-   "checked": "2026-12-12T17:14:21.072Z"
+   "checked": "2026-12-13T00:10:26.612Z"
   },
   "TW14224174": {
    "status": "available",
@@ -140,7 +985,7 @@
    "name": "Ashley Gavin",
    "date": "2027-01-08",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:23.003Z"
+   "checked": "2026-12-13T00:10:28.577Z"
   },
   "TW14224184": {
    "status": "available",
@@ -151,7 +996,7 @@
    "name": "Ashley Gavin",
    "date": "2027-01-08",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:25.155Z"
+   "checked": "2026-12-13T00:10:30.542Z"
   },
   "TW14451374": {
    "status": "available",
@@ -162,7 +1007,7 @@
    "name": "Fromthe108: 108 Day Live!",
    "date": "2027-01-08",
    "venue": "Reggies",
-   "checked": "2026-12-12T17:14:27.026Z"
+   "checked": "2026-12-13T00:10:32.593Z"
   },
   "TW15064703": {
    "status": "available",
@@ -173,7 +1018,7 @@
    "name": "Kawaii Rave",
    "date": "2027-01-08",
    "venue": "WOW Hall",
-   "checked": "2026-12-12T17:14:28.774Z"
+   "checked": "2026-12-13T00:10:34.490Z"
   },
   "TW15072003": {
    "status": "available",
@@ -184,7 +1029,7 @@
    "name": "Sorry For Party Rocking (2010 - 2015 Pop & EDM Bangers All Night Long)",
    "date": "2027-01-08",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:14:30.903Z"
+   "checked": "2026-12-13T00:10:36.372Z"
   },
   "TW15060933": {
    "status": "available",
@@ -195,7 +1040,7 @@
    "name": "Pat McDonald and John Sieger",
    "date": "2027-01-08",
    "venue": "Shank Hall",
-   "checked": "2026-12-12T17:14:32.788Z"
+   "checked": "2026-12-13T00:10:38.258Z"
   },
   "TW14420794": {
    "status": "available",
@@ -206,40 +1051,7 @@
    "name": "Rewind: 2000s NYE Rave",
    "date": "2026-12-31",
    "venue": "Knitting Factory",
-   "checked": "2026-12-12T17:14:34.730Z"
-  },
-  "TW14319604": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": " Tsu Nami",
-   "date": "2026-12-12",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T17:14:36.589Z"
-  },
-  "TW14373054": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Alex Wann",
-   "date": "2026-12-12",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T17:14:38.474Z"
-  },
-  "TW14301374": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 46.08,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Mo Amer",
-   "date": "2026-12-12",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:40.634Z"
+   "checked": "2026-12-13T00:10:40.189Z"
   },
   "TW15000833": {
    "status": "available",
@@ -250,7 +1062,7 @@
    "name": "The Steely Damned 2 - Holiday Show",
    "date": "2026-12-28",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:14:42.558Z"
+   "checked": "2026-12-13T00:10:42.328Z"
   },
   "TW15014523": {
    "status": "unknown",
@@ -258,7 +1070,7 @@
    "name": "Tractor Square Dance! Old Time Music Union w/ Tony Mates calling",
    "date": "2026-12-28",
    "venue": "Tractor Tavern",
-   "checked": "2026-12-12T17:14:44.789Z"
+   "checked": "2026-12-13T00:10:44.771Z"
   },
   "TW14382744": {
    "status": "soldout",
@@ -268,7 +1080,7 @@
    "name": "Steel Pulse - Reggae Against Racism Tour",
    "date": "2026-12-29",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:14:46.762Z"
+   "checked": "2026-12-13T00:10:46.646Z"
   },
   "TW14312764": {
    "status": "available",
@@ -279,7 +1091,7 @@
    "name": "The Twins Dueling Pianos Show - Sleighing the Holidays",
    "date": "2026-12-29",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:48.616Z"
+   "checked": "2026-12-13T00:10:48.541Z"
   },
   "TW14411834": {
    "status": "available",
@@ -290,59 +1102,7 @@
    "name": "Tuesdays With Kev- Lost in Translation (free movie night)",
    "date": "2026-12-29",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:14:50.482Z"
-  },
-  "TW14301384": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 46.08,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Mo Amer",
-   "date": "2026-12-12",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:14:52.467Z"
-  },
-  "TW14392024": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 0,
-   "note": "kept from 2026-12-10: this run none (page says Off Sale)",
-   "name": "Intonation Student Showcase",
-   "date": "2026-12-12",
-   "venue": "Thalia Hall",
-   "checked": "2026-12-10T16:40:43.844Z",
-   "tried": "2026-12-12T17:14:54.415Z"
-  },
-  "TW14942453": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "note": "page says Sold Out",
-   "name": "*Sold Out* Clock-Out Lounge Presents: Heathen Axe (John Dwyer of Osees) W/ Special Guest Idol Ko Si & DJ Erik Xeroid",
-   "date": "2026-12-12",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:14:56.240Z"
-  },
-  "TW14335124": {
-   "status": "unknown",
-   "note": "not a TicketWeb event page",
-   "name": "Sold Out! Artist Home Presents: Dead Pioneers w/ P.E.S.T., Vic Bondi and His Issues",
-   "date": "2026-12-12",
-   "venue": "Tractor Tavern",
-   "checked": "2026-12-12T17:14:58.379Z"
-  },
-  "TW14429254": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 0,
-   "note": "3 of 5 ticket types on sale, availability M/H, no count",
-   "name": "Nocturne: A Big Gay Dance Party!",
-   "date": "2026-12-12",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:00.160Z"
+   "checked": "2026-12-13T00:10:50.493Z"
   },
   "TW14451844": {
    "status": "available",
@@ -353,7 +1113,7 @@
    "name": "Clock-Out Lounge Presents: Blue Xmas with hostess Betty Wetter (PG 13+ matinee)",
    "date": "2026-12-13",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:15:02.119Z"
+   "checked": "2026-12-13T00:10:52.462Z"
   },
   "TW14300984": {
    "status": "unknown",
@@ -361,7 +1121,7 @@
    "name": "Mason Jennings w/ Larsen Gardens",
    "date": "2026-12-13",
    "venue": "Tractor Tavern",
-   "checked": "2026-12-12T17:15:04.675Z"
+   "checked": "2026-12-13T00:10:54.905Z"
   },
   "TW15014413": {
    "status": "unknown",
@@ -369,7 +1129,7 @@
    "name": "Tractor Presents: Genevieve Artadi ft. Louis Cole & Chiquita Magic",
    "date": "2026-12-13",
    "venue": "Tractor Tavern",
-   "checked": "2026-12-12T17:15:08.423Z"
+   "checked": "2026-12-13T00:10:59.699Z"
   },
   "TW14002624": {
    "status": "unknown",
@@ -377,7 +1137,7 @@
    "name": "Flammable",
    "date": "2026-12-13",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:10.298Z"
+   "checked": "2026-12-13T00:11:01.672Z"
   },
   "TW14947003": {
    "status": "available",
@@ -388,7 +1148,7 @@
    "name": "Clock-Out Lounge Presents: Collide-O-Scope Xmess 2026 Edition!",
    "date": "2026-12-14",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:15:12.168Z"
+   "checked": "2026-12-13T00:11:03.721Z"
   },
   "TW14375814": {
    "status": "available",
@@ -399,7 +1159,7 @@
    "name": "Raised By TV Events Presents: all ages Christmas Films Trilogy Trivia Night",
    "date": "2026-12-15",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:15:14.130Z"
+   "checked": "2026-12-13T00:11:05.618Z"
   },
   "TW14087354": {
    "status": "unknown",
@@ -407,7 +1167,7 @@
    "name": "Scrambler Jam!",
    "date": "2026-12-15",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:15.977Z"
+   "checked": "2026-12-13T00:11:07.616Z"
   },
   "TW14415234": {
    "status": "available",
@@ -418,7 +1178,7 @@
    "name": "Mikey Flores, The Prince On, Happy Feather, Rose Winter",
    "date": "2026-12-16",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:17.876Z"
+   "checked": "2026-12-13T00:11:09.515Z"
   },
   "TW14909473": {
    "status": "available",
@@ -429,7 +1189,7 @@
    "name": "Alistair Ogden, Jenna Nobs",
    "date": "2026-12-17",
    "venue": "Rabbit Box",
-   "checked": "2026-12-12T17:15:19.761Z"
+   "checked": "2026-12-13T00:11:11.618Z"
   },
   "TW14408404": {
    "status": "available",
@@ -440,7 +1200,7 @@
    "name": "Bupp! Gameshow Night!",
    "date": "2026-12-17",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:21.596Z"
+   "checked": "2026-12-13T00:11:13.559Z"
   },
   "TW14434744": {
    "status": "available",
@@ -451,7 +1211,7 @@
    "name": "Ruby Mimosa Presents: BurlesKaraoke",
    "date": "2026-12-17",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:15:23.481Z"
+   "checked": "2026-12-13T00:11:15.468Z"
   },
   "TW14354084": {
    "status": "soldout",
@@ -461,7 +1221,7 @@
    "name": "*Sold Out* Clock-Out Lounge Presents: Blue Xmas with hostess Betty Wetter",
    "date": "2026-12-18",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:15:25.375Z"
+   "checked": "2026-12-13T00:11:17.441Z"
   },
   "TW14440804": {
    "status": "available",
@@ -472,7 +1232,7 @@
    "name": "Trans Music Showcase",
    "date": "2026-12-19",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:27.242Z"
+   "checked": "2026-12-13T00:11:19.364Z"
   },
   "TW14452374": {
    "status": "available",
@@ -483,7 +1243,7 @@
    "name": "Party Girl - A Night Of Party Girl Anthems",
    "date": "2026-12-19",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:29.100Z"
+   "checked": "2026-12-13T00:11:21.441Z"
   },
   "TW15053603": {
    "status": "available",
@@ -494,7 +1254,7 @@
    "name": "Dyego - Holiday Show and Toy Drive w/ BluNites and The Sols",
    "date": "2026-12-20",
    "venue": "Music Box",
-   "checked": "2026-12-12T17:15:31.190Z"
+   "checked": "2026-12-13T00:11:23.494Z"
   },
   "TW14291494": {
    "status": "soldout",
@@ -504,7 +1264,7 @@
    "name": "Daring Greatly and Friends w/ Patch & Maggi",
    "date": "2026-12-20",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:15:33.435Z"
+   "checked": "2026-12-13T00:11:25.538Z"
   },
   "TW14881883": {
    "status": "available",
@@ -515,7 +1275,7 @@
    "name": "Chico Bean",
    "date": "2026-12-20",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:15:35.327Z"
+   "checked": "2026-12-13T00:11:27.539Z"
   },
   "TW14881893": {
    "status": "available",
@@ -526,7 +1286,7 @@
    "name": "Chico Bean",
    "date": "2026-12-20",
    "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T17:15:37.177Z"
+   "checked": "2026-12-13T00:11:29.530Z"
   },
   "TW15024723": {
    "status": "available",
@@ -537,7 +1297,7 @@
    "name": "Mariachi Herencia De México - A Mariachi Christmas",
    "date": "2026-12-20",
    "venue": "Thalia Hall",
-   "checked": "2026-12-12T17:15:38.932Z"
+   "checked": "2026-12-13T00:11:31.476Z"
   },
   "TW14354104": {
    "status": "soldout",
@@ -547,7 +1307,7 @@
    "name": "*Sold Out* Clock-Out Lounge Presents: Blue Xmas with hostess Betty Wetter (free PG-13 matinee w/ rsvp)",
    "date": "2026-12-20",
    "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T17:15:40.846Z"
+   "checked": "2026-12-13T00:11:33.420Z"
   },
   "TW14002324": {
    "status": "unknown",
@@ -555,7 +1315,7 @@
    "name": "Flammable",
    "date": "2026-12-20",
    "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:42.758Z"
+   "checked": "2026-12-13T00:11:35.581Z"
   },
   "TW15093003": {
    "status": "available",
@@ -566,7 +1326,7 @@
    "name": "For The Fosters Fest with John Gourley of Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2Ndson, Wayne Grey, & more",
    "date": "2026-12-19",
    "venue": "Star Theater",
-   "checked": "2026-12-12T17:15:44.999Z"
+   "checked": "2026-12-13T00:11:37.542Z"
   },
   "TW15060463": {
    "status": "available",
@@ -577,7 +1337,1603 @@
    "name": "Bug Guts, Calamity, Dan Gindling, Joel Rafael, JT Moring Cohort, Lindsay White, Lisa Sanders & Brown Sugar, Mark Montijo with Lenny Bole, Peggy Watson & David Beldock, Shawn Rohlf, James Lee Stanley, Claudia Russell",
    "date": "2027-01-06",
    "venue": "Belly Up",
-   "checked": "2026-12-12T17:15:46.980Z"
+   "checked": "2026-12-13T00:11:39.578Z"
+  },
+  "TW14907153": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32.55,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "The Bobby Lees, MUTTLEE, Doc Hammer",
+   "date": "2026-12-13",
+   "venue": "Belly Up",
+   "checked": "2026-12-13T00:11:42.492Z"
+  },
+  "3A00658ADAA3ED18": {
+   "status": "available",
+   "primary": 294,
+   "resale": 0,
+   "fromPrimary": 61.5,
+   "fromResale": null,
+   "name": "Gary Clark Jr. w/ Kydd Jones",
+   "date": "2026-12-13",
+   "venue": "Antone's",
+   "checked": "2026-12-13T00:11:49.020Z"
+  },
+  "0A0064F6E2BCC307": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 416.25,
+   "note": "2 box-office listed on the page, no count",
+   "name": "Beth Hart",
+   "date": "2027-01-12",
+   "venue": "Balboa Theatre",
+   "checked": "2026-12-13T00:12:09.236Z"
+  },
+  "1E00652384085474": {
+   "status": "available",
+   "primary": 1999,
+   "resale": 0,
+   "fromPrimary": 0,
+   "fromResale": null,
+   "name": "Grounds Admission - Free Day - Tue. Jan. 12",
+   "date": "2027-01-12",
+   "venue": "National Western Complex",
+   "checked": "2026-12-13T00:12:11.806Z"
+  },
+  "1E00651C905E69CC": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 56,
+   "note": "40 box-office listed on the page, no count",
+   "name": "PBR Bull Riding - Tue. Jan. 12 7pm",
+   "date": "2027-01-12",
+   "venue": "Denver Coliseum",
+   "checked": "2026-12-13T00:12:31.997Z"
+  },
+  "0D006563CE337EE1": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 35.65,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Lovb Miami vs. Lovb Nebraska",
+   "date": "2027-01-12",
+   "venue": "Watsco Center",
+   "checked": "2026-12-13T00:12:52.243Z"
+  },
+  "0D00650C8E5C3AA3": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 22,
+   "note": "40 resale listed on the page",
+   "name": "Miami Heat vs. Brooklyn Nets",
+   "date": "2027-01-12",
+   "venue": "Kaseya Center",
+   "checked": "2026-12-13T00:13:12.465Z"
+  },
+  "040064F08FB475BF": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Chicago Blackhawks vs. Utah Mammoth",
+   "date": "2027-01-12",
+   "venue": "United Center",
+   "checked": "2026-12-13T00:13:32.497Z"
+  },
+  "0700656BB408750E": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Maybe Happy Ending (Chicago)",
+   "date": "2027-01-12",
+   "venue": "Nederlander Theatre",
+   "checked": "2026-12-13T00:13:52.568Z"
+  },
+  "1700656CE7226DAA": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 39.11,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Can't Get Next To You: A Temptations And Motown Experience",
+   "date": "2027-01-12",
+   "venue": "South Point Showroom",
+   "checked": "2026-12-13T00:14:12.721Z"
+  },
+  "0F0065049D1E8F58": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Portland Trail Blazers vs. Orlando Magic",
+   "date": "2027-01-12",
+   "venue": "Moda Center",
+   "checked": "2026-12-13T00:14:32.812Z"
+  },
+  "07006528E2346C9A": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 65.59,
+   "note": "2 resale listed on the page",
+   "name": "Buena Vista Social Club (Touring)",
+   "date": "2027-01-12",
+   "venue": "Fox Cities P.A.C.",
+   "checked": "2026-12-13T00:14:53.027Z"
+  },
+  "07006507EB3BDC47": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 20,
+   "note": "13 resale listed on the page",
+   "name": "Milwaukee Bucks vs. Denver Nuggets",
+   "date": "2027-01-12",
+   "venue": "Fiserv Forum",
+   "checked": "2026-12-13T00:15:13.059Z"
+  },
+  "0700655492262B7F": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Uncharted Conversations - Brian Skerry: Ocean Soul",
+   "date": "2027-01-12",
+   "venue": "Wilson Theater at Vogel Hall",
+   "checked": "2026-12-13T00:15:33.232Z"
+  },
+  "020064F091369B53": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 30,
+   "note": "40 resale listed on the page",
+   "name": "New Jersey Devils vs. Seattle Kraken",
+   "date": "2027-01-26",
+   "venue": "Prudential Center",
+   "club": "kraken",
+   "away": true,
+   "for": [
+    {
+     "site": "lqa.seattle.here.events",
+     "club": "kraken"
+    },
+    {
+     "site": "seattle.here.events",
+     "club": "kraken"
+    }
+   ],
+   "checked": "2026-12-13T00:15:53.400Z"
+  },
+  "0F0064C4A020A1E8": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 98.4,
+   "note": "40 resale listed on the page",
+   "name": "Seattle Kraken vs. Edmonton Oilers",
+   "date": "2027-03-13",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-12-13T00:16:13.476Z"
+  },
+  "0B006562AF373E16": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 35.78,
+   "note": "1 resale listed on the page",
+   "name": "Whos Bad - The Ultimate Michael Jackson Experience",
+   "date": "2027-01-08",
+   "venue": "The Magnolia",
+   "checked": "2026-12-13T00:16:33.706Z"
+  },
+  "0A0065728C0C33A4": {
+   "status": "available",
+   "primary": 90,
+   "resale": 0,
+   "fromPrimary": 25,
+   "fromResale": null,
+   "name": "Jeff Shaw",
+   "date": "2027-01-08",
+   "venue": "Pechanga Resort Casino",
+   "checked": "2026-12-13T00:16:36.058Z"
+  },
+  "0A0065507D7C3DB7": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Love In The Club (18+ w/ ID)",
+   "date": "2027-01-08",
+   "venue": "Voodoo Room",
+   "checked": "2026-12-13T00:16:56.263Z"
+  },
+  "0A0065728C1033A9": {
+   "status": "available",
+   "primary": 90,
+   "resale": 0,
+   "fromPrimary": 25,
+   "fromResale": null,
+   "name": "Jeff Shaw",
+   "date": "2027-01-08",
+   "venue": "Pechanga Resort Casino",
+   "checked": "2026-12-13T00:16:58.877Z"
+  },
+  "1E006583F4E8CF3F": {
+   "status": "available",
+   "primary": 433,
+   "resale": 0,
+   "fromPrimary": 20,
+   "fromResale": null,
+   "name": "Ve'ondre Mitchell",
+   "date": "2027-01-08",
+   "venue": "Marquis Theater",
+   "checked": "2026-12-13T00:17:00.696Z"
+  },
+  "1E00656C9C4D459B": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 65.05,
+   "note": "40 box-office listed on the page, no count",
+   "name": "David Spade: I Got A Feel For It",
+   "date": "2027-01-08",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-13T00:17:20.917Z"
+  },
+  "0D0064BCDFA4E92E": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Denny Love: Show Love Tour",
+   "date": "2027-01-08",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:17:41.030Z"
+  },
+  "0D00652FA17C741F": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 94.85,
+   "note": "36 box-office listed on the page, no count",
+   "name": "Tim Allen",
+   "date": "2027-01-08",
+   "venue": "Hard Rock Live",
+   "checked": "2026-12-13T00:18:01.038Z"
+  },
+  "0E00655BE3DDDA2F": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Poison the Well",
+   "date": "2027-01-08",
+   "venue": "The Masquerade",
+   "checked": "2026-12-13T00:18:21.053Z"
+  },
+  "0E00657924F63DA8": {
+   "status": "available",
+   "primary": 248,
+   "resale": 0,
+   "fromPrimary": 15,
+   "fromResale": null,
+   "name": "First One Dies & Derailer",
+   "date": "2027-01-08",
+   "venue": "The Masquerade",
+   "checked": "2026-12-13T00:18:23.394Z"
+  },
+  "0E0064C3DA6525CB": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 21,
+   "note": "4 resale listed on the page",
+   "name": "Atlanta Gladiators vs. South Carolina Stingrays",
+   "date": "2027-01-08",
+   "venue": "Gas South Arena",
+   "checked": "2026-12-13T00:18:43.415Z"
+  },
+  "0E006557EB9F4B67": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 14.2,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Lovb Atlanta v Lovb Minnesota",
+   "date": "2027-01-08",
+   "venue": "Gateway Center Arena",
+   "checked": "2026-12-13T00:19:03.461Z"
+  },
+  "0A0065060BDE7958": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "The Sounds of Ravel & Rosalia with Carolina Rial",
+   "date": "2027-01-08",
+   "venue": "Blaisdell Concert Hall",
+   "checked": "2026-12-13T00:19:23.533Z"
+  },
+  "0400652FC9F7DF88": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 52,
+   "note": "1 box-office listed on the page, no count",
+   "name": "Led Zeppelin 2 - 2 Day Ticket",
+   "date": "2027-01-08",
+   "venue": "House of Blues",
+   "checked": "2026-12-13T00:19:43.693Z"
+  },
+  "0400652FC910DD2F": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32.75,
+   "note": "1 box-office listed on the page, no count",
+   "name": "Led Zeppelin 2: Celebrating 50 Years of the 1977 North American Tour",
+   "date": "2027-01-08",
+   "venue": "House of Blues",
+   "checked": "2026-12-13T00:20:03.899Z"
+  },
+  "070065749A8D41D9": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Marcello Hernández",
+   "date": "2027-01-08",
+   "venue": "The Chicago Theatre",
+   "checked": "2026-12-13T00:20:23.923Z"
+  },
+  "0700656BB3EA74E7": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Maybe Happy Ending (Chicago)",
+   "date": "2027-01-08",
+   "venue": "Nederlander Theatre",
+   "checked": "2026-12-13T00:20:43.957Z"
+  },
+  "070065749A9541E4": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Marcello Hernández",
+   "date": "2027-01-08",
+   "venue": "The Chicago Theatre",
+   "checked": "2026-12-13T00:21:04.172Z"
+  },
+  "06006555F8333932": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 16.05,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Mizzou to the Lou Quad",
+   "date": "2027-01-08",
+   "venue": "Family Arena",
+   "checked": "2026-12-13T00:21:24.367Z"
+  },
+  "060064EECD5B18D4": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 64.2,
+   "note": "16 box-office listed on the page, no count",
+   "name": "St. Louis Blues vs. Ottawa Senators",
+   "date": "2027-01-08",
+   "venue": "Enterprise Center",
+   "checked": "2026-12-13T00:21:44.563Z"
+  },
+  "06006554CFE2CC56": {
+   "status": "available",
+   "primary": 537,
+   "resale": 0,
+   "fromPrimary": 35,
+   "fromResale": null,
+   "name": "Voodoo Talking Heads 2 Day GA Pass",
+   "date": "2027-01-08",
+   "venue": "The Pageant",
+   "checked": "2026-12-13T00:21:46.512Z"
+  },
+  "06006554CCC9C8C8": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 26.8,
+   "note": "11 box-office listed on the page, no count",
+   "name": "Sean Canan's Voodoo Players: Voodoo Talking Heads - Stop Making Sense",
+   "date": "2027-01-08",
+   "venue": "The Pageant",
+   "checked": "2026-12-13T00:22:06.535Z"
+  },
+  "06006563C5E9AFD4": {
+   "status": "available",
+   "primary": 21,
+   "resale": 0,
+   "fromPrimary": 15,
+   "fromResale": null,
+   "name": "Kawaii Rave",
+   "date": "2027-01-08",
+   "venue": "Delmar Hall",
+   "checked": "2026-12-13T00:22:09.983Z"
+  },
+  "0600651B7B012CAD": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 40.23,
+   "note": "23 box-office listed on the page, no count",
+   "name": "Omaha Hockey v Arizona State",
+   "date": "2027-01-08",
+   "venue": "Baxter Arena",
+   "checked": "2026-12-13T00:22:30.235Z"
+  },
+  "1700656AF3C38A5B": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 48.28,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Donny Edwards: The Next Best Thing to The King",
+   "date": "2027-01-08",
+   "venue": "South Point Showroom",
+   "checked": "2026-12-13T00:22:50.364Z"
+  },
+  "170064F4CBD9D986": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 172.95,
+   "note": "37 box-office listed on the page, no count",
+   "name": "Lionel Richie - King of Hearts",
+   "date": "2027-01-08",
+   "venue": "Encore Theater",
+   "checked": "2026-12-13T00:23:10.388Z"
+  },
+  "17006542EDDFB8F3": {
+   "status": "available",
+   "primary": 430,
+   "resale": 0,
+   "fromPrimary": 243.5,
+   "fromResale": null,
+   "name": "Eagles Live at Sphere",
+   "date": "2027-01-08",
+   "venue": "Sphere",
+   "checked": "2026-12-13T00:23:12.034Z"
+  },
+  "3A00651C908C8197": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Austin Spurs vs Coachella Valley Lakers",
+   "date": "2027-01-08",
+   "venue": "H-E-B Center",
+   "checked": "2026-12-13T00:23:32.172Z"
+  },
+  "3A0064FBE21DF89B": {
+   "status": "available",
+   "primary": 384,
+   "resale": 0,
+   "fromPrimary": 19.5,
+   "fromResale": null,
+   "name": "Rob Baird Birthday Bash",
+   "date": "2027-01-08",
+   "venue": "Antone's",
+   "checked": "2026-12-13T00:23:33.906Z"
+  },
+  "0F006536C7C0AD80": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 35.6,
+   "note": "9 box-office listed on the page, no count",
+   "name": "Ana Popovic",
+   "date": "2027-01-08",
+   "venue": "APEX Everett",
+   "checked": "2026-12-13T00:23:54.030Z"
+  },
+  "0F006548B80C8907": {
+   "status": "available",
+   "primary": 619,
+   "resale": 6,
+   "fromPrimary": 28,
+   "fromResale": 81,
+   "name": "Dogs In A Pile",
+   "date": "2027-01-08",
+   "venue": "Neptune Theatre",
+   "checked": "2026-12-13T00:23:56.621Z"
+  },
+  "0700651C9DE32EC7": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 24.4,
+   "note": "35 box-office listed on the page, no count",
+   "name": "Wisconsin Herd vs. Greensboro Swarm",
+   "date": "2027-01-08",
+   "venue": "Oshkosh Arena",
+   "checked": "2026-12-13T00:24:16.854Z"
+  },
+  "0700651CAF0F3F0E": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Jacobz X Trouble & The Band Of Angels",
+   "date": "2027-01-08",
+   "venue": "Fox Cities P.A.C.",
+   "checked": "2026-12-13T00:24:37.043Z"
+  },
+  "07006522EE346DCC": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 110.6,
+   "note": "1 box-office listed on the page, no count",
+   "name": "2-Day GA Pass: Joey's Song Presents The Freezing Man Festival",
+   "date": "2027-01-08",
+   "venue": "The Sylvee",
+   "checked": "2026-12-13T00:24:57.253Z"
+  },
+  "07006522E33965CD": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 74,
+   "note": "2 box-office listed on the page, no count",
+   "name": "Joey's Song Presents The Freezing Man Festival",
+   "date": "2027-01-08",
+   "venue": "The Sylvee",
+   "checked": "2026-12-13T00:25:17.466Z"
+  },
+  "0700654FCB8E82E2": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 26,
+   "note": "1 box-office listed on the page, no count",
+   "name": "WI Folk Fest 2027",
+   "date": "2027-01-08",
+   "venue": "Majestic Theatre",
+   "checked": "2026-12-13T00:25:37.684Z"
+  },
+  "07006570BD1C3D75": {
+   "status": "available",
+   "primary": 384,
+   "resale": 0,
+   "fromPrimary": 20,
+   "fromResale": null,
+   "name": "WI Country Fest 2027",
+   "date": "2027-01-08",
+   "venue": "High Noon Saloon",
+   "checked": "2026-12-13T00:25:40.484Z"
+  },
+  "0700655598DB68DB": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.05,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Milwaukee Wave vs. St. Louis Ambush",
+   "date": "2027-01-08",
+   "venue": "UW–Milwaukee Panther Arena",
+   "checked": "2026-12-13T00:26:00.591Z"
+  },
+  "0700651BB3C430F9": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 71.55,
+   "note": "7 resale listed on the page",
+   "name": "Buena Vista Social Club (Touring)",
+   "date": "2027-01-08",
+   "venue": "Uihlein Hall",
+   "checked": "2026-12-13T00:26:20.733Z"
+  },
+  "070065579A6C4FB5": {
+   "status": "available",
+   "primary": 30,
+   "resale": 0,
+   "fromPrimary": 20,
+   "fromResale": null,
+   "name": "Broadway Bites - Pre Show Dining",
+   "date": "2027-01-08",
+   "venue": "Uihlein Hall",
+   "checked": "2026-12-13T00:26:22.481Z"
+  },
+  "170062F0FD786391": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Barry Manilow",
+   "date": "2026-12-18",
+   "venue": "Westgate International Theater",
+   "checked": "2026-12-13T00:26:42.681Z"
+  },
+  "39006497FB68E7DC": {
+   "status": "available",
+   "primary": 494,
+   "resale": 256,
+   "fromPrimary": 130,
+   "fromResale": 215,
+   "name": "Jeezy: The Legend of The Snowman",
+   "date": "2026-12-18",
+   "venue": "PH Live",
+   "checked": "2026-12-13T00:26:44.676Z"
+  },
+  "17006513D3C949FD": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 72.2,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Dita Von Teese",
+   "date": "2026-12-18",
+   "venue": "Voltaire",
+   "checked": "2026-12-13T00:27:04.832Z"
+  },
+  "0F0064FB991E73A3": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 40.78,
+   "note": "2 resale listed on the page",
+   "name": "Portland Winterhawks vs Tri-City Americans",
+   "date": "2026-12-18",
+   "venue": "Veterans Memorial Coliseum",
+   "checked": "2026-12-13T00:27:25.030Z"
+  },
+  "3A006513D7FA266A": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 37.15,
+   "note": "29 box-office listed on the page, no count",
+   "name": "Texas Stars vs Chicago Wolves",
+   "date": "2026-12-18",
+   "venue": "H-E-B Center",
+   "checked": "2026-12-13T00:27:45.276Z"
+  },
+  "3A00655101205CA8": {
+   "status": "available",
+   "primary": 335,
+   "resale": 0,
+   "fromPrimary": 18.5,
+   "fromResale": null,
+   "name": "Antone's R&B Christmas: LaLa Brooks (The Crystals), Willie Buck & More",
+   "date": "2026-12-18",
+   "venue": "Antone's",
+   "checked": "2026-12-13T00:27:46.898Z"
+  },
+  "0F0064F6A4E6B43B": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 33.13,
+   "note": "7 box-office listed on the page, no count",
+   "name": "Everett Silvertips vs. Prince George Cougars",
+   "date": "2026-12-18",
+   "venue": "Angel of the Winds Arena",
+   "checked": "2026-12-13T00:28:06.903Z"
+  },
+  "0F00647AE238CEB8": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 37.35,
+   "note": "19 box-office listed on the page, no count",
+   "name": "Dusty Slay: The Neighborhood Guy",
+   "date": "2026-12-18",
+   "venue": "Moore Theatre",
+   "checked": "2026-12-13T00:28:27.056Z"
+  },
+  "0F006529AA9B94AD": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 53.6,
+   "note": "26 box-office listed on the page, no count",
+   "name": "Jingle All The Gay!",
+   "date": "2026-12-18",
+   "venue": "Neptune Theatre",
+   "checked": "2026-12-13T00:28:47.201Z"
+  },
+  "1E0064C10D35DD02": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 27.85,
+   "note": "1 box-office listed on the page, no count",
+   "name": "Hell's Belles - Highway to Hell's Belles",
+   "date": "2026-12-18",
+   "venue": "Knitting Factory",
+   "checked": "2026-12-13T00:29:07.303Z"
+  },
+  "0700651BBD39384E": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 50.09,
+   "note": "5 resale listed on the page",
+   "name": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-18",
+   "venue": "Fox Cities P.A.C.",
+   "checked": "2026-12-13T00:29:27.529Z"
+  },
+  "060064FE44976DAB": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Home Free: Coming Home For The Holidays",
+   "date": "2026-12-18",
+   "venue": "Treasure Island Resort & Casino",
+   "checked": "2026-12-13T00:29:47.730Z"
+  },
+  "070065559910698D": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 34.05,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Milwaukee Wave vs. St. Louis Ambush",
+   "date": "2026-12-18",
+   "venue": "UW–Milwaukee Panther Arena",
+   "checked": "2026-12-13T00:30:07.962Z"
+  },
+  "07006507EAECDB99": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 21.35,
+   "note": "2 box-office listed on the page, no count",
+   "name": "Milwaukee Bucks vs. Phoenix Suns",
+   "date": "2026-12-18",
+   "venue": "Fiserv Forum",
+   "checked": "2026-12-13T00:30:28.090Z"
+  },
+  "070064D7DB3A7190": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-18",
+   "venue": "Uihlein Hall",
+   "checked": "2026-12-13T00:30:48.192Z"
+  },
+  "0B00651FD9078753": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "The Nutcracker - San Diego's Favorite Holiday Tradition",
+   "date": "2026-12-19",
+   "venue": "The Magnolia",
+   "checked": "2026-12-13T00:31:08.317Z"
+  },
+  "0A0064B6BEAEA3C4": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "venue": "San Diego Civic Theatre",
+   "checked": "2026-12-13T00:31:28.563Z"
+  },
+  "0A006529A30B7BE2": {
+   "status": "available",
+   "primary": 12542,
+   "resale": 0,
+   "fromPrimary": 0,
+   "fromResale": null,
+   "name": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-19",
+   "venue": "Petco Park",
+   "checked": "2026-12-13T00:31:30.746Z"
+  },
+  "0B00651FD902874D": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 71.55,
+   "note": "1 resale listed on the page",
+   "name": "The Nutcracker - San Diego's Favorite Holiday Tradition",
+   "date": "2026-12-19",
+   "venue": "The Magnolia",
+   "checked": "2026-12-13T00:31:50.767Z"
+  },
+  "0A006549E091C54A": {
+   "status": "available",
+   "primary": 69,
+   "resale": 0,
+   "fromPrimary": 25,
+   "fromResale": null,
+   "name": "Shang Forbes",
+   "date": "2026-12-19",
+   "venue": "Pechanga Resort Casino",
+   "checked": "2026-12-13T00:31:53.368Z"
+  },
+  "0A0064B6BEAAA3BC": {
+   "status": "unknown",
+   "note": "no answer in 90 s",
+   "name": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "venue": "San Diego Civic Theatre",
+   "checked": "2026-12-13T00:42:01.735Z"
+  },
+  "0A0064D7C0A97CF4": {
+   "status": "unknown",
+   "note": "no answer in 90 s",
+   "name": "An Irish Christmas",
+   "date": "2026-12-19",
+   "venue": "Balboa Theatre",
+   "checked": "2026-12-13T00:45:40.511Z"
+  },
+  "0A0065410E3DD88C": {
+   "status": "available",
+   "primary": 309,
+   "resale": 3,
+   "fromPrimary": 18.75,
+   "fromResale": 30,
+   "name": "Faetooth & Glixen",
+   "date": "2026-12-19",
+   "venue": "SOMA",
+   "checked": "2026-12-13T00:45:43.898Z"
+  },
+  "0A0064C49E4767BD": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 89.44,
+   "note": "2 box-office listed on the page, no count",
+   "name": "nimino: keep me awake tour w/ Massane",
+   "date": "2026-12-19",
+   "venue": "The Sound",
+   "checked": "2026-12-13T00:46:04.066Z"
+  },
+  "0A00655DD78A7C4A": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Freestyle x Gigi De Lana",
+   "date": "2026-12-19",
+   "venue": "Pechanga Resort Casino",
+   "checked": "2026-12-13T00:46:24.243Z"
+  },
+  "0A00655E933C4B3A": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Punchis! Punchis! Banda Rave (18+ w/ID)",
+   "date": "2026-12-19",
+   "venue": "House of Blues",
+   "checked": "2026-12-13T00:46:44.408Z"
+  },
+  "0A006549E095C555": {
+   "status": "available",
+   "primary": 75,
+   "resale": 0,
+   "fromPrimary": 25,
+   "fromResale": null,
+   "name": "Shang Forbes",
+   "date": "2026-12-19",
+   "venue": "Pechanga Resort Casino",
+   "checked": "2026-12-13T00:46:46.405Z"
+  },
+  "1E00652BB3A497CE": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 105.9,
+   "note": "kept from 2026-12-03: this run unknown (no inventory call)",
+   "name": "Tech N9ne",
+   "date": "2026-12-19",
+   "venue": "The Fillmore Auditorium",
+   "checked": "2026-12-03T01:01:08.510Z",
+   "tried": "2026-12-13T00:47:06.444Z"
+  },
+  "1E00650BB758B823": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 67.1,
+   "note": "34 box-office listed on the page, no count",
+   "name": "Denver Nuggets v Los Angeles Lakers",
+   "date": "2026-12-19",
+   "venue": "Ball Arena",
+   "checked": "2026-12-13T00:47:26.622Z"
+  },
+  "1E006522C53DC4E9": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 39.99,
+   "note": "1 box-office listed on the page, no count",
+   "name": "Breathe Carolina",
+   "date": "2026-12-19",
+   "venue": "Summit Music Hall",
+   "checked": "2026-12-13T00:47:46.775Z"
+  },
+  "1E0064BE1B8317F3": {
+   "status": "available",
+   "primary": 244,
+   "resale": 0,
+   "fromPrimary": 10,
+   "fromResale": null,
+   "name": "Drag the River",
+   "date": "2026-12-19",
+   "venue": "Marquis Theater",
+   "checked": "2026-12-13T00:47:49.375Z"
+  },
+  "1E006503AD4BA898": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 5,
+   "note": "80 box-office listed on the page, no count",
+   "name": "Face Vocal Band presents Christmas! Christmas!! Christmas!!!",
+   "date": "2026-12-19",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-13T00:48:09.543Z"
+  },
+  "1E006548C4DAAD0A": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 28.9,
+   "note": "19 box-office listed on the page, no count",
+   "name": "iZCALLi w/ El Jaguar de La Muerte",
+   "date": "2026-12-19",
+   "venue": "Ophelia's Electric Soapbox",
+   "checked": "2026-12-13T00:48:29.701Z"
+  },
+  "0D006437B45CCD06": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 91.45,
+   "note": "39 box-office listed on the page, no count",
+   "name": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-19",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:48:49.841Z"
+  },
+  "0D00651BD7BAADCD": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 61,
+   "note": "39 box-office listed on the page, no count",
+   "name": "Death Becomes Her (Touring)",
+   "date": "2026-12-19",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:49:09.996Z"
+  },
+  "0D006437B461CD13": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 96.76,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-19",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:49:30.244Z"
+  },
+  "0D006556DE1EB82D": {
+   "status": "available",
+   "primary": 891,
+   "resale": 1,
+   "fromPrimary": 11.25,
+   "fromResale": 18,
+   "name": "Emo Christmas",
+   "date": "2026-12-19",
+   "venue": "Revolution Live",
+   "checked": "2026-12-13T00:49:32.442Z"
+  },
+  "0D0064BCAAC719A6": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 38.3,
+   "note": "40 box-office listed on the page, no count",
+   "name": "David Bisbal - Tour Eternos 2026",
+   "date": "2026-12-19",
+   "venue": "James L. Knight Center",
+   "checked": "2026-12-13T00:49:52.574Z"
+  },
+  "0D00651BD7BEADD7": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 61,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Death Becomes Her (Touring)",
+   "date": "2026-12-19",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:50:12.606Z"
+  },
+  "0A00650CB198BC04": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 55.92,
+   "note": "40 resale listed on the page",
+   "name": "The Onion Holiday Bowl:  Arizona Vs Duke",
+   "date": "2026-12-28",
+   "venue": "Snapdragon Stadium",
+   "checked": "2026-12-13T00:50:32.663Z"
+  },
+  "1E0065542A52A975": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 69.99,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Magic Ultimates",
+   "date": "2026-12-28",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-13T00:50:52.846Z"
+  },
+  "1E00650BB75FB840": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 67.1,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Denver Nuggets v Minnesota Timberwolves",
+   "date": "2026-12-28",
+   "venue": "Ball Arena",
+   "checked": "2026-12-13T00:51:13.016Z"
+  },
+  "0D0064D7E142E693": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 51.92,
+   "note": "40 box-office listed on the page, no count",
+   "name": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-28",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:51:33.139Z"
+  },
+  "0D0065376D4C2A26": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 5.75,
+   "note": "1 box-office listed on the page, no count",
+   "name": "Miami Hurricanes Women's Basketball vs. Bethune-Cookman Wildcats",
+   "date": "2026-12-28",
+   "venue": "Watsco Center",
+   "checked": "2026-12-13T00:51:53.305Z"
+  },
+  "0D0064D7E148E6A2": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 51.92,
+   "note": "40 box-office listed on the page, no count",
+   "name": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-28",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:52:13.446Z"
+  },
+  "0D006532A1F78D5A": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 325.65,
+   "note": "21 box-office listed on the page, no count",
+   "name": "Maroon 5",
+   "date": "2026-12-28",
+   "venue": "Hard Rock Live",
+   "checked": "2026-12-13T00:52:33.697Z"
+  },
+  "3A00654C1BEE8A08": {
+   "status": "available",
+   "primary": 238,
+   "resale": 0,
+   "fromPrimary": 86.5,
+   "fromResale": null,
+   "name": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
+   "date": "2026-12-28",
+   "venue": "Antone's",
+   "checked": "2026-12-13T00:52:35.365Z"
+  },
+  "0F006537D0BEC861": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Lucy Darling Of The Holidays",
+   "date": "2026-12-28",
+   "venue": "Neptune Theatre",
+   "checked": "2026-12-13T00:52:55.441Z"
+  },
+  "07006572A42840B4": {
+   "status": "available",
+   "primary": 4996,
+   "resale": 0,
+   "fromPrimary": 18,
+   "fromResale": null,
+   "name": "UW-Oshkosh BSN Winter Classic",
+   "date": "2026-12-28",
+   "venue": "Oshkosh Arena",
+   "checked": "2026-12-13T00:52:57.821Z"
+  },
+  "07006515F8A6E148": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 27.96,
+   "note": "2 resale listed on the page",
+   "name": "Milwaukee Admirals vs. Rockford IceHogs",
+   "date": "2026-12-28",
+   "venue": "UW–Milwaukee Panther Arena",
+   "checked": "2026-12-13T00:53:18.034Z"
+  },
+  "070064F4A0BC256D": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-28",
+   "venue": "Wilson Theater at Vogel Hall",
+   "checked": "2026-12-13T00:53:38.211Z"
+  },
+  "0A006553C98DA0B0": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 11.8,
+   "note": "2 box-office listed on the page, no count",
+   "name": "San Diego State Aztecs Women's Basketball vs Point Loma",
+   "date": "2026-12-29",
+   "venue": "Viejas Arena",
+   "checked": "2026-12-13T00:53:58.324Z"
+  },
+  "0A0064DE7B123C3D": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Elf the Musical (Touring)",
+   "date": "2026-12-29",
+   "venue": "San Diego Civic Theatre",
+   "checked": "2026-12-13T00:54:18.480Z"
+  },
+  "0A0064DBD6C4B032": {
+   "status": "presale",
+   "note": "page says not on sale yet",
+   "name": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-29",
+   "venue": "Balboa Theatre",
+   "checked": "2026-12-13T00:54:38.637Z"
+  },
+  "1E0064EEB2F09F7E": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 113.55,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Colorado Avalanche v St. Louis Blues",
+   "date": "2026-12-29",
+   "venue": "Ball Arena",
+   "checked": "2026-12-13T00:54:58.763Z"
+  },
+  "1E0065542D65AABA": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 69.99,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Magic Ultimates",
+   "date": "2026-12-29",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-13T00:55:18.968Z"
+  },
+  "0D00654DCBF79DE4": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 88.23,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Christmas Family Ball",
+   "date": "2026-12-29",
+   "venue": "Broward Center",
+   "checked": "2026-12-13T00:55:39.143Z"
+  },
+  "0D0065478FBE4A2A": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 11.5,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Miami Hurricanes Men's Basketball vs. North Carolina State Wolfpack",
+   "date": "2026-12-29",
+   "venue": "Watsco Center",
+   "checked": "2026-12-13T00:55:59.337Z"
+  },
+  "0D006532A41B91DA": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 325.65,
+   "note": "29 box-office listed on the page, no count",
+   "name": "Maroon 5",
+   "date": "2026-12-29",
+   "venue": "Hard Rock Live",
+   "checked": "2026-12-13T00:56:19.549Z"
+  },
+  "0E00651BD86F8CE3": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 14.05,
+   "note": "1 box-office listed on the page, no count",
+   "name": "College Park Skyhawks vs. Capital City Go-Go",
+   "date": "2026-12-29",
+   "venue": "Gateway Center Arena",
+   "checked": "2026-12-13T00:56:39.575Z"
+  },
+  "0E00650592745298": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 45.65,
+   "note": "37 box-office listed on the page, no count",
+   "name": "Atlanta Hawks vs. Chicago Bulls",
+   "date": "2026-12-29",
+   "venue": "State Farm Arena",
+   "checked": "2026-12-13T00:56:59.670Z"
+  },
+  "0E0064C3DA5D25A5": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
+   "date": "2026-12-29",
+   "venue": "Gas South Arena",
+   "checked": "2026-12-13T00:57:19.922Z"
+  },
+  "040065047F4639A8": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 49.15,
+   "note": "11 box-office listed on the page, no count",
+   "name": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-29",
+   "venue": "Allstate Arena",
+   "checked": "2026-12-13T00:57:40.153Z"
+  },
+  "040064F0908878D4": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 87.33,
+   "note": "kept from 2026-12-09: this run unknown (no inventory call)",
+   "name": "Chicago Blackhawks vs. Vegas Golden Knights",
+   "date": "2026-12-29",
+   "venue": "United Center",
+   "checked": "2026-12-09T00:54:35.888Z",
+   "tried": "2026-12-13T00:58:00.183Z"
+  },
+  "04006545BFE0A961": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 15.3,
+   "note": "1 box-office listed on the page, no count",
+   "name": "UIC Flames Women's Basketball v Evansville",
+   "date": "2026-12-29",
+   "venue": "Credit Union 1 Arena",
+   "checked": "2026-12-13T00:58:20.234Z"
+  },
+  "040065047F5739D1": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 49.15,
+   "note": "33 box-office listed on the page, no count",
+   "name": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-29",
+   "venue": "Allstate Arena",
+   "checked": "2026-12-13T00:58:40.462Z"
+  },
+  "1700650CDC8381C7": {
+   "status": "available",
+   "primary": 407,
+   "resale": 48,
+   "fromPrimary": 39,
+   "fromResale": 71,
+   "name": "Derek Hough Dance For The Holidays",
+   "date": "2026-12-29",
+   "venue": "Fontainebleau",
+   "checked": "2026-12-13T00:58:42.586Z"
+  },
+  "170064FFDB078C23": {
+   "status": "available",
+   "primary": 924,
+   "resale": 1029,
+   "fromPrimary": 162.5,
+   "fromResale": 200,
+   "name": "Backstreet Boys: Into The Millennium",
+   "date": "2026-12-29",
+   "venue": "Sphere",
+   "checked": "2026-12-13T00:58:44.633Z"
+  },
+  "0F0065049D048F1D": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 45.98,
+   "note": "kept from 2026-12-09: this run unknown (no inventory call)",
+   "name": "Portland Trail Blazers vs. Brooklyn Nets",
+   "date": "2026-12-29",
+   "venue": "Moda Center",
+   "checked": "2026-12-09T00:55:40.560Z",
+   "tried": "2026-12-13T00:59:04.872Z"
+  },
+  "3A00655540470F53": {
+   "status": "available",
+   "primary": 366,
+   "resale": 0,
+   "fromPrimary": 19.5,
+   "fromResale": null,
+   "name": "Benny Turner Album Release & Freddie King Celebration",
+   "date": "2026-12-29",
+   "venue": "Antone's",
+   "checked": "2026-12-13T00:59:07.428Z"
+  },
+  "0F006537D0C3C86D": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Lucy Darling Of The Holidays",
+   "date": "2026-12-29",
+   "venue": "Neptune Theatre",
+   "checked": "2026-12-13T00:59:27.677Z"
+  },
+  "07006572A45340E2": {
+   "status": "available",
+   "primary": 5000,
+   "resale": 0,
+   "fromPrimary": 18,
+   "fromResale": null,
+   "name": "UW-Oshkosh BSN Winter Classic",
+   "date": "2026-12-29",
+   "venue": "Oshkosh Arena",
+   "checked": "2026-12-13T00:59:29.337Z"
+  },
+  "070064BAE0295E52": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 27,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Kwik Trip Holiday Face-Off presented by Toyota",
+   "date": "2026-12-29",
+   "venue": "Fiserv Forum",
+   "checked": "2026-12-13T00:59:49.343Z"
+  },
+  "070064F4A0C02576": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-29",
+   "venue": "Wilson Theater at Vogel Hall",
+   "checked": "2026-12-13T01:00:09.523Z"
+  },
+  "0D00653713DFF955": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 40,
+   "note": "40 box-office listed on the page, no count",
+   "name": "Ryan Castro Presents: Los Chorros Con Richy Tour",
+   "date": "2026-12-19",
+   "venue": "Kaseya Center",
+   "checked": "2026-12-13T01:00:29.611Z"
+  },
+  "0E006474CA2FE7CA": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 87,
+   "note": "38 box-office listed on the page, no count",
+   "name": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "venue": "Cobb Energy Centre",
+   "checked": "2026-12-13T01:00:49.792Z"
+  },
+  "0E006511929D5C05": {
+   "status": "available",
+   "primary": 200,
+   "resale": 0,
+   "fromPrimary": 22,
+   "fromResale": null,
+   "name": "Heal The Hurt",
+   "date": "2026-12-19",
+   "venue": "The Masquerade",
+   "checked": "2026-12-13T01:00:51.883Z"
+  },
+  "0E00650592625266": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 55,
+   "note": "26 box-office listed on the page, no count",
+   "name": "Atlanta Hawks vs. Orlando Magic",
+   "date": "2026-12-19",
+   "venue": "State Farm Arena",
+   "checked": "2026-12-13T01:01:12.091Z"
+  },
+  "0E0064C3DA542570": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
+   "date": "2026-12-19",
+   "venue": "Gas South Arena",
+   "checked": "2026-12-13T01:01:32.198Z"
+  },
+  "0E006557EB9D4B62": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 14.2,
+   "note": "40 box-office listed on the page, no count",
+   "name": "LOVB Atlanta v San Francisco Signal",
+   "date": "2026-12-19",
+   "venue": "Gateway Center Arena",
+   "checked": "2026-12-13T01:01:52.386Z"
+  },
+  "0E006474CA34E7D4": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 83.95,
+   "note": "35 box-office listed on the page, no count",
+   "name": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "venue": "Cobb Energy Centre",
+   "checked": "2026-12-13T01:02:12.510Z"
+  },
+  "0E006515D8499BF8": {
+   "status": "available",
+   "primary": 21,
+   "resale": 0,
+   "fromPrimary": 55,
+   "fromResale": null,
+   "name": "Skyline Lounge Nutcracker",
+   "date": "2026-12-19",
+   "venue": "Cobb Energy Centre",
+   "checked": "2026-12-13T01:02:15.634Z"
+  },
+  "0E0064BAEA1A3949": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Celtic Woman: Silver Bells Christmas Tour 2026 With The ASO",
+   "date": "2026-12-19",
+   "venue": "Atlanta Symphony Hall",
+   "checked": "2026-12-13T01:02:35.736Z"
+  },
+  "0E00652AA8AFAB9B": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Penelope Road",
+   "date": "2026-12-19",
+   "venue": "Tabernacle",
+   "checked": "2026-12-13T01:02:55.807Z"
+  },
+  "0E006519CE44EF8B": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 141,
+   "note": "kept from 2026-11-29: this run unknown (no inventory call)",
+   "name": "Yacht Rock Revue - The 18th Annual Yacht Rock Holiday Special",
+   "date": "2026-12-19",
+   "venue": "Coca-Cola Roxy",
+   "checked": "2026-11-29T20:58:42.166Z",
+   "tried": "2026-12-13T01:03:16.044Z"
+  },
+  "0E0065081D709231": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 67.85,
+   "note": "1 box-office listed on the page, no count",
+   "name": "Jupiter Coyote",
+   "date": "2026-12-19",
+   "venue": "Buckhead Theatre",
+   "checked": "2026-12-13T01:03:36.221Z"
+  },
+  "0E00651FEE16247C": {
+   "status": "available",
+   "primary": 959,
+   "resale": 4,
+   "fromPrimary": 37,
+   "fromResale": 53.19,
+   "name": "Hoodrich Pablo Juan",
+   "date": "2026-12-19",
+   "venue": "Center Stage",
+   "checked": "2026-12-09T01:00:14.591Z",
+   "note": "kept from 2026-12-09: this run none",
+   "tried": "2026-12-13T01:03:46.140Z"
+  },
+  "0E00653DAFECCEB1": {
+   "status": "available",
+   "primary": 288,
+   "resale": 0,
+   "fromPrimary": 16,
+   "fromResale": null,
+   "name": "Manic Wave",
+   "date": "2026-12-19",
+   "venue": "Vinyl",
+   "checked": "2026-12-13T01:03:49.119Z"
+  },
+  "0E0064EFEF211BEC": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "The Taylor Party: Taylor Swift Night | 18+",
+   "date": "2026-12-19",
+   "venue": "The Masquerade",
+   "checked": "2026-12-13T01:04:09.356Z"
+  },
+  "070064EDC1DD3626": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 87.05,
+   "note": "2 resale listed on the page",
+   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-19",
+   "venue": "Nederlander Theatre",
+   "checked": "2026-12-13T01:04:29.388Z"
+  },
+  "0700645BE845ADF1": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 60.82,
+   "note": "kept from 2026-12-09: this run unknown (no answer in 90 s)",
+   "name": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-19",
+   "venue": "Cadillac Palace",
+   "checked": "2026-12-09T01:01:17.950Z",
+   "tried": "2026-12-13T01:07:54.470Z"
+  },
+  "0700645BE850AE01": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 57.24,
+   "note": "kept from 2026-12-09: this run unknown (no answer in 90 s)",
+   "name": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-19",
+   "venue": "Cadillac Palace",
+   "checked": "2026-12-09T01:01:38.052Z",
+   "tried": "2026-12-13T01:11:26.090Z"
+  },
+  "070064EDC1E63637": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 107.33,
+   "note": "kept from 2026-12-09: this run unknown (no inventory call)",
+   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-19",
+   "venue": "Nederlander Theatre",
+   "checked": "2026-12-09T01:01:58.219Z",
+   "tried": "2026-12-13T01:11:46.282Z"
+  },
+  "0700645BE84BADF5": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 51.28,
+   "note": "kept from 2026-12-07: this run unknown (no answer in 90 s)",
+   "name": "Bluey's Big Play (Chicago)",
+   "date": "2026-12-19",
+   "venue": "Cadillac Palace",
+   "checked": "2026-12-07T21:57:29.153Z",
+   "tried": "2026-12-13T01:14:29.752Z"
+  },
+  "040064FC3C21ED83": {
+   "status": "unknown",
+   "note": "no answer in 90 s",
+   "name": "PBR: Unleash the Beast",
+   "date": "2026-12-19",
+   "venue": "United Center",
+   "checked": "2026-12-13T01:31:14.730Z"
+  },
+  "0400652FDE372471": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 32.05,
+   "note": "kept from 2026-12-09: this run unknown (no answer in 90 s)",
+   "name": "Bruce in the USA",
+   "date": "2026-12-19",
+   "venue": "House of Blues",
+   "checked": "2026-12-09T01:02:58.558Z",
+   "tried": "2026-12-13T01:47:18.732Z"
   },
   "TW14420404": {
    "status": "available",
@@ -622,72 +2978,6 @@
    "date": "2027-01-06",
    "venue": "Chop Suey",
    "checked": "2026-12-12T17:15:54.656Z"
-  },
-  "TW14439834": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 15.47,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Cofgod, Kuwaisiana, End of Small Sanctuary",
-   "date": "2026-12-12",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T17:15:56.558Z"
-  },
-  "TW14412654": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 11.09,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "2nd Annual Battle of the Bands Â Columbia College Edition",
-   "date": "2026-12-12",
-   "venue": "Reggies",
-   "checked": "2026-12-12T17:15:58.443Z"
-  },
-  "TW15020753": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 40.66,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Genevieve Artadi featuring Louis Cole and Chiquita Magic",
-   "date": "2026-12-12",
-   "venue": "Star Theater",
-   "checked": "2026-12-12T17:16:00.308Z"
-  },
-  "TW14342604": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 41.61,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Bingo Loco: Name That Song (12/12)",
-   "date": "2026-12-12",
-   "venue": "Knitting Factory",
-   "checked": "2026-12-12T17:16:02.059Z"
-  },
-  "TW14902793": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 30.37,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Think Floyd USA",
-   "date": "2026-12-12",
-   "venue": "Shank Hall",
-   "checked": "2026-12-12T17:16:03.860Z"
-  },
-  "TW14907153": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32.55,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "The Bobby Lees, MUTTLEE, Doc Hammer",
-   "date": "2026-12-13",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T17:16:05.746Z"
   },
   "TW15053543": {
    "status": "available",
@@ -743,14 +3033,6 @@
    "date": "2026-12-15",
    "venue": "Blue Note Hawaii",
    "checked": "2026-12-12T17:16:15.144Z"
-  },
-  "TW15104823": {
-   "status": "unknown",
-   "note": "page says Protected",
-   "name": "Silver Ticket Karaoke",
-   "date": "2026-12-12",
-   "venue": "Bourbon Theatre",
-   "checked": "2026-12-12T17:16:16.983Z"
   },
   "TW15105273": {
    "status": "available",
@@ -924,18 +3206,6 @@
    "date": "2027-01-08",
    "venue": "Bourbon Theatre",
    "checked": "2026-12-12T17:16:48.604Z"
-  },
-  "TW14372394": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 27.24,
-   "note": "kept from 2026-12-09: this run unknown (page says Cancelled)",
-   "name": "El Desmadre Party",
-   "date": "2026-12-12",
-   "venue": "Bourbon Theatre",
-   "checked": "2026-12-09T00:21:44.008Z",
-   "tried": "2026-12-12T17:16:50.337Z"
   },
   "TW14276134": {
    "status": "available",
@@ -1469,837 +3739,6 @@
    "venue": "House of Blues",
    "checked": "2026-12-09T00:25:33.634Z",
    "tried": "2026-12-12T19:11:17.841Z"
-  },
-  "TW14001614": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 51.46,
-   "note": "2 of 2 ticket types on sale, availability M/H, no count",
-   "name": "Jake Shimabukuro's Holidays in Hawaiʻi",
-   "date": "2026-12-18",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:10.720Z"
-  },
-  "TW14288574": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 33.7,
-   "note": "2 of 3 ticket types on sale, availability H/M, no count",
-   "name": "Delvon Lamarr Organ Trio, David Zollo & the Body Electric",
-   "date": "2026-12-18",
-   "venue": "Reggies",
-   "checked": "2026-12-12T00:09:12.644Z"
-  },
-  "TW14300064": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32.55,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Desperado (The Nation's Premier Eagles Tribute), Fleetwood Max",
-   "date": "2027-01-02",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:09:14.589Z"
-  },
-  "TW14394344": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 25.21,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Jerry Joseph & The Jackmormons with Lordymama",
-   "date": "2027-01-02",
-   "venue": "Star Theater",
-   "checked": "2026-12-12T00:09:16.696Z"
-  },
-  "TW14420614": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 15.47,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Pilot Seat, Lawn Darts, Silversmith",
-   "date": "2027-01-02",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:09:18.479Z"
-  },
-  "TW14437424": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 0,
-   "note": "4 of 4 ticket types on sale, availability H, no count",
-   "name": "Dance The Decades",
-   "date": "2027-01-02",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:09:20.424Z"
-  },
-  "TW15083333": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 16.21,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Candy Cigarette / Nothing of Consequence / Fakeout",
-   "date": "2027-01-02",
-   "venue": "Shank Hall",
-   "checked": "2026-12-12T00:09:22.366Z"
-  },
-  "TW14382754": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "note": "page says Sold Out",
-   "name": "Steel Pulse - Reggae Against Racism Tour",
-   "date": "2026-12-30",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:09:24.320Z"
-  },
-  "TW14958343": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 74.04,
-   "note": "2 of 2 ticket types on sale, availability L/M, no count",
-   "name": "WAR",
-   "date": "2026-12-30",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:26.212Z"
-  },
-  "TW14958353": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 74.04,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "WAR",
-   "date": "2026-12-30",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:28.208Z"
-  },
-  "TW14001574": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 51.46,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Jake Shimabukuro's Holidays in Hawaiʻi",
-   "date": "2026-12-18",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:30.418Z"
-  },
-  "TW14320454": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 41,
-   "note": "2 of 8 ticket types on sale, availability M, no count",
-   "name": "Dogs In A Pile presented by Thalia Hall and Deep Cut",
-   "date": "2026-12-18",
-   "venue": "Thalia Hall",
-   "checked": "2026-12-12T00:09:32.408Z"
-  },
-  "TW15084413": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 15.1,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Dyke NYE 2027",
-   "date": "2026-12-31",
-   "venue": "WOW Hall",
-   "checked": "2026-12-12T00:09:34.456Z"
-  },
-  "TW15085803": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 31.39,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Mother NYE Drag Extravaganza starring Raja!",
-   "date": "2026-12-31",
-   "venue": "Star Theater",
-   "checked": "2026-12-12T00:09:36.503Z"
-  },
-  "TW14890173": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 38.3,
-   "note": "1 of 2 ticket types on sale, availability M, no count",
-   "name": "Patrick Warburton - Patrick Warburton is still Catholic w/ Talon Warburton",
-   "date": "2027-01-03",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:09:38.453Z"
-  },
-  "TW14386994": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 51.46,
-   "note": "3 of 3 ticket types on sale, availability H/M, no count",
-   "name": "Jon B.",
-   "date": "2027-01-03",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:40.526Z"
-  },
-  "TW14387004": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 51.46,
-   "note": "3 of 3 ticket types on sale, availability H, no count",
-   "name": "Jon B.",
-   "date": "2027-01-03",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:42.548Z"
-  },
-  "TW14428444": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 8.73,
-   "note": "2 of 2 ticket types on sale, availability H, no count",
-   "name": "Raised By TV Presents: Mario Kart 64 Tourney",
-   "date": "2027-01-03",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:09:44.542Z"
-  },
-  "TW14360854": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 31.55,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Yob",
-   "date": "2026-12-18",
-   "venue": "WOW Hall",
-   "checked": "2026-12-12T00:09:46.436Z"
-  },
-  "TW14262924": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 99.05,
-   "note": "1 of 1 ticket type on sale, availability L, no count",
-   "name": "Gin Blossoms, Honeygirl",
-   "date": "2026-12-19",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:09:48.243Z"
-  },
-  "TW14373104": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 14.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Mishell",
-   "date": "2026-12-19",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T00:09:50.231Z"
-  },
-  "TW14881863": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 40.69,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Chico Bean",
-   "date": "2026-12-19",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:52.272Z"
-  },
-  "TW15062983": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 11.76,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "MOVE: Where Faith Finds Its Rhythm",
-   "date": "2026-12-16",
-   "venue": "WOW Hall",
-   "checked": "2026-12-12T00:09:54.219Z"
-  },
-  "TW14342244": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 18.8,
-   "note": "23 of 23 ticket types on sale, availability H, no count",
-   "name": "Nancarrow, Brawley, Matt Axton & Badmoon",
-   "date": "2026-12-21",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:09:56.269Z"
-  },
-  "TW14364624": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Liza Treyger",
-   "date": "2026-12-21",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:09:58.260Z"
-  },
-  "TW14438894": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 11.82,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Raised By TV Events Presents: all ages The Office Trivia Night",
-   "date": "2026-12-21",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:10:00.257Z"
-  },
-  "TW15014513": {
-   "status": "unknown",
-   "note": "not a TicketWeb event page",
-   "name": "Tractor Square Dance! Gabe Morehouse and Friends w/ Alex Douglass calling",
-   "date": "2026-12-21",
-   "venue": "Tractor Tavern",
-   "checked": "2026-12-12T00:10:02.818Z"
-  },
-  "TW14215624": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 30.37,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "The Sleighriders",
-   "date": "2026-12-21",
-   "venue": "Shank Hall",
-   "checked": "2026-12-12T00:10:04.726Z"
-  },
-  "TW14881873": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 40.69,
-   "note": "2 of 2 ticket types on sale, availability M/H, no count",
-   "name": "Chico Bean",
-   "date": "2026-12-19",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:10:06.725Z"
-  },
-  "TW14363094": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 20.87,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "The Handsome Devilz Holiday Tribute Show: a Tribute To the Cure, the S",
-   "date": "2026-12-19",
-   "venue": "Reggies",
-   "checked": "2026-12-12T00:10:08.656Z"
-  },
-  "TW15000693": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 27.3,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Easy Wind - A Jerry Christmas",
-   "date": "2026-12-27",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:10:10.705Z"
-  },
-  "TW15071493": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability H, no count",
-   "name": "Red Nova & Friends",
-   "date": "2027-01-05",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:10:12.855Z"
-  },
-  "TW14386214": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 39.96,
-   "note": "2 of 8 ticket types on sale, availability M, no count",
-   "name": "Pivot Gang x Saba - John Walt Day + 10 years of Bucket List Celebration",
-   "date": "2026-12-19",
-   "venue": "Thalia Hall",
-   "checked": "2026-12-12T00:10:14.829Z"
-  },
-  "TW14305304": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 19.3,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Southbound - Allman Bros tribute",
-   "date": "2026-12-19",
-   "venue": "Shank Hall",
-   "checked": "2026-12-12T00:10:16.745Z"
-  },
-  "TW15073273": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 20,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Torture, Draped In Black, Traumatization, Phyxation, Soaked In Torment",
-   "date": "2026-12-20",
-   "venue": "Reggies",
-   "checked": "2026-12-12T00:10:18.692Z"
-  },
-  "TW14176764": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Eric Bellinger",
-   "date": "2026-12-27",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:10:20.662Z"
-  },
-  "TW14002404": {
-   "status": "unknown",
-   "note": "page says Protected",
-   "name": "Flammable",
-   "date": "2026-12-27",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:10:22.685Z"
-  },
-  "TW14300534": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 30.55,
-   "note": "1 of 2 ticket types on sale, availability M, no count",
-   "name": "Never Die Young - The James Taylor and Carole King Holiday Show",
-   "date": "2026-12-22",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:10:24.607Z"
-  },
-  "TW14265074": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 60.8,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Buckethead",
-   "date": "2026-12-22",
-   "venue": "Music Box",
-   "checked": "2026-12-12T00:10:26.675Z"
-  },
-  "TW14383124": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 46.08,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Chrisette Michele",
-   "date": "2026-12-22",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:10:28.725Z"
-  },
-  "TW14383134": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 46.08,
-   "note": "2 of 2 ticket types on sale, availability H, no count",
-   "name": "Chrisette Michele",
-   "date": "2026-12-22",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:10:30.676Z"
-  },
-  "TW14414984": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 19.31,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Home For The Holidays VI",
-   "date": "2026-12-22",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:10:32.588Z"
-  },
-  "TW14437984": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 20.03,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Clock-Out Lounge Presents: Collide-O-Scope Xmess 2026",
-   "date": "2026-12-23",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:10:34.563Z"
-  },
-  "TW15068903": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "UNIIQU3",
-   "date": "2026-12-19",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T00:10:36.508Z"
-  },
-  "TW14221484": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32.55,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Jimmy's Buffet: A Pirate Looks at 80 Birthday Bash w/ Toga Party Band",
-   "date": "2026-12-26",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:10:38.558Z"
-  },
-  "TW14176754": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Eric Bellinger",
-   "date": "2026-12-26",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:10:40.480Z"
-  },
-  "TW14993403": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 33.7,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Holiday of Horror 2026 Edition",
-   "date": "2026-12-26",
-   "venue": "Reggies",
-   "checked": "2026-12-12T00:10:42.449Z"
-  },
-  "TW15056573": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 19.31,
-   "note": "2 of 3 ticket types on sale, availability M/H, no count",
-   "name": "Soul Food",
-   "date": "2026-12-26",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:10:44.397Z"
-  },
-  "TW14416244": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 15.94,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Ceremony Presents: 80's and Beyond Dance Party w/ DJ Evan Blackstone ",
-   "date": "2026-12-26",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:10:46.444Z"
-  },
-  "TW15100533": {
-   "status": "unknown",
-   "note": "page says Protected",
-   "name": "Enigma ASD presents: Enigma Band Concert",
-   "date": "2026-12-12",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:10:48.387Z"
-  },
-  "TW15101583": {
-   "status": "unknown",
-   "note": "page says Protected",
-   "name": "We are closing early tonight",
-   "date": "2026-12-31",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:10:50.280Z"
-  },
-  "TW15103093": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 0,
-   "note": "3 of 3 ticket types on sale, availability H, no count",
-   "name": "Candi Pop! (Christmas Party!)",
-   "date": "2027-01-01",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:10:52.276Z"
-  },
-  "TW14409314": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 33.05,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Earlybirds Club - Dance Party",
-   "date": "2027-01-09",
-   "venue": "Music Box",
-   "checked": "2026-12-12T00:10:54.223Z"
-  },
-  "TW14359964": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 44.3,
-   "note": "2 of 2 ticket types on sale, availability L/H, no count",
-   "name": "The English Beat, Smoke & Mirrors Sound System",
-   "date": "2027-01-09",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:10:56.275Z"
-  },
-  "TW14367284": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 27.75,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Ned Ledoux",
-   "date": "2027-01-09",
-   "venue": "Grizzly Rose",
-   "checked": "2026-12-12T00:10:58.182Z"
-  },
-  "TW15021893": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Long Beach Dub Allstars",
-   "date": "2027-01-09",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:11:00.189Z"
-  },
-  "TW15021903": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability M, no count",
-   "name": "Long Beach Dub Allstars",
-   "date": "2027-01-09",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:11:02.109Z"
-  },
-  "TW14421214": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "note": "page says Sold Out",
-   "name": "*Sold Out* Earlybirds Club",
-   "date": "2027-01-09",
-   "venue": "Thalia Hall",
-   "checked": "2026-12-12T00:11:03.916Z"
-  },
-  "TW15102953": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 20.87,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Damaged Justice, Pale Grey Sky, Ruin",
-   "date": "2027-01-09",
-   "venue": "Reggies",
-   "checked": "2026-12-12T00:11:05.822Z"
-  },
-  "TW14375934": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 17.16,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Metal 4 Meals",
-   "date": "2027-01-09",
-   "venue": "WOW Hall",
-   "checked": "2026-12-12T00:11:07.944Z"
-  },
-  "TW14419734": {
-   "status": "unknown",
-   "note": "not a TicketWeb event page",
-   "name": "School of Rock - The Beatles",
-   "date": "2027-01-09",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:11:10.300Z"
-  },
-  "TW14419744": {
-   "status": "unknown",
-   "note": "not a TicketWeb event page",
-   "name": "School of Rock - Metallica vs Megadeath",
-   "date": "2027-01-09",
-   "venue": "Chop Suey",
-   "checked": "2026-12-12T00:11:12.236Z"
-  },
-  "TW14378194": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 46.08,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "DIO Rules: Tribute to Rainbow, Sabbath and Dio",
-   "date": "2027-01-09",
-   "venue": "Shank Hall",
-   "checked": "2026-12-12T00:11:14.391Z"
-  },
-  "TW14243844": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.96,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "No Can Do A Tribute To The Music Of Daryl Hall & John Oates",
-   "date": "2026-12-26",
-   "venue": "Shank Hall",
-   "checked": "2026-12-12T00:11:16.303Z"
-  },
-  "TW14411804": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 0,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Tuesdays With Kev- Gremlins (free movie night)",
-   "date": "2026-12-22",
-   "venue": "Clock-Out Lounge",
-   "checked": "2026-12-12T00:11:18.277Z"
-  },
-  "TW14335094": {
-   "status": "unknown",
-   "note": "not a TicketWeb event page",
-   "name": "Magic Theater Presents: Eyes Wide Shut",
-   "date": "2026-12-22",
-   "venue": "Tractor Tavern",
-   "checked": "2026-12-12T00:11:20.643Z"
-  },
-  "TW14221404": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 29.55,
-   "note": "2 of 2 ticket types on sale, availability M/H, no count",
-   "name": "Abbey Road Christmas Show",
-   "date": "2026-12-23",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:11:22.700Z"
-  },
-  "TW14345674": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 56.85,
-   "note": "3 of 3 ticket types on sale, availability M/H, no count",
-   "name": "The Magical Mystery Show!",
-   "date": "2026-12-23",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:11:24.640Z"
-  },
-  "TW14219394": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "note": "page says Sold Out",
-   "name": "The FABBA Disco Christmas show w/ It's Britney Beep",
-   "date": "2026-12-12",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:11:27.485Z"
-  },
-  "TW14448634": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.28,
-   "note": "2 of 2 ticket types on sale, availability H/M, no count",
-   "name": "David Yamasaki & Friends 'A Christmas Wish'",
-   "date": "2026-12-28",
-   "venue": "Blue Note Hawaii",
-   "checked": "2026-12-12T00:11:29.382Z"
-  },
-  "TW15071593": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Madam X",
-   "date": "2026-12-26",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T00:11:31.295Z"
-  },
-  "TW15056353": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Time Machine 80s, 90s, 2000s",
-   "date": "2026-12-31",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T00:11:33.177Z"
-  },
-  "TW14351694": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 17.8,
-   "note": "2 of 2 ticket types on sale, availability H, no count",
-   "name": "New Year's Day: The After Party Dance Party Happy Hour",
-   "date": "2027-01-01",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:11:35.175Z"
-  },
-  "TW15084203": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Simon Doty",
-   "date": "2027-01-02",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T00:11:37.076Z"
-  },
-  "TW14366524": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 27.3,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "No Duh, Fooz Fighters",
-   "date": "2027-01-01",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:11:39.087Z"
-  },
-  "TW14439214": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.95,
-   "note": "1 of 1 ticket type on sale, availability H, no count",
-   "name": "Emorfik & Brandon",
-   "date": "2027-01-01",
-   "venue": "Club Vinyl",
-   "checked": "2026-12-12T00:11:40.986Z"
-  },
-  "TW14291754": {
-   "status": "unknown",
-   "note": "HTTP 401",
-   "name": "2026 ONEUS World Tour: Full Moon",
-   "date": "2026-12-18",
-   "venue": "Center Stage",
-   "checked": "2026-12-12T00:11:43.201Z"
-  },
-  "TW14391924": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32.55,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Atomic Groove Happy Hour (2-day Ticket)",
-   "date": "2026-12-31",
-   "venue": "Belly Up",
-   "checked": "2026-12-12T00:11:45.388Z"
   },
   "0E006589CB2EE884": {
    "status": "none",
@@ -4193,25 +5632,6 @@
    ],
    "checked": "2026-12-10T00:29:38.944Z"
   },
-  "0A006574ED88D1D7": {
-   "status": "available",
-   "primary": 9934,
-   "resale": 0,
-   "fromPrimary": 6,
-   "fromResale": null,
-   "name": "Mele Kalikimaka Marketplace - SATURDAY",
-   "date": "2026-12-12",
-   "venue": "Blaisdell Exhibition Hall",
-   "checked": "2026-12-10T00:29:41.595Z"
-  },
-  "0A00653DB0B2EB51": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Ballet Hawaii's The Nutcracker",
-   "date": "2026-12-12",
-   "venue": "Blaisdell Concert Hall",
-   "checked": "2026-12-10T00:30:01.626Z"
-  },
   "0A006574ED84D1CE": {
    "status": "available",
    "primary": 9999,
@@ -5313,17 +6733,6 @@
    "venue": "Climate Pledge Arena",
    "checked": "2026-12-10T01:21:50.893Z"
   },
-  "0F0064C4A094A2E8": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 77.49,
-   "note": "40 resale listed on the page",
-   "name": "Seattle Kraken vs. Nashville Predators",
-   "date": "2026-12-12",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-12-10T01:22:31.198Z"
-  },
   "0F0064DD9FEB8A18": {
    "status": "available",
    "primary": null,
@@ -5615,916 +7024,6 @@
    "date": "2027-02-20",
    "venue": "Paramount Theatre",
    "checked": "2026-12-10T01:30:24.997Z"
-  },
-  "0A006529A2FC7BA5": {
-   "status": "available",
-   "primary": 11890,
-   "resale": 0,
-   "fromPrimary": 0,
-   "fromResale": null,
-   "name": "Holiday Wonderland at Petco Park",
-   "date": "2026-12-12",
-   "venue": "Petco Park",
-   "checked": "2026-12-10T01:41:07.529Z"
-  },
-  "0A006548C933959E": {
-   "status": "available",
-   "primary": 50,
-   "resale": 0,
-   "fromPrimary": 30,
-   "fromResale": null,
-   "name": "22gfay",
-   "date": "2026-12-12",
-   "venue": "Voodoo Room",
-   "checked": "2026-12-10T01:41:09.883Z"
-  },
-  "0A00652BE417E7A1": {
-   "status": "available",
-   "primary": 86,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Randy Lubas",
-   "date": "2026-12-12",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-10T01:41:11.947Z"
-  },
-  "0A00650693CC7D45": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 72.65,
-   "note": "7 box-office listed on the page, no count",
-   "name": "The String Cheese Incident: Just Keep Spinning Tour",
-   "date": "2026-12-12",
-   "venue": "The Sound",
-   "checked": "2026-12-10T01:41:32.196Z"
-  },
-  "0A0064E1C9A09DFD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 175.8,
-   "note": "kept from 2026-12-07: this run unknown (no inventory call)",
-   "name": "Jo Koy: Koy Meets World Tour",
-   "date": "2026-12-12",
-   "venue": "San Diego Civic Theatre",
-   "checked": "2026-12-07T01:26:06.549Z",
-   "tried": "2026-12-10T01:41:52.435Z"
-  },
-  "0A00651491A77BA0": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Triumph: The Rock & Roll Machine Reloaded Tour",
-   "date": "2026-12-12",
-   "venue": "Viejas Arena",
-   "checked": "2026-12-10T01:42:12.606Z"
-  },
-  "0A006531CF6ACD94": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 76.7,
-   "note": "kept from 2026-12-08: this run unknown (no inventory call)",
-   "name": "Comedy Bang! Bang! Ground Beefing Tour 2026",
-   "date": "2026-12-12",
-   "venue": "Balboa Theatre",
-   "checked": "2026-12-08T21:52:19.205Z",
-   "tried": "2026-12-10T01:42:32.763Z"
-  },
-  "0B00655EC7F5950B": {
-   "status": "available",
-   "primary": 905,
-   "resale": 0,
-   "fromPrimary": 11,
-   "fromResale": null,
-   "name": "Emo Night Brooklyn - 18+ W/ Valid ID",
-   "date": "2026-12-12",
-   "venue": "The Observatory North Park",
-   "checked": "2026-12-10T01:42:35.003Z"
-  },
-  "0A00655AA3045238": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Ruco & Elaine Christmas Live ",
-   "date": "2026-12-12",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-10T01:42:55.137Z"
-  },
-  "0A0065641762E116": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 21,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Cumbiatron - The Cumbia Rave (21+ w/ ID)",
-   "date": "2026-12-12",
-   "venue": "House of Blues",
-   "checked": "2026-12-10T01:43:15.353Z"
-  },
-  "0A00652BE419E7A4": {
-   "status": "available",
-   "primary": 90,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Randy Lubas",
-   "date": "2026-12-12",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-10T01:43:19.285Z"
-  },
-  "1E0064ACE8D5E3F3": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Beartooth: Pure Ecstasy World Tour",
-   "date": "2026-12-12",
-   "venue": "The Fillmore Auditorium",
-   "checked": "2026-12-10T01:43:39.352Z"
-  },
-  "1E0064A5C76EEDAE": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 44.25,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Drop Dead Gorgeous",
-   "date": "2026-12-12",
-   "venue": "Summit Music Hall",
-   "checked": "2026-12-10T01:43:59.514Z"
-  },
-  "1E0064EEB2DC9F45": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 119.75,
-   "note": "12 box-office listed on the page, no count",
-   "name": "Colorado Avalanche v Washington Capitals",
-   "date": "2026-12-12",
-   "venue": "Ball Arena",
-   "checked": "2026-12-10T01:44:19.641Z"
-  },
-  "1E006528CFE68DA5": {
-   "status": "available",
-   "primary": 1,
-   "resale": 36,
-   "fromPrimary": 20,
-   "fromResale": 7,
-   "name": "Naethan Apollo: Make Things Better Charity Concert",
-   "date": "2026-12-12",
-   "venue": "Marquis Theater",
-   "checked": "2026-12-10T01:44:22.540Z"
-  },
-  "1E00643EAA6081B1": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 39.4,
-   "note": "35 box-office listed on the page, no count",
-   "name": "Maria Bamford",
-   "date": "2026-12-12",
-   "venue": "Paramount Theatre",
-   "checked": "2026-12-10T01:44:42.772Z"
-  },
-  "1E006519A4AC90FA": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 28.9,
-   "note": "8 box-office listed on the page, no count",
-   "name": "Reprise: Recreating Iconic Phish Shows",
-   "date": "2026-12-12",
-   "venue": "Ophelia's Electric Soapbox",
-   "checked": "2026-12-10T01:45:03.007Z"
-  },
-  "0D0064D0CEE7907B": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Sensory-Inclusive: Roald Dahl's Charlie and the Chocolate Factory",
-   "date": "2026-12-12",
-   "venue": "Broward Center",
-   "checked": "2026-12-10T01:45:23.079Z"
-  },
-  "0D006542CD0C635B": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Armour Dance Theatre Presents: The Nutcracker Ballet",
-   "date": "2026-12-12",
-   "venue": "The Fillmore Miami Beach",
-   "checked": "2026-12-10T01:45:43.328Z"
-  },
-  "0D0064C1A65C8222": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 63.97,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Vienna Light Orchestra Christmas Tour 2026",
-   "date": "2026-12-12",
-   "venue": "Broward Center",
-   "checked": "2026-12-10T01:46:03.384Z"
-  },
-  "0D006542CD13637D": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 31.6,
-   "note": "1 resale listed on the page",
-   "name": "Armour Dance Theatre Presents: The Nutcracker Ballet",
-   "date": "2026-12-12",
-   "venue": "The Fillmore Miami Beach",
-   "checked": "2026-12-10T01:46:23.555Z"
-  },
-  "0D0064A4DE66F550": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 63.97,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Vienna Light Orchestra Christmas Tour 2026",
-   "date": "2026-12-12",
-   "venue": "Broward Center",
-   "checked": "2026-12-10T01:46:43.767Z"
-  },
-  "0D006437B440CC9D": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 96.76,
-   "note": "35 box-office listed on the page, no count",
-   "name": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
-   "date": "2026-12-12",
-   "venue": "Broward Center",
-   "checked": "2026-12-10T01:47:03.807Z"
-  },
-  "0D00650C881532B0": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 132.84,
-   "note": "17 resale listed on the page",
-   "name": "Miami Heat vs. New York Knicks",
-   "date": "2026-12-12",
-   "venue": "Kaseya Center",
-   "checked": "2026-12-10T01:47:23.928Z"
-  },
-  "0D006530CFE8F383": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 82.5,
-   "note": "kept from 2026-12-08: this run unknown (no inventory call)",
-   "name": "Havasi Symphonic: Journey of Wonders: Finding the Holiday Spirit",
-   "date": "2026-12-12",
-   "venue": "Hard Rock Live",
-   "checked": "2026-12-08T21:57:28.835Z",
-   "tried": "2026-12-10T01:47:44.145Z"
-  },
-  "0E006530BF5231A6": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 45.32,
-   "note": "1 resale listed on the page",
-   "name": "2026 Cricket Celebration Bowl presented by Toyota",
-   "date": "2026-12-12",
-   "venue": "Mercedes-Benz Stadium",
-   "checked": "2026-12-10T01:48:04.394Z"
-  },
-  "0E006474CA19E795": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 87,
-   "note": "37 box-office listed on the page, no count",
-   "name": "Atlanta Ballet Presents The Nutcracker",
-   "date": "2026-12-12",
-   "venue": "Cobb Energy Centre",
-   "checked": "2026-12-10T01:48:24.591Z"
-  },
-  "0E006563D750FAF9": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 62.87,
-   "note": "28 box-office listed on the page, no count",
-   "name": "Ballislife & One on One Championship Present: The Throne",
-   "date": "2026-12-12",
-   "venue": "Gateway Center Arena",
-   "checked": "2026-12-10T01:48:44.632Z"
-  },
-  "0E0064ADD97999FC": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 81.9,
-   "note": "31 box-office listed on the page, no count",
-   "name": "Christmas with the ASO",
-   "date": "2026-12-12",
-   "venue": "Atlanta Symphony Hall",
-   "checked": "2026-12-10T01:49:04.838Z"
-  },
-  "0E00654CDB74147F": {
-   "status": "available",
-   "primary": 377,
-   "resale": 0,
-   "fromPrimary": 26.5,
-   "fromResale": null,
-   "name": "Earlybirds Club - 80s Night",
-   "date": "2026-12-12",
-   "venue": "The Loft",
-   "checked": "2026-12-10T01:49:06.911Z"
-  },
-  "0E006537BC85BFBB": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 49.55,
-   "note": "39 box-office listed on the page, no count",
-   "name": "The Arrival",
-   "date": "2026-12-12",
-   "venue": "Gas South Arena",
-   "checked": "2026-12-10T01:49:27.136Z"
-  },
-  "0E0064EAEDCA3CF0": {
-   "status": "available",
-   "primary": 121,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Friendship & Charlotte Cornfield",
-   "date": "2026-12-12",
-   "venue": "The Masquerade",
-   "checked": "2026-12-10T01:49:29.749Z"
-  },
-  "0E006474CA1EE7A0": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 87,
-   "note": "38 box-office listed on the page, no count",
-   "name": "Atlanta Ballet Presents The Nutcracker",
-   "date": "2026-12-12",
-   "venue": "Cobb Energy Centre",
-   "checked": "2026-12-10T01:49:49.927Z"
-  },
-  "0E006515D8409BD9": {
-   "status": "available",
-   "primary": 26,
-   "resale": 0,
-   "fromPrimary": 55,
-   "fromResale": null,
-   "name": "Skyline Lounge Nutcracker",
-   "date": "2026-12-12",
-   "venue": "Cobb Energy Centre",
-   "checked": "2026-12-10T01:49:52.549Z"
-  },
-  "0E0064ADD97A9A05": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 49.95,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Christmas with the ASO",
-   "date": "2026-12-12",
-   "venue": "Atlanta Symphony Hall",
-   "checked": "2026-12-10T01:50:12.712Z"
-  },
-  "0E00652FD529C985": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 50.75,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Thievery Corporation - 30th Anniversary Tour",
-   "date": "2026-12-12",
-   "venue": "Tabernacle",
-   "checked": "2026-12-10T01:50:32.891Z"
-  },
-  "0E00653D19FB1455": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Eric Benét: You Do Tour",
-   "date": "2026-12-12",
-   "venue": "Buckhead Theatre",
-   "checked": "2026-12-10T01:50:52.904Z"
-  },
-  "0E00647FB004C958": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 78.35,
-   "note": "35 box-office listed on the page, no count",
-   "name": "Chris Mitchell Jazz Presents: Begging for Sax Tour",
-   "date": "2026-12-12",
-   "venue": "Center Stage",
-   "checked": "2026-12-10T01:51:12.912Z"
-  },
-  "0E006532CD3FFD4C": {
-   "status": "available",
-   "primary": 269,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "Hannah Wicklund",
-   "date": "2026-12-12",
-   "venue": "Vinyl",
-   "checked": "2026-12-10T01:51:15.842Z"
-  },
-  "070064EDC1AD35BB": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 87.05,
-   "note": "1 resale listed on the page",
-   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
-   "date": "2026-12-12",
-   "venue": "Nederlander Theatre",
-   "checked": "2026-12-10T01:51:36.013Z"
-  },
-  "0700650CA78FE6BA": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 65.46,
-   "note": "2 resale listed on the page",
-   "name": "Blue Man Group - A New Holiday Surprise",
-   "date": "2026-12-12",
-   "venue": "CIBC Theatre",
-   "checked": "2026-12-10T01:51:56.057Z"
-  },
-  "070064ADE628BAB4": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 84.4,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Straight No Chaser: Making Spirits Bright Tour",
-   "date": "2026-12-12",
-   "venue": "The Chicago Theatre",
-   "checked": "2026-12-10T01:52:16.201Z"
-  },
-  "070064EDC1B735CF": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 101.48,
-   "note": "20 resale listed on the page",
-   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
-   "date": "2026-12-12",
-   "venue": "Nederlander Theatre",
-   "checked": "2026-12-10T01:52:36.284Z"
-  },
-  "040064F0907D78BA": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 73.8,
-   "note": "38 resale listed on the page",
-   "name": "Chicago Blackhawks vs. Utah Mammoth",
-   "date": "2026-12-12",
-   "venue": "United Center",
-   "checked": "2026-12-10T01:52:56.332Z"
-  },
-  "0700650CA789E6B7": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 77.27,
-   "note": "1 resale listed on the page",
-   "name": "Blue Man Group - A New Holiday Surprise",
-   "date": "2026-12-12",
-   "venue": "CIBC Theatre",
-   "checked": "2026-12-10T01:53:16.567Z"
-  },
-  "040064EA9B1A8CC7": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Chicago Wolves V Rockford Icehogs",
-   "date": "2026-12-12",
-   "venue": "Allstate Arena",
-   "checked": "2026-12-10T01:53:36.788Z"
-  },
-  "070064D29FEC5401": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Love Actually Live in Concert",
-   "date": "2026-12-12",
-   "venue": "Cadillac Palace",
-   "checked": "2026-12-10T01:53:57.036Z"
-  },
-  "070064EDC1B235CB": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 83.48,
-   "note": "1 resale listed on the page",
-   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
-   "date": "2026-12-12",
-   "venue": "Nederlander Theatre",
-   "checked": "2026-12-10T01:54:17.111Z"
-  },
-  "0600653E3763F8FD": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Saint Louis Billiken Mens Basketball vs. DePaul Blue Demons Men's Basketball",
-   "date": "2026-12-12",
-   "venue": "Chaifetz Arena",
-   "checked": "2026-12-10T01:54:37.345Z"
-  },
-  "0600654A4539AD37": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 35.85,
-   "note": "40 box-office listed on the page, no count",
-   "name": "St. Louis Ambush vs Baltimore Blast",
-   "date": "2026-12-12",
-   "venue": "Family Arena",
-   "checked": "2026-12-10T01:54:57.583Z"
-  },
-  "060064F10BB0AB00": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 33.32,
-   "note": "27 resale listed on the page",
-   "name": "for KING + Country's A Drummer Boy Christmas",
-   "date": "2026-12-12",
-   "venue": "Enterprise Center",
-   "checked": "2026-12-10T01:55:17.616Z"
-  },
-  "210065081CB2B350": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 39.85,
-   "note": "33 box-office listed on the page, no count",
-   "name": "Corey Kent",
-   "date": "2026-12-12",
-   "venue": "The Factory",
-   "checked": "2026-12-10T01:55:37.630Z"
-  },
-  "06006528BDC1F823": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 38.5,
-   "note": "2 box-office listed on the page, no count",
-   "name": "Punk Rock Christmas",
-   "date": "2026-12-12",
-   "venue": "The Pageant",
-   "checked": "2026-12-10T01:55:57.870Z"
-  },
-  "0600653983BB6D50": {
-   "status": "none",
-   "primary": 0,
-   "resale": 0,
-   "fromPrimary": null,
-   "fromResale": null,
-   "name": "Night Lovell",
-   "date": "2026-12-12",
-   "venue": "Delmar Hall",
-   "checked": "2026-12-10T01:56:08.334Z"
-  },
-  "06006549D60BF040": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 23,
-   "note": "26 resale listed on the page",
-   "name": "Creighton Bluejays vs Gonzaga Bulldogs",
-   "date": "2026-12-12",
-   "venue": "CHI Health Center Omaha",
-   "checked": "2026-12-10T01:56:28.479Z"
-  },
-  "170062F0FD72638A": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 80.84,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Barry Manilow",
-   "date": "2026-12-12",
-   "venue": "Westgate International Theater",
-   "checked": "2026-12-10T01:56:48.646Z"
-  },
-  "1700652BA040CF61": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Syd: Beard Tour",
-   "date": "2026-12-12",
-   "venue": "House of Blues",
-   "checked": "2026-12-10T01:57:08.769Z"
-  },
-  "170064FDAF95D049": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 413,
-   "note": "kept from 2026-12-07: this run unknown (no inventory call)",
-   "name": "Nate Bargatze Live",
-   "date": "2026-12-12",
-   "venue": "Encore Theater",
-   "checked": "2026-12-07T01:41:43.416Z",
-   "tried": "2026-12-10T01:57:28.941Z"
-  },
-  "17006532C5816F76": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 238.5,
-   "note": "2 resale listed on the page",
-   "name": "Thuy Nga Live",
-   "date": "2026-12-12",
-   "venue": "The Venetian Theatre",
-   "checked": "2026-12-10T01:57:49.188Z"
-  },
-  "390064F0DD1063E1": {
-   "status": "available",
-   "primary": 509,
-   "resale": 256,
-   "fromPrimary": 29.59,
-   "fromResale": 61,
-   "name": "Thomas Rhett",
-   "date": "2026-12-12",
-   "venue": "The Colosseum",
-   "checked": "2026-12-10T01:57:51.626Z"
-  },
-  "17006506DF77861D": {
-   "status": "available",
-   "primary": 22,
-   "resale": 138,
-   "fromPrimary": 85,
-   "fromResale": 100,
-   "name": "Creed - Creedmas",
-   "date": "2026-12-12",
-   "venue": "Fontainebleau",
-   "checked": "2026-12-10T01:57:54.792Z"
-  },
-  "1700643CC6197E10": {
-   "status": "available",
-   "primary": 289,
-   "resale": 0,
-   "fromPrimary": 45,
-   "fromResale": null,
-   "name": "Iliza Shlesinger: Live in Las Vegas",
-   "date": "2026-12-12",
-   "venue": "Palazzo Theatre",
-   "checked": "2026-12-10T01:57:56.880Z"
-  },
-  "17006483D8300BC7": {
-   "status": "available",
-   "primary": 69,
-   "resale": 0,
-   "fromPrimary": 243.5,
-   "fromResale": null,
-   "name": "Eagles Live at Sphere",
-   "date": "2026-12-12",
-   "venue": "Sphere",
-   "checked": "2026-12-10T01:57:59.519Z"
-  },
-  "1700651F82C16E43": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 71.4,
-   "note": "3 box-office listed on the page, no count",
-   "name": "Hudson Westbrook: The Hits Me Tour",
-   "date": "2026-12-12",
-   "venue": "The Chelsea",
-   "checked": "2026-12-10T01:58:19.531Z"
-  },
-  "17006513D3C449E2": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 72.2,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Dita Von Teese",
-   "date": "2026-12-12",
-   "venue": "Voltaire",
-   "checked": "2026-12-10T01:58:39.589Z"
-  },
-  "170064CBFE2C7463": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 312.44,
-   "note": "4 resale listed on the page",
-   "name": "Jamey Johnson",
-   "date": "2026-12-12",
-   "venue": "Golden Nugget Showroom",
-   "checked": "2026-12-10T01:58:59.603Z"
-  },
-  "170064FDAF99D058": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 113.29,
-   "note": "27 box-office listed on the page, no count",
-   "name": "Nate Bargatze Live",
-   "date": "2026-12-12",
-   "venue": "Encore Theater",
-   "checked": "2026-12-10T01:59:19.706Z"
-  },
-  "0F00653E8041409D": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 10,
-   "note": "18 resale listed on the page",
-   "name": "Oregon Ducks Men's Basketball vs. Indiana State University Sycamores Mens Basketball",
-   "date": "2026-12-12",
-   "venue": "Matthew Knight Arena",
-   "checked": "2026-12-10T01:59:39.943Z"
-  },
-  "0F0064FB99107388": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Portland Winterhawks vs Calgary Hitmen",
-   "date": "2026-12-12",
-   "venue": "Veterans Memorial Coliseum",
-   "checked": "2026-12-10T02:00:00.011Z"
-  },
-  "0F0065049CF98F0F": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 19,
-   "note": "40 resale listed on the page",
-   "name": "Portland Trail Blazers vs. Atlanta Hawks",
-   "date": "2026-12-12",
-   "venue": "Moda Center",
-   "checked": "2026-12-10T02:00:20.108Z"
-  },
-  "3A006513D7D22626": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 37.15,
-   "note": "36 box-office listed on the page, no count",
-   "name": "Texas Stars vs Grand Rapids Griffins",
-   "date": "2026-12-12",
-   "venue": "H-E-B Center",
-   "checked": "2026-12-10T02:00:40.329Z"
-  },
-  "3A0064DE8BE85BE9": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Billy Strings",
-   "date": "2026-12-12",
-   "venue": "Moody Center",
-   "checked": "2026-12-10T02:01:00.558Z"
-  },
-  "0F00653DEFEF2026": {
-   "status": "available",
-   "primary": 180,
-   "resale": 0,
-   "fromPrimary": 50,
-   "fromResale": null,
-   "name": "WAMU Theater Amplified: More The Merrier (Not an Event Ticket)",
-   "date": "2026-12-12",
-   "venue": "WAMU Theater",
-   "checked": "2026-12-10T02:01:04.602Z"
-  },
-  "0F00653BD3A7CE56": {
-   "status": "available",
-   "primary": 1553,
-   "resale": 0,
-   "fromPrimary": 54.75,
-   "fromResale": null,
-   "name": "White Rabbit Group Presents More The Merrier ft. Two Friends (18+)",
-   "date": "2026-12-12",
-   "venue": "WAMU Theater",
-   "checked": "2026-12-10T02:01:07.420Z"
-  },
-  "0F0064C8F4D90FAB": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 209.88,
-   "note": "4 resale listed on the page",
-   "name": "The Hip Hop Nutcracker with Special Guest MC Kurtis Blow",
-   "date": "2026-12-12",
-   "venue": "Moore Theatre",
-   "checked": "2026-12-10T02:01:27.609Z"
-  },
-  "0F0064DA9BB17D7B": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 35.6,
-   "note": "37 box-office listed on the page, no count",
-   "name": "Christopher Titus: Doomed To Repeat",
-   "date": "2026-12-12",
-   "venue": "Neptune Theatre",
-   "checked": "2026-12-10T02:01:47.753Z"
-  },
-  "0700651C9E4C2F30": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.4,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Wisconsin Herd vs. Motor City Cruise",
-   "date": "2026-12-12",
-   "venue": "Oshkosh Arena",
-   "checked": "2026-12-10T02:02:07.760Z"
-  },
-  "0700650599C23CDC": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 143.1,
-   "note": "1 resale listed on the page",
-   "name": "Boogie And The Yo-yoz: Christmas With You",
-   "date": "2026-12-12",
-   "venue": "Fox Cities P.A.C.",
-   "checked": "2026-12-10T02:02:27.952Z"
-  },
-  "06006488ADC3D9F1": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 105.9,
-   "note": "24 box-office listed on the page, no count",
-   "name": "World Ballet Company: The Nutcracker with a Live Orchestra ",
-   "date": "2026-12-12",
-   "venue": "Mayo Civic Center",
-   "checked": "2026-12-10T02:02:48.177Z"
-  },
-  "07006523D282565D": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 83.48,
-   "note": "17 resale listed on the page",
-   "name": "Kip Moore - Reason To Believe Acoustic Tour",
-   "date": "2026-12-12",
-   "venue": "Orpheum Theater",
-   "checked": "2026-12-10T02:03:08.278Z"
-  },
-  "070065589E472BF6": {
-   "status": "available",
-   "primary": 363,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "Honeycomb and Laerz",
-   "date": "2026-12-12",
-   "venue": "High Noon Saloon",
-   "checked": "2026-12-10T02:03:11.163Z"
-  },
-  "07006537C5905A80": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Milwaukee Panthers Men's Basketball vs. UIC Flames Men's Basketball",
-   "date": "2026-12-12",
-   "venue": "UW–Milwaukee Panther Arena",
-   "checked": "2026-12-10T02:03:31.534Z"
-  },
-  "070064D7DB31717C": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Milwaukee Ballet Presents: The Nutcracker",
-   "date": "2026-12-12",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-10T02:03:51.698Z"
-  },
-  "0700653CB9A56404": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "11th Annual Black Nativity By Langston Hughes",
-   "date": "2026-12-12",
-   "venue": "Wilson Theater at Vogel Hall",
-   "checked": "2026-12-10T02:04:11.739Z"
-  },
-  "0700653432219236": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 13,
-   "note": "40 resale listed on the page",
-   "name": "Marquette Golden Eagles Men's Basketball vs. Mississippi State University Bulldogs Men's Basketball",
-   "date": "2026-12-12",
-   "venue": "Fiserv Forum",
-   "checked": "2026-12-10T02:04:31.826Z"
-  },
-  "070064D7DB2C7178": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Milwaukee Ballet Presents: The Nutcracker",
-   "date": "2026-12-12",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-10T02:04:51.972Z"
-  },
-  "0700653CB9A063FD": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "11th Annual Black Nativity By Langston Hughes",
-   "date": "2026-12-12",
-   "venue": "Wilson Theater at Vogel Hall",
-   "checked": "2026-12-10T02:05:12.150Z"
   },
   "0A006529A2FF7BB2": {
    "status": "available",
@@ -7736,1410 +8235,6 @@
    "date": "2026-12-16",
    "venue": "Steelhouse Omaha",
    "checked": "2026-12-10T02:42:38.426Z"
-  },
-  "0B006562AF373E16": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Whos Bad - The Ultimate Michael Jackson Experience",
-   "date": "2027-01-08",
-   "venue": "The Magnolia",
-   "checked": "2026-12-09T00:25:53.687Z"
-  },
-  "0A0065728C0C33A4": {
-   "status": "available",
-   "primary": 90,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Jeff Shaw",
-   "date": "2027-01-08",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-09T00:25:56.096Z"
-  },
-  "0A0065507D7C3DB7": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Love In The Club (18+ w/ ID)",
-   "date": "2027-01-08",
-   "venue": "Voodoo Room",
-   "checked": "2026-12-09T00:26:16.337Z"
-  },
-  "0A0065728C1033A9": {
-   "status": "available",
-   "primary": 90,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Jeff Shaw",
-   "date": "2027-01-08",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-09T00:26:18.052Z"
-  },
-  "1E006583F4E8CF3F": {
-   "status": "available",
-   "primary": 433,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "Ve'ondre Mitchell",
-   "date": "2027-01-08",
-   "venue": "Marquis Theater",
-   "checked": "2026-12-09T00:26:20.431Z"
-  },
-  "1E00656C9C4D459B": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 65.05,
-   "note": "40 box-office listed on the page, no count",
-   "name": "David Spade: I Got A Feel For It",
-   "date": "2027-01-08",
-   "venue": "Paramount Theatre",
-   "checked": "2026-12-09T00:26:40.622Z"
-  },
-  "0D0064BCDFA4E92E": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Denny Love: Show Love Tour",
-   "date": "2027-01-08",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:27:00.830Z"
-  },
-  "0D00652FA17C741F": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 94.85,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Tim Allen",
-   "date": "2027-01-08",
-   "venue": "Hard Rock Live",
-   "checked": "2026-12-09T00:27:21.025Z"
-  },
-  "0E00655BE3DDDA2F": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Poison the Well",
-   "date": "2027-01-08",
-   "venue": "The Masquerade",
-   "checked": "2026-12-09T00:27:41.278Z"
-  },
-  "0E00657924F63DA8": {
-   "status": "available",
-   "primary": 250,
-   "resale": 0,
-   "fromPrimary": 15,
-   "fromResale": null,
-   "name": "First One Dies & Derailer",
-   "date": "2027-01-08",
-   "venue": "The Masquerade",
-   "checked": "2026-12-09T00:27:43.646Z"
-  },
-  "0E0064C3DA6525CB": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 23,
-   "note": "1 resale listed on the page",
-   "name": "Atlanta Gladiators vs. South Carolina Stingrays",
-   "date": "2027-01-08",
-   "venue": "Gas South Arena",
-   "checked": "2026-12-09T00:28:03.738Z"
-  },
-  "0E006557EB9F4B67": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 14.2,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Lovb Atlanta v Lovb Minnesota",
-   "date": "2027-01-08",
-   "venue": "Gateway Center Arena",
-   "checked": "2026-12-09T00:28:23.892Z"
-  },
-  "0A0065060BDE7958": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "The Sounds of Ravel & Rosalia with Carolina Rial",
-   "date": "2027-01-08",
-   "venue": "Blaisdell Concert Hall",
-   "checked": "2026-12-09T00:28:44.056Z"
-  },
-  "0400652FC9F7DF88": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 52,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Led Zeppelin 2 - 2 Day Ticket",
-   "date": "2027-01-08",
-   "venue": "House of Blues",
-   "checked": "2026-12-09T00:29:04.279Z"
-  },
-  "0400652FC910DD2F": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32.75,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Led Zeppelin 2: Celebrating 50 Years of the 1977 North American Tour",
-   "date": "2027-01-08",
-   "venue": "House of Blues",
-   "checked": "2026-12-09T00:29:24.340Z"
-  },
-  "070065749A8D41D9": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Marcello Hernández",
-   "date": "2027-01-08",
-   "venue": "The Chicago Theatre",
-   "checked": "2026-12-09T00:29:44.448Z"
-  },
-  "0700656BB3EA74E7": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Maybe Happy Ending (Chicago)",
-   "date": "2027-01-08",
-   "venue": "Nederlander Theatre",
-   "checked": "2026-12-09T00:30:04.616Z"
-  },
-  "070065749A9541E4": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Marcello Hernández",
-   "date": "2027-01-08",
-   "venue": "The Chicago Theatre",
-   "checked": "2026-12-09T00:30:24.854Z"
-  },
-  "06006555F8333932": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 16.05,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Mizzou to the Lou Quad",
-   "date": "2027-01-08",
-   "venue": "Family Arena",
-   "checked": "2026-12-09T00:30:45.016Z"
-  },
-  "060064EECD5B18D4": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 64.2,
-   "note": "15 box-office listed on the page, no count",
-   "name": "St. Louis Blues vs. Ottawa Senators",
-   "date": "2027-01-08",
-   "venue": "Enterprise Center",
-   "checked": "2026-12-09T00:31:05.124Z"
-  },
-  "06006554CFE2CC56": {
-   "status": "available",
-   "primary": 537,
-   "resale": 0,
-   "fromPrimary": 35,
-   "fromResale": null,
-   "name": "Voodoo Talking Heads 2 Day GA Pass",
-   "date": "2027-01-08",
-   "venue": "The Pageant",
-   "checked": "2026-12-09T00:31:07.937Z"
-  },
-  "06006554CCC9C8C8": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 26.8,
-   "note": "12 box-office listed on the page, no count",
-   "name": "Sean Canan's Voodoo Players: Voodoo Talking Heads - Stop Making Sense",
-   "date": "2027-01-08",
-   "venue": "The Pageant",
-   "checked": "2026-12-09T00:31:28.111Z"
-  },
-  "06006563C5E9AFD4": {
-   "status": "available",
-   "primary": 34,
-   "resale": 0,
-   "fromPrimary": 15,
-   "fromResale": null,
-   "name": "Kawaii Rave",
-   "date": "2027-01-08",
-   "venue": "Delmar Hall",
-   "checked": "2026-12-09T00:31:30.239Z"
-  },
-  "0600651B7B012CAD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 40.23,
-   "note": "22 box-office listed on the page, no count",
-   "name": "Omaha Hockey v Arizona State",
-   "date": "2027-01-08",
-   "venue": "Baxter Arena",
-   "checked": "2026-12-09T00:31:50.293Z"
-  },
-  "1700656AF3C38A5B": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 48.28,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Donny Edwards: The Next Best Thing to The King",
-   "date": "2027-01-08",
-   "venue": "South Point Showroom",
-   "checked": "2026-12-09T00:32:10.471Z"
-  },
-  "170064F4CBD9D986": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 172.95,
-   "note": "39 box-office listed on the page, no count",
-   "name": "Lionel Richie - King of Hearts",
-   "date": "2027-01-08",
-   "venue": "Encore Theater",
-   "checked": "2026-12-09T00:32:30.610Z"
-  },
-  "17006542EDDFB8F3": {
-   "status": "available",
-   "primary": 504,
-   "resale": 0,
-   "fromPrimary": 243.5,
-   "fromResale": null,
-   "name": "Eagles Live at Sphere",
-   "date": "2027-01-08",
-   "venue": "Sphere",
-   "checked": "2026-12-09T00:32:32.476Z"
-  },
-  "3A00651C908C8197": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Austin Spurs vs Coachella Valley Lakers",
-   "date": "2027-01-08",
-   "venue": "H-E-B Center",
-   "checked": "2026-12-09T00:32:52.674Z"
-  },
-  "3A0064FBE21DF89B": {
-   "status": "available",
-   "primary": 384,
-   "resale": 0,
-   "fromPrimary": 19.5,
-   "fromResale": null,
-   "name": "Rob Baird Birthday Bash",
-   "date": "2027-01-08",
-   "venue": "Antone's",
-   "checked": "2026-12-09T00:32:55.419Z"
-  },
-  "0F006536C7C0AD80": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 35.6,
-   "note": "9 box-office listed on the page, no count",
-   "name": "Ana Popovic",
-   "date": "2027-01-08",
-   "venue": "APEX Everett",
-   "checked": "2026-12-09T00:33:15.491Z"
-  },
-  "0F006548B80C8907": {
-   "status": "available",
-   "primary": 622,
-   "resale": 6,
-   "fromPrimary": 28,
-   "fromResale": 87,
-   "name": "Dogs In A Pile",
-   "date": "2027-01-08",
-   "venue": "Neptune Theatre",
-   "checked": "2026-12-09T00:33:18.311Z"
-  },
-  "0700651C9DE32EC7": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 24.4,
-   "note": "36 box-office listed on the page, no count",
-   "name": "Wisconsin Herd vs. Greensboro Swarm",
-   "date": "2027-01-08",
-   "venue": "Oshkosh Arena",
-   "checked": "2026-12-09T00:33:38.413Z"
-  },
-  "0700651CAF0F3F0E": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Jacobz X Trouble & The Band Of Angels",
-   "date": "2027-01-08",
-   "venue": "Fox Cities P.A.C.",
-   "checked": "2026-12-09T00:33:58.598Z"
-  },
-  "07006522EE346DCC": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 110.6,
-   "note": "1 box-office listed on the page, no count",
-   "name": "2-Day GA Pass: Joey's Song Presents The Freezing Man Festival",
-   "date": "2027-01-08",
-   "venue": "The Sylvee",
-   "checked": "2026-12-09T00:34:18.622Z"
-  },
-  "07006522E33965CD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 74,
-   "note": "2 box-office listed on the page, no count",
-   "name": "Joey's Song Presents The Freezing Man Festival",
-   "date": "2027-01-08",
-   "venue": "The Sylvee",
-   "checked": "2026-12-09T00:34:38.872Z"
-  },
-  "0700654FCB8E82E2": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 26,
-   "note": "1 box-office listed on the page, no count",
-   "name": "WI Folk Fest 2027",
-   "date": "2027-01-08",
-   "venue": "Majestic Theatre",
-   "checked": "2026-12-09T00:34:59.099Z"
-  },
-  "07006570BD1C3D75": {
-   "status": "available",
-   "primary": 386,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "WI Country Fest 2027",
-   "date": "2027-01-08",
-   "venue": "High Noon Saloon",
-   "checked": "2026-12-09T00:35:01.410Z"
-  },
-  "0700655598DB68DB": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.05,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Milwaukee Wave vs. St. Louis Ambush",
-   "date": "2027-01-08",
-   "venue": "UW–Milwaukee Panther Arena",
-   "checked": "2026-12-09T00:35:21.548Z"
-  },
-  "0700651BB3C430F9": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 71.55,
-   "note": "2 resale listed on the page",
-   "name": "Buena Vista Social Club (Touring)",
-   "date": "2027-01-08",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-09T00:35:41.649Z"
-  },
-  "070065579A6C4FB5": {
-   "status": "available",
-   "primary": 30,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "Broadway Bites - Pre Show Dining",
-   "date": "2027-01-08",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-09T00:35:43.591Z"
-  },
-  "170062F0FD786391": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Barry Manilow",
-   "date": "2026-12-18",
-   "venue": "Westgate International Theater",
-   "checked": "2026-12-09T00:36:03.793Z"
-  },
-  "39006497FB68E7DC": {
-   "status": "available",
-   "primary": 212,
-   "resale": 245,
-   "fromPrimary": 170,
-   "fromResale": 254,
-   "name": "Jeezy: The Legend of The Snowman",
-   "date": "2026-12-18",
-   "venue": "PH Live",
-   "checked": "2026-12-09T00:36:05.934Z"
-  },
-  "17006513D3C949FD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 72.2,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Dita Von Teese",
-   "date": "2026-12-18",
-   "venue": "Voltaire",
-   "checked": "2026-12-09T00:36:26.176Z"
-  },
-  "0F0064FB991E73A3": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 40.78,
-   "note": "3 resale listed on the page",
-   "name": "Portland Winterhawks vs Tri-City Americans",
-   "date": "2026-12-18",
-   "venue": "Veterans Memorial Coliseum",
-   "checked": "2026-12-09T00:36:46.358Z"
-  },
-  "3A006513D7FA266A": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 37.15,
-   "note": "34 box-office listed on the page, no count",
-   "name": "Texas Stars vs Chicago Wolves",
-   "date": "2026-12-18",
-   "venue": "H-E-B Center",
-   "checked": "2026-12-09T00:37:06.587Z"
-  },
-  "3A00655101205CA8": {
-   "status": "available",
-   "primary": 346,
-   "resale": 0,
-   "fromPrimary": 18.5,
-   "fromResale": null,
-   "name": "Antone's R&B Christmas: LaLa Brooks (The Crystals), Willie Buck & More",
-   "date": "2026-12-18",
-   "venue": "Antone's",
-   "checked": "2026-12-09T00:37:09.453Z"
-  },
-  "0F0064F6A4E6B43B": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 33.13,
-   "note": "7 box-office listed on the page, no count",
-   "name": "Everett Silvertips vs. Prince George Cougars",
-   "date": "2026-12-18",
-   "venue": "Angel of the Winds Arena",
-   "checked": "2026-12-09T00:37:29.649Z"
-  },
-  "0F00647AE238CEB8": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 37.35,
-   "note": "24 box-office listed on the page, no count",
-   "name": "Dusty Slay: The Neighborhood Guy",
-   "date": "2026-12-18",
-   "venue": "Moore Theatre",
-   "checked": "2026-12-09T00:37:49.820Z"
-  },
-  "0F006529AA9B94AD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 53.6,
-   "note": "34 box-office listed on the page, no count",
-   "name": "Jingle All The Gay!",
-   "date": "2026-12-18",
-   "venue": "Neptune Theatre",
-   "checked": "2026-12-09T00:38:10.001Z"
-  },
-  "1E0064C10D35DD02": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 27.85,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Hell's Belles - Highway to Hell's Belles",
-   "date": "2026-12-18",
-   "venue": "Knitting Factory",
-   "checked": "2026-12-09T00:38:30.039Z"
-  },
-  "0700651BBD39384E": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 50.09,
-   "note": "5 resale listed on the page",
-   "name": "Maybe Happy Ending (Touring)",
-   "date": "2026-12-18",
-   "venue": "Fox Cities P.A.C.",
-   "checked": "2026-12-09T00:38:50.237Z"
-  },
-  "060064FE44976DAB": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Home Free: Coming Home For The Holidays",
-   "date": "2026-12-18",
-   "venue": "Treasure Island Resort & Casino",
-   "checked": "2026-12-09T00:39:10.282Z"
-  },
-  "070065559910698D": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 34.05,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Milwaukee Wave vs. St. Louis Ambush",
-   "date": "2026-12-18",
-   "venue": "UW–Milwaukee Panther Arena",
-   "checked": "2026-12-09T00:39:30.368Z"
-  },
-  "07006507EAECDB99": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 23.7,
-   "note": "2 box-office listed on the page, no count",
-   "name": "Milwaukee Bucks vs. Phoenix Suns",
-   "date": "2026-12-18",
-   "venue": "Fiserv Forum",
-   "checked": "2026-12-09T00:39:50.565Z"
-  },
-  "070064D7DB3A7190": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Milwaukee Ballet Presents: The Nutcracker",
-   "date": "2026-12-18",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-09T00:40:10.747Z"
-  },
-  "0B00651FD9078753": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "The Nutcracker - San Diego's Favorite Holiday Tradition",
-   "date": "2026-12-19",
-   "venue": "The Magnolia",
-   "checked": "2026-12-09T00:40:30.768Z"
-  },
-  "0A0064B6BEAEA3C4": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Golden State Ballet Presents The Nutcracker",
-   "date": "2026-12-19",
-   "venue": "San Diego Civic Theatre",
-   "checked": "2026-12-09T00:40:50.997Z"
-  },
-  "0A006529A30B7BE2": {
-   "status": "available",
-   "primary": 12787,
-   "resale": 0,
-   "fromPrimary": 22.5,
-   "fromResale": null,
-   "name": "Holiday Wonderland at Petco Park",
-   "date": "2026-12-19",
-   "venue": "Petco Park",
-   "checked": "2026-12-09T00:40:52.883Z"
-  },
-  "0B00651FD902874D": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "The Nutcracker - San Diego's Favorite Holiday Tradition",
-   "date": "2026-12-19",
-   "venue": "The Magnolia",
-   "checked": "2026-12-09T00:41:12.935Z"
-  },
-  "0A006549E091C54A": {
-   "status": "available",
-   "primary": 69,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Shang Forbes",
-   "date": "2026-12-19",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-09T00:41:16.186Z"
-  },
-  "0A0064B6BEAAA3BC": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Golden State Ballet Presents The Nutcracker",
-   "date": "2026-12-19",
-   "venue": "San Diego Civic Theatre",
-   "checked": "2026-12-09T00:41:36.342Z"
-  },
-  "0A0064D7C0A97CF4": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "An Irish Christmas",
-   "date": "2026-12-19",
-   "venue": "Balboa Theatre",
-   "checked": "2026-12-09T00:41:56.480Z"
-  },
-  "0A0065410E3DD88C": {
-   "status": "available",
-   "primary": 329,
-   "resale": 3,
-   "fromPrimary": 18.75,
-   "fromResale": 30,
-   "name": "Faetooth & Glixen",
-   "date": "2026-12-19",
-   "venue": "SOMA",
-   "checked": "2026-12-09T00:41:58.732Z"
-  },
-  "0A0064C49E4767BD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 143.1,
-   "note": "kept from 2026-12-07: this run unknown (no inventory call)",
-   "name": "nimino: keep me awake tour w/ Massane",
-   "date": "2026-12-19",
-   "venue": "The Sound",
-   "checked": "2026-12-07T21:37:07.964Z",
-   "tried": "2026-12-09T00:42:18.894Z"
-  },
-  "0A00655DD78A7C4A": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Freestyle x Gigi De Lana",
-   "date": "2026-12-19",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-09T00:42:39.065Z"
-  },
-  "0A00655E933C4B3A": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Punchis! Punchis! Banda Rave (18+ w/ID)",
-   "date": "2026-12-19",
-   "venue": "House of Blues",
-   "checked": "2026-12-09T00:42:59.074Z"
-  },
-  "0A006549E095C555": {
-   "status": "available",
-   "primary": 75,
-   "resale": 0,
-   "fromPrimary": 25,
-   "fromResale": null,
-   "name": "Shang Forbes",
-   "date": "2026-12-19",
-   "venue": "Pechanga Resort Casino",
-   "checked": "2026-12-09T00:43:01.933Z"
-  },
-  "1E00652BB3A497CE": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 105.9,
-   "note": "kept from 2026-12-03: this run unknown (no inventory call)",
-   "name": "Tech N9ne",
-   "date": "2026-12-19",
-   "venue": "The Fillmore Auditorium",
-   "checked": "2026-12-03T01:01:08.510Z",
-   "tried": "2026-12-09T00:43:21.994Z"
-  },
-  "1E00650BB758B823": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 79.5,
-   "note": "32 box-office listed on the page, no count",
-   "name": "Denver Nuggets v Los Angeles Lakers",
-   "date": "2026-12-19",
-   "venue": "Ball Arena",
-   "checked": "2026-12-09T00:43:42.094Z"
-  },
-  "1E006522C53DC4E9": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 39.99,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Breathe Carolina",
-   "date": "2026-12-19",
-   "venue": "Summit Music Hall",
-   "checked": "2026-12-09T00:44:02.108Z"
-  },
-  "1E0064BE1B8317F3": {
-   "status": "available",
-   "primary": 258,
-   "resale": 0,
-   "fromPrimary": 10,
-   "fromResale": null,
-   "name": "Drag the River",
-   "date": "2026-12-19",
-   "venue": "Marquis Theater",
-   "checked": "2026-12-09T00:44:04.591Z"
-  },
-  "1E006503AD4BA898": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 29.95,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Face Vocal Band presents Christmas! Christmas!! Christmas!!!",
-   "date": "2026-12-19",
-   "venue": "Paramount Theatre",
-   "checked": "2026-12-09T00:44:24.607Z"
-  },
-  "1E006548C4DAAD0A": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 28.9,
-   "note": "19 box-office listed on the page, no count",
-   "name": "iZCALLi w/ El Jaguar de La Muerte",
-   "date": "2026-12-19",
-   "venue": "Ophelia's Electric Soapbox",
-   "checked": "2026-12-09T00:44:44.660Z"
-  },
-  "0D006437B45CCD06": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 91.45,
-   "note": "39 box-office listed on the page, no count",
-   "name": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
-   "date": "2026-12-19",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:45:04.682Z"
-  },
-  "0D00651BD7BAADCD": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 61,
-   "note": "39 box-office listed on the page, no count",
-   "name": "Death Becomes Her (Touring)",
-   "date": "2026-12-19",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:45:24.690Z"
-  },
-  "0D006437B461CD13": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 96.76,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
-   "date": "2026-12-19",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:45:44.812Z"
-  },
-  "0D006556DE1EB82D": {
-   "status": "available",
-   "primary": 897,
-   "resale": 0,
-   "fromPrimary": 11.25,
-   "fromResale": null,
-   "name": "Emo Christmas",
-   "date": "2026-12-19",
-   "venue": "Revolution Live",
-   "checked": "2026-12-09T00:45:47.338Z"
-  },
-  "0D0064BCAAC719A6": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 38.3,
-   "note": "40 box-office listed on the page, no count",
-   "name": "David Bisbal - Tour Eternos 2026",
-   "date": "2026-12-19",
-   "venue": "James L. Knight Center",
-   "checked": "2026-12-09T00:46:07.451Z"
-  },
-  "0D00651BD7BEADD7": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 61,
-   "note": "37 box-office listed on the page, no count",
-   "name": "Death Becomes Her (Touring)",
-   "date": "2026-12-19",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:46:27.599Z"
-  },
-  "0A00650CB198BC04": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 50.1,
-   "note": "40 resale listed on the page",
-   "name": "The Onion Holiday Bowl:  Arizona Vs Duke",
-   "date": "2026-12-28",
-   "venue": "Snapdragon Stadium",
-   "checked": "2026-12-09T00:47:07.908Z"
-  },
-  "1E0065542A52A975": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 69.99,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Magic Ultimates",
-   "date": "2026-12-28",
-   "venue": "Paramount Theatre",
-   "checked": "2026-12-09T00:47:28.028Z"
-  },
-  "1E00650BB75FB840": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 60.9,
-   "note": "30 box-office listed on the page, no count",
-   "name": "Denver Nuggets v Minnesota Timberwolves",
-   "date": "2026-12-28",
-   "venue": "Ball Arena",
-   "checked": "2026-12-09T00:47:48.191Z"
-  },
-  "0D0064D7E142E693": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 51.92,
-   "note": "40 box-office listed on the page, no count",
-   "name": "NUTCRACKER! Magical Christmas Ballet",
-   "date": "2026-12-28",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:48:08.377Z"
-  },
-  "0D0065376D4C2A26": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 5.75,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Miami Hurricanes Women's Basketball vs. Bethune-Cookman Wildcats",
-   "date": "2026-12-28",
-   "venue": "Watsco Center",
-   "checked": "2026-12-09T00:48:28.582Z"
-  },
-  "0D0064D7E148E6A2": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 51.92,
-   "note": "40 box-office listed on the page, no count",
-   "name": "NUTCRACKER! Magical Christmas Ballet",
-   "date": "2026-12-28",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:48:48.795Z"
-  },
-  "0D006532A1F78D5A": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 276.5,
-   "note": "36 box-office listed on the page, no count",
-   "name": "Maroon 5",
-   "date": "2026-12-28",
-   "venue": "Hard Rock Live",
-   "checked": "2026-12-09T00:49:09.036Z"
-  },
-  "3A00654C1BEE8A08": {
-   "status": "available",
-   "primary": 251,
-   "resale": 0,
-   "fromPrimary": 86.5,
-   "fromResale": null,
-   "name": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
-   "date": "2026-12-28",
-   "venue": "Antone's",
-   "checked": "2026-12-09T00:49:11.274Z"
-  },
-  "0F006537D0BEC861": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Lucy Darling Of The Holidays",
-   "date": "2026-12-28",
-   "venue": "Neptune Theatre",
-   "checked": "2026-12-09T00:49:31.309Z"
-  },
-  "07006572A42840B4": {
-   "status": "available",
-   "primary": 5000,
-   "resale": 0,
-   "fromPrimary": 18,
-   "fromResale": null,
-   "name": "UW-Oshkosh BSN Winter Classic",
-   "date": "2026-12-28",
-   "venue": "Oshkosh Arena",
-   "checked": "2026-12-09T00:49:33.463Z"
-  },
-  "07006515F8A6E148": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 27.96,
-   "note": "3 resale listed on the page",
-   "name": "Milwaukee Admirals vs. Rockford IceHogs",
-   "date": "2026-12-28",
-   "venue": "UW–Milwaukee Panther Arena",
-   "checked": "2026-12-09T00:49:53.691Z"
-  },
-  "070064F4A0BC256D": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "The Unauthorized Hallmark(ish) Parody Musical",
-   "date": "2026-12-28",
-   "venue": "Wilson Theater at Vogel Hall",
-   "checked": "2026-12-09T00:50:13.706Z"
-  },
-  "0A006553C98DA0B0": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 11.8,
-   "note": "2 box-office listed on the page, no count",
-   "name": "San Diego State Aztecs Women's Basketball vs Point Loma",
-   "date": "2026-12-29",
-   "venue": "Viejas Arena",
-   "checked": "2026-12-09T00:50:33.829Z"
-  },
-  "0A0064DE7B123C3D": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Elf the Musical (Touring)",
-   "date": "2026-12-29",
-   "venue": "San Diego Civic Theatre",
-   "checked": "2026-12-09T00:50:54.077Z"
-  },
-  "0A0064DBD6C4B032": {
-   "status": "presale",
-   "note": "page says not on sale yet",
-   "name": "The Jinkx & DeLa Holiday Show",
-   "date": "2026-12-29",
-   "venue": "Balboa Theatre",
-   "checked": "2026-12-09T00:51:14.326Z"
-  },
-  "1E0064EEB2F09F7E": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 108.4,
-   "note": "36 box-office listed on the page, no count",
-   "name": "Colorado Avalanche v St. Louis Blues",
-   "date": "2026-12-29",
-   "venue": "Ball Arena",
-   "checked": "2026-12-09T00:51:34.577Z"
-  },
-  "1E0065542D65AABA": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 69.99,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Magic Ultimates",
-   "date": "2026-12-29",
-   "venue": "Paramount Theatre",
-   "checked": "2026-12-09T00:51:54.687Z"
-  },
-  "0D00654DCBF79DE4": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 88.23,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Christmas Family Ball",
-   "date": "2026-12-29",
-   "venue": "Broward Center",
-   "checked": "2026-12-09T00:52:14.927Z"
-  },
-  "0D0065478FBE4A2A": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 11.5,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Miami Hurricanes Men's Basketball vs. North Carolina State Wolfpack",
-   "date": "2026-12-29",
-   "venue": "Watsco Center",
-   "checked": "2026-12-09T00:52:34.969Z"
-  },
-  "0D006532A41B91DA": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 276.5,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Maroon 5",
-   "date": "2026-12-29",
-   "venue": "Hard Rock Live",
-   "checked": "2026-12-09T00:52:55.224Z"
-  },
-  "0E00651BD86F8CE3": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 14.05,
-   "note": "1 box-office listed on the page, no count",
-   "name": "College Park Skyhawks vs. Capital City Go-Go",
-   "date": "2026-12-29",
-   "venue": "Gateway Center Arena",
-   "checked": "2026-12-09T00:53:15.452Z"
-  },
-  "0E00650592745298": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 45.65,
-   "note": "37 box-office listed on the page, no count",
-   "name": "Atlanta Hawks vs. Chicago Bulls",
-   "date": "2026-12-29",
-   "venue": "State Farm Arena",
-   "checked": "2026-12-09T00:53:35.608Z"
-  },
-  "0E0064C3DA5D25A5": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
-   "date": "2026-12-29",
-   "venue": "Gas South Arena",
-   "checked": "2026-12-09T00:53:55.749Z"
-  },
-  "040065047F4639A8": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 49.15,
-   "note": "6 box-office listed on the page, no count",
-   "name": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
-   "date": "2026-12-29",
-   "venue": "Allstate Arena",
-   "checked": "2026-12-09T00:54:15.788Z"
-  },
-  "040064F0908878D4": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 87.33,
-   "note": "28 resale listed on the page",
-   "name": "Chicago Blackhawks vs. Vegas Golden Knights",
-   "date": "2026-12-29",
-   "venue": "United Center",
-   "checked": "2026-12-09T00:54:35.888Z"
-  },
-  "04006545BFE0A961": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 15.3,
-   "note": "1 box-office listed on the page, no count",
-   "name": "UIC Flames Women's Basketball v Evansville",
-   "date": "2026-12-29",
-   "venue": "Credit Union 1 Arena",
-   "checked": "2026-12-09T00:54:56.022Z"
-  },
-  "040065047F5739D1": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 49.15,
-   "note": "32 box-office listed on the page, no count",
-   "name": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
-   "date": "2026-12-29",
-   "venue": "Allstate Arena",
-   "checked": "2026-12-09T00:55:16.063Z"
-  },
-  "1700650CDC8381C7": {
-   "status": "available",
-   "primary": 479,
-   "resale": 61,
-   "fromPrimary": 39,
-   "fromResale": 59,
-   "name": "Derek Hough Dance For The Holidays",
-   "date": "2026-12-29",
-   "venue": "Fontainebleau",
-   "checked": "2026-12-09T00:55:18.550Z"
-  },
-  "170064FFDB078C23": {
-   "status": "available",
-   "primary": 1078,
-   "resale": 1022,
-   "fromPrimary": 162.5,
-   "fromResale": 155,
-   "name": "Backstreet Boys: Into The Millennium",
-   "date": "2026-12-29",
-   "venue": "Sphere",
-   "checked": "2026-12-09T00:55:20.480Z"
-  },
-  "0F0065049D048F1D": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 45.98,
-   "note": "5 resale listed on the page",
-   "name": "Portland Trail Blazers vs. Brooklyn Nets",
-   "date": "2026-12-29",
-   "venue": "Moda Center",
-   "checked": "2026-12-09T00:55:40.560Z"
-  },
-  "3A00655540470F53": {
-   "status": "available",
-   "primary": 366,
-   "resale": 0,
-   "fromPrimary": 19.5,
-   "fromResale": null,
-   "name": "Benny Turner Album Release & Freddie King Celebration",
-   "date": "2026-12-29",
-   "venue": "Antone's",
-   "checked": "2026-12-09T00:55:43.194Z"
-  },
-  "0F006537D0C3C86D": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Lucy Darling Of The Holidays",
-   "date": "2026-12-29",
-   "venue": "Neptune Theatre",
-   "checked": "2026-12-09T00:56:03.313Z"
-  },
-  "07006572A45340E2": {
-   "status": "available",
-   "primary": 5000,
-   "resale": 0,
-   "fromPrimary": 18,
-   "fromResale": null,
-   "name": "UW-Oshkosh BSN Winter Classic",
-   "date": "2026-12-29",
-   "venue": "Oshkosh Arena",
-   "checked": "2026-12-09T00:56:05.406Z"
-  },
-  "070064BAE0295E52": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 27,
-   "note": "32 box-office listed on the page, no count",
-   "name": "Kwik Trip Holiday Face-Off presented by Toyota",
-   "date": "2026-12-29",
-   "venue": "Fiserv Forum",
-   "checked": "2026-12-09T00:56:25.569Z"
-  },
-  "070064F4A0C02576": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "The Unauthorized Hallmark(ish) Parody Musical",
-   "date": "2026-12-29",
-   "venue": "Wilson Theater at Vogel Hall",
-   "checked": "2026-12-09T00:56:45.743Z"
-  },
-  "0D00653713DFF955": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 40,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Ryan Castro Presents: Los Chorros Con Richy Tour",
-   "date": "2026-12-19",
-   "venue": "Kaseya Center",
-   "checked": "2026-12-09T00:57:05.956Z"
-  },
-  "0E006474CA2FE7CA": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 87,
-   "note": "36 box-office listed on the page, no count",
-   "name": "Atlanta Ballet Presents The Nutcracker",
-   "date": "2026-12-19",
-   "venue": "Cobb Energy Centre",
-   "checked": "2026-12-09T00:57:26.000Z"
-  },
-  "0E006511929D5C05": {
-   "status": "available",
-   "primary": 205,
-   "resale": 0,
-   "fromPrimary": 22,
-   "fromResale": null,
-   "name": "Heal The Hurt",
-   "date": "2026-12-19",
-   "venue": "The Masquerade",
-   "checked": "2026-12-09T00:57:28.448Z"
-  },
-  "0E00650592625266": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 55,
-   "note": "21 box-office listed on the page, no count",
-   "name": "Atlanta Hawks vs. Orlando Magic",
-   "date": "2026-12-19",
-   "venue": "State Farm Arena",
-   "checked": "2026-12-09T00:57:48.581Z"
-  },
-  "0E0064C3DA542570": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
-   "date": "2026-12-19",
-   "venue": "Gas South Arena",
-   "checked": "2026-12-09T00:58:08.696Z"
-  },
-  "0E006557EB9D4B62": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 14.2,
-   "note": "40 box-office listed on the page, no count",
-   "name": "Lovb Atlanta v Lovb San Francisco",
-   "date": "2026-12-19",
-   "venue": "Gateway Center Arena",
-   "checked": "2026-12-09T00:58:28.771Z"
-  },
-  "0E006474CA34E7D4": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 83.95,
-   "note": "34 box-office listed on the page, no count",
-   "name": "Atlanta Ballet Presents The Nutcracker",
-   "date": "2026-12-19",
-   "venue": "Cobb Energy Centre",
-   "checked": "2026-12-09T00:58:49.008Z"
-  },
-  "0E006515D8499BF8": {
-   "status": "available",
-   "primary": 26,
-   "resale": 0,
-   "fromPrimary": 55,
-   "fromResale": null,
-   "name": "Skyline Lounge Nutcracker",
-   "date": "2026-12-19",
-   "venue": "Cobb Energy Centre",
-   "checked": "2026-12-09T00:58:51.545Z"
-  },
-  "0E0064BAEA1A3949": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Celtic Woman: Silver Bells Christmas Tour 2026 With The ASO",
-   "date": "2026-12-19",
-   "venue": "Atlanta Symphony Hall",
-   "checked": "2026-12-09T00:59:11.665Z"
-  },
-  "0E00652AA8AFAB9B": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Penelope Road",
-   "date": "2026-12-19",
-   "venue": "Tabernacle",
-   "checked": "2026-12-09T00:59:31.877Z"
-  },
-  "0E006519CE44EF8B": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 141,
-   "note": "kept from 2026-11-29: this run unknown (no inventory call)",
-   "name": "Yacht Rock Revue - The 18th Annual Yacht Rock Holiday Special",
-   "date": "2026-12-19",
-   "venue": "Coca-Cola Roxy",
-   "checked": "2026-11-29T20:58:42.166Z",
-   "tried": "2026-12-09T00:59:52.060Z"
-  },
-  "0E0065081D709231": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 67.85,
-   "note": "2 box-office listed on the page, no count",
-   "name": "Jupiter Coyote",
-   "date": "2026-12-19",
-   "venue": "Buckhead Theatre",
-   "checked": "2026-12-09T01:00:12.290Z"
-  },
-  "0E00651FEE16247C": {
-   "status": "available",
-   "primary": 959,
-   "resale": 4,
-   "fromPrimary": 37,
-   "fromResale": 53.19,
-   "name": "Hoodrich Pablo Juan",
-   "date": "2026-12-19",
-   "venue": "Center Stage",
-   "checked": "2026-12-09T01:00:14.591Z"
-  },
-  "0E00653DAFECCEB1": {
-   "status": "available",
-   "primary": 289,
-   "resale": 0,
-   "fromPrimary": 16,
-   "fromResale": null,
-   "name": "Manic Wave",
-   "date": "2026-12-19",
-   "venue": "Vinyl",
-   "checked": "2026-12-09T01:00:17.719Z"
-  },
-  "0E0064EFEF211BEC": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "The Taylor Party: Taylor Swift Night | 18+",
-   "date": "2026-12-19",
-   "venue": "The Masquerade",
-   "checked": "2026-12-09T01:00:37.776Z"
-  },
-  "070064EDC1DD3626": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
-   "date": "2026-12-19",
-   "venue": "Nederlander Theatre",
-   "checked": "2026-12-09T01:00:57.916Z"
-  },
-  "0700645BE845ADF1": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 60.82,
-   "note": "6 resale listed on the page",
-   "name": "Bluey's Big Play (Chicago)",
-   "date": "2026-12-19",
-   "venue": "Cadillac Palace",
-   "checked": "2026-12-09T01:01:17.950Z"
-  },
-  "0700645BE850AE01": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 57.24,
-   "note": "3 resale listed on the page",
-   "name": "Bluey's Big Play (Chicago)",
-   "date": "2026-12-19",
-   "venue": "Cadillac Palace",
-   "checked": "2026-12-09T01:01:38.052Z"
-  },
-  "070064EDC1E63637": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 107.33,
-   "note": "16 resale listed on the page",
-   "name": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
-   "date": "2026-12-19",
-   "venue": "Nederlander Theatre",
-   "checked": "2026-12-09T01:01:58.219Z"
-  },
-  "0700645BE84BADF5": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 51.28,
-   "note": "kept from 2026-12-07: this run unknown (no inventory call)",
-   "name": "Bluey's Big Play (Chicago)",
-   "date": "2026-12-19",
-   "venue": "Cadillac Palace",
-   "checked": "2026-12-07T21:57:29.153Z",
-   "tried": "2026-12-09T01:02:18.292Z"
-  },
-  "040064FC3C21ED83": {
-   "status": "unknown",
-   "note": "no inventory call",
-   "name": "PBR: Unleash the Beast",
-   "date": "2026-12-19",
-   "venue": "United Center",
-   "checked": "2026-12-09T01:02:38.362Z"
-  },
-  "0400652FDE372471": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 32.05,
-   "note": "1 box-office listed on the page, no count",
-   "name": "Bruce in the USA",
-   "date": "2026-12-19",
-   "venue": "House of Blues",
-   "checked": "2026-12-09T01:02:58.558Z"
   },
   "070064EDC1E2362F": {
    "status": "soldout",
@@ -12045,28 +11140,6 @@
    "venue": "Fiserv Forum",
    "checked": "2026-12-09T02:23:33.443Z"
   },
-  "0700657EC52F58F1": {
-   "status": "available",
-   "primary": 45,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "Ballet Bites - Pre Show Dining",
-   "date": "2026-12-12",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-09T02:24:09.546Z"
-  },
-  "0700657EC53458F4": {
-   "status": "available",
-   "primary": 48,
-   "resale": 0,
-   "fromPrimary": 20,
-   "fromResale": null,
-   "name": "Ballet Bites - Pre Show Dining",
-   "date": "2026-12-12",
-   "venue": "Uihlein Hall",
-   "checked": "2026-12-09T02:24:11.738Z"
-  },
   "0A00657EE6D0A2B9": {
    "status": "available",
    "primary": 93,
@@ -12995,17 +12068,6 @@
    "venue": "Eddie's Attic",
    "checked": "2026-11-29T20:52:44.807Z"
   },
-  "TW14842433": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 39.96,
-   "note": "2 of 8 ticket types on sale, availability M, no count",
-   "name": "Temples: The Bliss Tour with Gift",
-   "date": "2026-12-12",
-   "venue": "Thalia Hall",
-   "checked": "2026-11-23T00:11:47.784Z"
-  },
   "0400652BB13CA30B": {
    "status": "available",
    "primary": 3124,
@@ -13131,17 +12193,6 @@
    "date": "2027-01-22",
    "venue": "Climate Pledge Arena",
    "checked": "2026-11-29T20:48:08.299Z"
-  },
-  "0F0064C4A020A1E8": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 155.54,
-   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
-   "name": "Seattle Kraken vs. Edmonton Oilers",
-   "date": "2027-03-13",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:20:12.178Z"
   },
   "0F0064C4A0E1A372": {
    "status": "soldout",
