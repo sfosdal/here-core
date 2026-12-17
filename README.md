@@ -34,6 +34,15 @@ To see the page in a browser:
 `node demo/make-events.mjs --fixture` rewrites `lambda/fixture-events.json`,
 the same 40 rows fixed at 2026-11-05.
 
+## First view and Big Crowds
+
+A site opens on Big Crowds unless its `city.js` sets `defaultPreset`
+(`'all'` for Show All, `'default'` for its Default view). Big Crowds keeps the
+venues of 2,000 seats or more (5,000 for an `area: 'town'` venue, or a
+festival ground), minus `expo` halls and the `groundsVenue`. A venue row with
+`crowds: true` is in Big Crowds whatever its size (APEX Everett, Steve
+2026-12-17). A site whose Big Crowds would be empty opens on Show All.
+
 ## No comments in what a site serves
 
 `scripts/strip-comments.mjs` is the last build step before a site's files are
