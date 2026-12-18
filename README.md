@@ -43,6 +43,17 @@ festival ground), minus `expo` halls and the `groundsVenue`. A venue row with
 `crowds: true` is in Big Crowds whatever its size (APEX Everett, Steve
 2026-12-17). A site whose Big Crowds would be empty opens on Show All.
 
+## Places to stay on the map
+
+A city whose `city.js` map block has `stay: true` gets a bed button on its Map
+view (Leavenworth, Steve 2026-12-18). `scripts/build-local-map.mjs` reads the
+hotels, motels, guest houses, chalets, hostels, apartments and campgrounds
+inside the map's frame from OpenStreetMap and keeps only those with their own
+website; they go into `local-map.json` as `stay`. The layer starts off and the
+visitor's choice is remembered. A tap shows the name, the kind and a link to
+the website. Rebuild the map (`node scripts/build-local-map.mjs`) after turning
+it on.
+
 ## No comments in what a site serves
 
 `scripts/strip-comments.mjs` is the last build step before a site's files are
