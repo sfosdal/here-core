@@ -1,0 +1,13 @@
+always  site/app.js
+always  site/filter.js
+always  site/qrcode.js
+always  site/cities.js
+always  site/embed.js
+present site/local-map.js
+present scripts/*.mjs
+present scripts/cffi-fetch.py
+styles  site/styles.css
+never   scripts/fetch-events.mjs
+never   scripts/sources.mjs
+never   scripts/sources.test.mjs
+never   scripts/city.test.mjs

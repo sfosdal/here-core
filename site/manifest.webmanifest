@@ -1,0 +1,13 @@
+{
+  "name": "Twin Peaks Events",
+  "short_name": "Twin Peaks",
+  "description": "What's on in Twin Peaks — here-core's made-up test town.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141a20",
+  "theme_color": "#141a20",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
