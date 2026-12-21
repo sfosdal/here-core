@@ -15,7 +15,6 @@
   "https://icicle.my.salesforce-sites.com/ticket/#/instances/a0FPH00000EzjeT2AR": "2026-12-20",
   "https://icicle.my.salesforce-sites.com/ticket/#/instances/a0FPH00000Ezjkv2AB": "2026-12-20",
   "https://icicle.my.salesforce-sites.com/ticket/#/instances/a0FPH00000F3iNF2AZ": "2026-12-20",
-  "https://icicle.my.salesforce-sites.com/ticket/#/instances/a0FPH00000FErAH2A1": "2026-12-20",
   "https://icicle.my.salesforce-sites.com/ticket/#/instances/a0Fjf000000InjpEAC": "2026-12-20",
   "https://icicle.org/icicle-events/": "2026-12-20",
   "https://leavenworth.org/christmastown": "2026-12-20",
@@ -59,16 +58,16 @@
   "https://wenatcheeriverinstitute.org/programs/community/red-barn-events.html": "2026-12-20"
  },
  "guard": {
-  "https://icicle.org/icicle-events/": "2026-12-17",
-  "https://leavenworth.org/festivals/": "2026-12-17",
-  "https://leavenworth.org/venue/leavenworth-festhalle/": "2026-12-17",
-  "https://leavenworthsummertheater.org/tickets": "2026-12-17",
-  "https://storm.wnba.com/schedule/": "2026-12-17",
-  "https://towntoyotacenter.com/": "2026-12-17",
-  "https://wenatcheeriverinstitute.org/programs/community/red-barn-events.html": "2026-12-17",
-  "https://www.nhl.com/kraken/schedule": "2026-12-17",
-  "https://www.reignfc.com/schedule": "2026-12-17",
-  "https://www.seahawks.com/schedule/": "2026-12-17",
-  "https://www.soundersfc.com/schedule/": "2026-12-17"
+  "https://icicle.org/icicle-events/": "2026-12-21",
+  "https://leavenworth.org/festivals/": "2026-12-21",
+  "https://leavenworth.org/venue/leavenworth-festhalle/": "2026-12-21",
+  "https://leavenworthsummertheater.org/tickets": "2026-12-21",
+  "https://storm.wnba.com/schedule/": "2026-12-21",
+  "https://towntoyotacenter.com/": "2026-12-21",
+  "https://wenatcheeriverinstitute.org/programs/community/red-barn-events.html": "2026-12-21",
+  "https://www.nhl.com/kraken/schedule": "2026-12-21",
+  "https://www.reignfc.com/schedule": "2026-12-21",
+  "https://www.seahawks.com/schedule/": "2026-12-21",
+  "https://www.soundersfc.com/schedule/": "2026-12-21"
  }
 }

@@ -38,6 +38,30 @@
    "time": "13:00",
    "url": "https://leavenworth.org/event/the-wild-and-magical-legends-of-christmas-reindeer-storytime-the-festhalle/2026-12-19/",
    "type": "concert"
+  },
+  {
+   "venue": "Front Street Park",
+   "title": "Live Holiday Music @ the Gazebo",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "url": "https://leavenworth.org/christmastown",
+   "type": "concert"
+  },
+  {
+   "venue": "Icicle Creek Center for the Arts",
+   "title": "WVSO + Columbia Chorale | Heaven & Nature Sing",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "url": "https://icicle.my.salesforce-sites.com/ticket/#/instances/a0FPH00000FErAH2A1",
+   "type": "concert"
+  },
+  {
+   "venue": "Leavenworth Festhalle",
+   "title": "Christmas Spectactular with Manuela Horn and her Slay-belles!",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "url": "https://leavenworth.org/christmastown",
+   "type": "concert"
   }
  ]
 }
