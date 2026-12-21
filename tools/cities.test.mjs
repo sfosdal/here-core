@@ -28,6 +28,10 @@ test('wrangler config per city', () => {
   assert.equal(c.name, 'leavenworth-here-events');
   assert.equal(c.assets.html_handling, 'none');
   assert.equal(c.assets.directory, 'site');
+  assert.equal(c.routes, undefined, 'not live: no custom domain');
+  const live = wranglerConfig('leavenworth', { live: true, host: 'leavenworth.here.events' });
+  assert.deepEqual(live.routes, [{ pattern: 'leavenworth.here.events', custom_domain: true }]);
+  assert.equal(live.workers_dev, true);
 });
 
 test('IndexNow key from the key file name', () => {
