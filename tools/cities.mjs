@@ -1,0 +1,78 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const CORE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const require = createRequire(import.meta.url);
+
+export const list = () => JSON.parse(readFileSync(path.join(CORE, 'tools', 'cities.json'), 'utf8'));
+
+export function city(name) {
+  const file = path.join(CORE, 'cities', name, 'site', 'city.js');
+  globalThis.window = globalThis;
+  delete globalThis.LQACity;
+  delete require.cache[file];
+  require(file);
+  const c = globalThis.LQACity;
+  return { name, tz: c.tz, site: c.site, host: new URL(c.site).host };
+}
+
+export function noonHourUtc(tz, day = new Date()) {
+  const fmt = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', hourCycle: 'h23' });
+  for (let h = 0; h < 24; h++) {
+    const t = new Date(Date.UTC(day.getUTCFullYear(), day.getUTCMonth(), day.getUTCDate(), h, 41));
+    if (Number(fmt.format(t)) === 12) return h;
+  }
+  return -1;
+}
+
+export function pick({ fired = '', only = '', cities = list(), tzOf = (n) => city(n).tz, day = new Date() } = {}) {
+  const names = Object.keys(cities);
+  if (only) {
+    if (!names.includes(only)) throw new Error(`no city ${only} in tools/cities.json`);
+    return [only];
+  }
+  if (!fired.trim()) return names;
+  const hour = Number(fired.trim().split(/\s+/)[1]);
+  return names.filter((n) => noonHourUtc(tzOf(n), day) === hour);
+}
+
+export const workerName = (name) => `${name}-here-events`;
+
+export const wranglerConfig = (name) => ({
+  name: workerName(name),
+  main: 'worker.mjs',
+  compatibility_date: '2026-12-01',
+  workers_dev: true,
+  preview_urls: false,
+  assets: { directory: 'site', html_handling: 'none', binding: 'ASSETS', not_found_handling: 'none' },
+});
+
+export function keyOf(files) {
+  return files.map((f) => /^([0-9a-f]{32})\.txt$/.exec(f)?.[1]).find(Boolean) || null;
+}
+
+export function indexNow(name, cities = list()) {
+  if (!cities[name]?.live) return null;
+  const key = keyOf(readdirSync(path.join(CORE, 'cities', name, 'site')));
+  return key ? { host: city(name).host, key } : null;
+}
+
+function main([cmd, arg]) {
+  if (cmd === 'pick') {
+    const chosen = pick({ fired: process.env.FIRED || '', only: process.env.ONLY || '' });
+    console.error(`fired as '${process.env.FIRED || ''}', only '${process.env.ONLY || ''}': ${chosen.join(', ') || 'no city'}`);
+    console.log(`cities=${JSON.stringify(chosen)}`);
+  } else if (cmd === 'wrangler') {
+    console.log(JSON.stringify(wranglerConfig(arg), null, 2));
+  } else if (cmd === 'indexnow') {
+    const n = indexNow(arg);
+    if (n) console.log(`host=${n.host}\nkey=${n.key}`);
+  } else {
+    console.error('usage: node tools/cities.mjs pick | wrangler <city> | indexnow <city>');
+    process.exit(2);
+  }
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main(process.argv.slice(2));

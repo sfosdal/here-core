@@ -1,0 +1,131 @@
+name: build & publish the cities
+
+on:
+  schedule:
+    - cron: '41 19 * * *'
+    - cron: '41 20 * * *'
+  workflow_dispatch:
+    inputs:
+      city:
+        description: 'build only this city (blank = the cities whose noon the schedule line is, or every city)'
+        required: false
+        default: ''
+      schedule:
+        description: 'test the noon gate: a cron line to act as (blank = no gate)'
+        required: false
+        default: ''
+      first_build:
+        description: 'first build of a city: publish even with no archive copy'
+        type: boolean
+        required: false
+        default: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      cities: ${{ steps.pick.outputs.cities }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - id: pick
+        env:
+          FIRED: ${{ github.event.schedule || inputs.schedule }}
+          ONLY: ${{ inputs.city }}
+        run: node tools/cities.mjs pick >> "$GITHUB_OUTPUT"
+  build:
+    needs: gate
+    if: needs.gate.outputs.cities != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        city: ${{ fromJSON(needs.gate.outputs.cities) }}
+    concurrency:
+      group: city-${{ matrix.city }}
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      issues: write
+    env:
+      CITY: ${{ matrix.city }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: astral-sh/setup-uv@v6
+      - name: Put the city together
+        run: |
+          echo "DIR=$RUNNER_TEMP/$CITY" >> "$GITHUB_ENV"
+          python3 tools/assemble.py "$CITY" "$RUNNER_TEMP/$CITY"
+      - name: Test
+        working-directory: ${{ env.DIR }}
+        run: node --test scripts/*.test.mjs
+      - name: Fetch & aggregate events
+        working-directory: ${{ env.DIR }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          ALLOW_NO_ARCHIVE: ${{ inputs.first_build && '1' || '' }}
+        run: node scripts/fetch-events.mjs
+      - name: Sitemap, robots.txt and event structured data
+        working-directory: ${{ env.DIR }}
+        run: node scripts/seo.mjs
+      - name: Keep the archive branch
+        working-directory: ${{ env.DIR }}
+        env:
+          REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          set -e
+          branch="archive/$CITY"
+          dir=$(mktemp -d)
+          if ! git clone -q --depth 1 --branch "$branch" "$REMOTE" "$dir" 2>/dev/null; then
+            echo "no $branch branch yet — creating it"
+            git init -q -b "$branch" "$dir"
+            git -C "$dir" remote add origin "$REMOTE"
+          fi
+          cp events-archive.json "$dir/"
+          if [ -f links-checked.json ]; then cp links-checked.json "$dir/"; fi
+          cd "$dir"
+          git add events-archive.json $( [ -f links-checked.json ] && echo links-checked.json )
+          if git diff --cached --quiet; then echo "archive unchanged"; exit 0; fi
+          n=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("events-archive.json")).events.length)')
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "Archive record: $n past events"
+          git push -q origin "$branch"
+          echo "$branch updated: $n past events"
+      - name: Stamp asset versions (cache busting)
+        working-directory: ${{ env.DIR }}
+        run: sed -i "s/__V__/${GITHUB_SHA::12}/g" site/index.html site/advertise.html site/faq.html site/about.html site/sources.html site/how.html
+      - name: Strip comments from the served files
+        working-directory: ${{ env.DIR }}
+        run: node scripts/strip-comments.mjs site
+      - name: Publish to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -e
+          node tools/cities.mjs wrangler "$CITY" > "$DIR/wrangler.jsonc"
+          cp tools/cloudflare/worker.mjs "$DIR/"
+          cp tools/cloudflare/_headers "$DIR/site/"
+          cd "$DIR"
+          npx --yes wrangler@4.176.0 deploy
+      - name: IndexNow ping
+        continue-on-error: true
+        run: |
+          eval "$(node tools/cities.mjs indexnow "$CITY")"
+          if [ -z "${host:-}" ]; then echo "$CITY is not served from Cloudflare yet: no ping"; exit 0; fi
+          curl -sS -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"$host\",\"key\":\"$key\",\"urlList\":[\"https://$host/\"]}" -o /dev/null -w "indexnow $host: HTTP %{http_code}\n"
+      - name: Report calls still failing after their retries
+        if: always()
+        continue-on-error: true
+        working-directory: ${{ env.DIR }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/failure-issue.mjs
