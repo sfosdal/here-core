@@ -29,6 +29,6 @@ async function summerTheater() {
 
 await build({
   feedUrl: 'https://leavenworth.here.events/events.json',
-  archiveUrl: 'https://raw.githubusercontent.com/sfosdal/leavenworth-events/archive/events-archive.json',
+  archiveUrl: 'https://raw.githubusercontent.com/sfosdal/here-core/refs/heads/archive/leavenworth/events-archive.json',
   primary: (s) => [...s.tmFirst, ...s.feedsFirst, townToyotaCenter, summerTheater],
 });
