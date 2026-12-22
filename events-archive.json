@@ -62,6 +62,22 @@
    "time": "17:00",
    "url": "https://leavenworth.org/christmastown",
    "type": "concert"
+  },
+  {
+   "venue": "Front Street Park",
+   "title": "Live Holiday Music @ the Gazebo",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "url": "https://leavenworth.org/christmastown",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Barn",
+   "title": "Solstice Star Watchers",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "url": "https://wenatcheeriverinstitute.org/event-calendar.html/event/2026/12/21/solstice-star-watchers/584740",
+   "type": "community"
   }
  ]
 }
