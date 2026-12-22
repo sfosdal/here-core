@@ -8126,6 +8126,33 @@
     "checked": "2026-12-19T20:09:10.213Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-21",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-21-2026/event/0A006529A3117BF6",
+   "tickets": {
+    "box": 1625,
+    "resale": 0,
+    "checked": "2026-12-20T20:54:26.639Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Nancarrow, Brawley, Matt Axton & Badmoon",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/nancarrow-brawley-matt-axton-belly-up-tickets/14342244",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T08:25:49.126Z",
+    "from": 18.8
+   }
   }
  ]
 }
