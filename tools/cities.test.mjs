@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { pick, noonHourUtc, wranglerConfig, keyOf, city, list } from './cities.mjs';
 
 const winter = new Date(Date.UTC(2026, 11, 21));
@@ -45,4 +46,15 @@ test('every listed city has a folder, a zone and a host', () => {
     assert.ok(c.tz && noonHourUtc(c.tz) >= 0, `${name} tz`);
     assert.match(c.host, /\.here\.events$/, `${name} host`);
   }
+});
+
+test('the workflow fires at every listed city\'s noon, winter and summer', () => {
+  const yml = readFileSync(new URL('../.github/workflows/cities.yml', import.meta.url), 'utf8');
+  const hours = new Set([...yml.matchAll(/cron: '(\d+) (\d+) \* \* \*'/g)].map((m) => Number(m[2])));
+  for (const name of Object.keys(list())) {
+    const { tz } = city(name);
+    for (const day of [winter, summer]) assert.ok(hours.has(noonHourUtc(tz, day)), `${name} noon ${noonHourUtc(tz, day)} UTC`);
+  }
+  for (const tz of ['America/New_York', 'America/Chicago', 'America/Denver', 'America/Los_Angeles', 'America/Anchorage', 'Pacific/Honolulu', 'America/Cancun', 'America/Puerto_Rico'])
+    for (const day of [winter, summer]) assert.ok(hours.has(noonHourUtc(tz, day)), `${tz} noon ${noonHourUtc(tz, day)} UTC`);
 });

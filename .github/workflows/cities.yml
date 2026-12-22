@@ -2,8 +2,13 @@ name: build & publish the cities
 
 on:
   schedule:
+    - cron: '41 16 * * *'
+    - cron: '41 17 * * *'
+    - cron: '41 18 * * *'
     - cron: '41 19 * * *'
     - cron: '41 20 * * *'
+    - cron: '41 21 * * *'
+    - cron: '41 22 * * *'
   workflow_dispatch:
     inputs:
       city:
@@ -41,7 +46,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 20
+      max-parallel: 2
       matrix:
         city: ${{ fromJSON(needs.gate.outputs.cities) }}
     concurrency:
@@ -74,7 +79,9 @@ jobs:
         run: node scripts/fetch-events.mjs
       - name: Sitemap, robots.txt and event structured data
         working-directory: ${{ env.DIR }}
-        run: node scripts/seo.mjs
+        run: |
+          node scripts/seo.mjs
+          if [ -f scripts/seo-places.mjs ]; then node scripts/seo-places.mjs; fi
       - name: Keep the archive branch
         working-directory: ${{ env.DIR }}
         env:
@@ -100,7 +107,10 @@ jobs:
           echo "$branch updated: $n past events"
       - name: Stamp asset versions (cache busting)
         working-directory: ${{ env.DIR }}
-        run: sed -i "s/__V__/${GITHUB_SHA::12}/g" site/index.html site/advertise.html site/faq.html site/about.html site/sources.html site/how.html
+        run: |
+          for f in site/index.html site/advertise.html site/faq.html site/about.html site/sources.html site/how.html; do
+            if [ -f "$f" ]; then sed -i "s/__V__/${GITHUB_SHA::12}/g" "$f"; fi
+          done
       - name: Strip comments from the served files
         working-directory: ${{ env.DIR }}
         run: node scripts/strip-comments.mjs site
