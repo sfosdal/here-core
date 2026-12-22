@@ -1,3 +1,35 @@
 {
-  "leavenworth": { "live": true }
+  "bend": {
+    "live": false
+  },
+  "eugene": {
+    "live": false
+  },
+  "forks": {
+    "live": false
+  },
+  "lasvegas": {
+    "live": false
+  },
+  "leavenworth": {
+    "live": true
+  },
+  "portangeles": {
+    "live": false
+  },
+  "portland": {
+    "live": false
+  },
+  "pullman": {
+    "live": false
+  },
+  "salem": {
+    "live": false
+  },
+  "sandiego": {
+    "live": false
+  },
+  "spokane": {
+    "live": false
+  }
 }
