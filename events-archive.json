@@ -1,0 +1,677 @@
+{
+ "events": [
+  {
+   "venue": "Tower Theatre",
+   "title": "TAIKOPROJECT",
+   "date": "2026-10-21",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/taikoproject-10-21-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Midtown Ballroom",
+   "title": "Michael Franti Trio",
+   "date": "2026-10-21",
+   "time": "20:00:00",
+   "url": "https://midtownballroom.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Glitterfox Thursday Show",
+   "date": "2026-10-22",
+   "time": "19:00",
+   "url": "https://www.bendticket.com/events/glitterfox-friday-show-10-22-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Glitterfox Friday Show",
+   "date": "2026-10-23",
+   "time": "19:00",
+   "url": "https://www.bendticket.com/events/glitterfox-10-23-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Ballet Bend Presents - Tentacle Tribe",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/ballet-bend-presents---tentacle-tribe-10-23-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Cytrus & Mamasboy",
+   "date": "2026-10-23",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/"
+  },
+  {
+   "venue": "Midtown Ballroom",
+   "title": "It's A 2000's (Halloween) Party: Bend",
+   "date": "2026-10-23",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/its-a-2000s-halloween-party-midtown-tickets/14307174"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Ballet Bend Presents - Tentacle Tribe",
+   "date": "2026-10-24",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/ballet-bend-presents---tentacle-tribe-10-24-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Silver Moon Brewing",
+   "title": "Jay Webb, Lil Man J",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/jay-webb-lil-man-j-silver-moon-brewing-tickets/14192714",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Stella Heath: The Billie Holiday Project",
+   "date": "2026-10-25",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/stella-heath-the-billie-holiday-project-10-25-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Blitzkid",
+   "date": "2026-10-26",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Warren Miller's Days Off",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/warren-millers-days-off-10-29-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Steely Dead",
+   "date": "2026-10-29",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Warren Miller's Days Off",
+   "date": "2026-10-30",
+   "time": "18:00",
+   "url": "https://www.towertheatre.org/event/warren-millers-days-off-10-30-at-6-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Halloween Party! David Jacobs-Strain and the Crunk Mt. Boys with Christopher Worth",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://bendticket.com/e/belfry-halloween-extravaganza-with-david-jacob-str",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Warren Miller's Days Off",
+   "date": "2026-10-30",
+   "time": "21:00",
+   "url": "https://www.towertheatre.org/event/warren-millers-days-off-10-26-at-9-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Pigs On The Wing: Beyond Pompeii",
+   "date": "2026-10-31",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/pigs-on-the-wing-beyond-pompeii",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Quality Ski Time Film Tour",
+   "date": "2026-11-02",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/quality-ski-time-film-tour-11-2-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Skeleton Crewe Quintet",
+   "date": "2026-11-03",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "John Scofield’s “Electrospective“ featuring Oteil Burbridge, Larry Goldings & Adam Deitch",
+   "date": "2026-11-04",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/john-scofields-electrospective-featuring-oteil-burbridge-larry-goldings-adam-deitch",
+   "type": "arts"
+  },
+  {
+   "venue": "Midtown Ballroom",
+   "title": "Railroad Earth",
+   "date": "2026-11-05",
+   "time": "20:00:00",
+   "url": "https://midtownballroom.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Let’s Dance! A Community Social Dance with Outlaw Strings",
+   "date": "2026-11-06",
+   "time": "18:30",
+   "url": "https://citizens4community.com/events/lets-dance-nov-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Fan Halen",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/fan-halen-11-6-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Domino Room",
+   "title": "The Last Revel, Quattlebaum",
+   "date": "2026-11-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-last-revel-quattlebaum-domino-room-tickets/14244034",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Stop Light Observations",
+   "date": "2026-11-06",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Fab Four: Tribute to the Beatles’ featuring the music of A Hard Day's Night and the Hits",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/the-fab-four-tribute-to-the-beatles-featuring-the-music-of-a-hard-days-night-and-the-hits",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Jeffrey Martin w/Sam Weber",
+   "date": "2026-11-08",
+   "time": "19:00",
+   "url": "https://bendticket.com/e/jeffrey-martin-w-sam-weber",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Marc Broussard with support from Cristina Vane",
+   "date": "2026-11-08",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/marc-broussard-11-8-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "First Descent: Kayaking the Klamath",
+   "date": "2026-11-10",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/kayaking-the-klamath-11-10-27",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Jeffrey Foucault",
+   "date": "2026-11-11",
+   "time": "19:00",
+   "url": "https://bendticket.com/e/jeffrey-foucault",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Clay Street Unit",
+   "date": "2026-11-11",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/"
+  },
+  {
+   "venue": "Old St. Francis School",
+   "title": "Members’ Reception for Music By Hand",
+   "date": "2026-11-12",
+   "time": "17:00",
+   "url": "https://www.deschuteshistory.org/exhibits/",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Girl Winter",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/girl-winter-11-12-2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Silverada",
+   "date": "2026-11-12",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Page to Screen: WONKA!",
+   "date": "2026-11-13",
+   "time": "18:00",
+   "url": "https://www.towertheatre.org/event/page-to-screen-wonka-11-13-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Emily Scott Robinson",
+   "date": "2026-11-14",
+   "time": "19:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Bend Comedy Festival Presents: Bo Johnson",
+   "date": "2026-11-14",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/bo-johnson-11-14-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Goodnight, Texas",
+   "date": "2026-11-14",
+   "time": "20:00",
+   "url": "https://P44P.biz",
+   "type": "concert"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "SFF Presents: Showman & Coole",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "url": "https://aftontickets.com/showman-coole",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Solas",
+   "date": "2026-11-15",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/solas-11-15-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "An Evening With David Sedaris",
+   "date": "2026-11-16",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/an-evening-with-david-sedaris-11-16-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Old St. Francis School",
+   "title": "November History Pub: The Deschutes River; A History",
+   "date": "2026-11-17",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/274812-the-deschutes-river-a-history",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "An Evening With David Sedaris",
+   "date": "2026-11-17",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/an-evening-with-david-sedaris-11-17-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Bombargo",
+   "date": "2026-11-17",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Old St. Francis School",
+   "title": "Transgressors Exhibit Opening Reception",
+   "date": "2026-11-18",
+   "time": "17:00",
+   "url": "https://www.deschuteshistory.org/event/transgressors-exhibit-opening-reception/",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/nutcracker-magical-christmas-ballet-11-18-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "The Cactus Blossoms",
+   "date": "2026-11-18",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Sketch and Release",
+   "date": "2026-11-19",
+   "time": "18:00",
+   "url": "https://links.sketchandrelease.net/bel",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Powderhound: COAC Homegrown Winter Film Festival and Fundraiser",
+   "date": "2026-11-19",
+   "time": "18:30",
+   "url": "https://www.towertheatre.org/event/powderhound-coac-homegrown-winter-film-festival-and-fundraiser-11-19-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Midtown Ballroom",
+   "title": "Berner",
+   "date": "2026-11-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/berner-midtown-tickets/14339324",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-22T19:54:25.371Z"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Pick Up The Pieces: A Celebration of Motown & Classic Soul",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/pick-up-the-pieces-a-celebration-of-motown-classic-soul",
+   "type": "arts"
+  },
+  {
+   "venue": "Domino Room",
+   "title": "Graham Barham, FULLER",
+   "date": "2026-11-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/graham-barham-fuller-domino-room-tickets/14989033",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:50.519Z",
+    "from": 27.21
+   }
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Josh Teed",
+   "date": "2026-11-20",
+   "time": "20:15:00",
+   "url": "https://www.volcanictheatre.com/"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "The Smoke Drifters – “Headwaters” Album Release Party",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://bendticket.com/e/smoke-drifters",
+   "type": "concert"
+  },
+  {
+   "venue": "Midtown Ballroom",
+   "title": "GWAR, Midnight, Mac Sabbath, Nailed Shut",
+   "date": "2026-11-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/gwar-midnight-mac-sabbath-nailed-midtown-tickets/14877553",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:23:46.183Z",
+    "from": 43.68
+   }
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Schism, a Tribute to Tool",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/schism-a-tribute-to-tool",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Scott Bradlee’s Postmodern Jukebox – The Future Is Vintage World Tour",
+   "date": "2026-11-22",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/scott-bradlees-postmodern-jukebox---the-future-is-vintage-world-tour-11-22-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-28",
+   "time": "13:30",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-28-26-at-130-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-28-26-6-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-29",
+   "time": "12:00",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-29-26-12-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-29",
+   "time": "15:30",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-29-26-330-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Jake Shimabukuro Holidays in Hawaii",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/jake-shimabukuro-holidays-in-hawaii-12-1-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Cat Clyde w/ Dean Johnson",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "COYO Winter 2026 Concert",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/coyo-winter-2026-concert-12-2-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Reb and the Good News",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://bendticket.com/e/reb-and-the-good-news",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Winter Lantern: Legend of Caerwyn",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/holiday-magic---the-winter-lantern---legend-of-caerwyn-12-5-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Smells Like Nirvana",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Winter Lantern: Legend of Caerwyn",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.towertheatre.org/event/the-winter-lantern-legend-of-caerwyn-12-6-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Rock The Holidays with Concert Rock Violinist Aaron Meyer",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/rock-the-holidays-with-aaron-meyer-12-9-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "A John Prine Christmas with Jenner Fox Band",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/the-jenner-fox-band-12-10-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Let’s Watch! Holiday Movie Bingo",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://citizens4community.com/events/holiday-movie-bingo",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Broadway In Bend",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/broadway-in-bend-12-11-2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Old St. Francis School",
+   "title": "Holiday Gelatin Salad Show 2026",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://deschuteshistory.org/event/290401/",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Central Oregon Mastersingers: Deck the Halls",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/central-oregon-mastersingers-deck-the-halls-12-12-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "SFF Presents Two Runner with Opener: Trinity Jane",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://aftontickets.com/TwoRunner",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Central Oregon Mastersingers: Deck the Halls",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://www.towertheatre.org/event/central-oregon-mastersingers-deck-the-halls-12-13-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Funhouse Tour 2: Making Movies & Rizo",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://bendticket.ticketsauce.com/e/making-movies-w-rizo",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: Symphony of Lights",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/the-nutcracker-symphony-of-lights-12-14-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Swingin' Tower Christmas",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/swingin-tower-christmas-12-18-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Never Come Down w/ Skillethead, NIGHT 1 (Seated) – Solstice Celebration!",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://bendticket.ticketsauce.com/e/never-come-down-w-skillethead-night-1-seated",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Swingin' Tower Christmas",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/swingin-tower-christmas-12-19-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Never Come Down w/ Skillethead, NIGHT 2 (Standing) – Solstice Celebration!",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://bendticket.ticketsauce.com/e/never-come-down-w-skillethead-night-2-standing",
+   "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Swingin' Tower Christmas",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://www.towertheatre.org/event/swingin-tower-christmas12-20-26",
+   "type": "arts"
+  }
+ ]
+}
