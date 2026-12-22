@@ -1,0 +1,359 @@
+{
+ "events": [
+  {
+   "venue": "Kibbie Dome",
+   "title": "Idaho Vandals Football vs Lamar Cardinals",
+   "date": "2026-09-12",
+   "time": "13:00:00",
+   "url": "https://govandals.com/sports/football/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State Cougars Football vs Duquesne Dukes",
+   "date": "2026-09-19",
+   "time": "12:30:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "USA Net"
+    ]
+   }
+  },
+  {
+   "venue": "Kibbie Dome",
+   "title": "Idaho Vandals Football vs Abilene Christian Wildcats",
+   "date": "2026-09-19",
+   "time": "13:00:00",
+   "url": "https://govandals.com/sports/football/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State Cougars Football vs Arizona Wildcats",
+   "date": "2026-09-26",
+   "time": "16:30:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   }
+  },
+  {
+   "venue": "Kibbie Dome",
+   "title": "Idaho Vandals Football vs Montana State Bobcats",
+   "date": "2026-10-02",
+   "time": "19:30:00",
+   "url": "https://govandals.com/sports/football/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN"
+    ]
+   }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State Cougars Football vs Fresno State Bulldogs",
+   "date": "2026-10-03",
+   "time": "18:30:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "USA Net"
+    ]
+   }
+  },
+  {
+   "venue": "Bohler Gymnasium",
+   "title": "Washington State Cougars Womens Volleyball vs. Colorado State University Rams Womens Volleyball",
+   "date": "2026-10-22",
+   "time": "19:30:00",
+   "url": "https://wsucougars.com/sports/womens-volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Kibbie Dome",
+   "title": "Idaho Vandals Football vs Southern Utah Thunderbirds",
+   "date": "2026-10-24",
+   "time": "14:00:00",
+   "url": "https://govandals.com/sports/football/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State Cougars Football vs Boise State Broncos",
+   "date": "2026-10-24",
+   "time": "15:00:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "USA Net"
+    ]
+   }
+  },
+  {
+   "venue": "Beasley Coliseum",
+   "title": "Washington State Cougars Basketball vs Davidson Wildcats",
+   "date": "2026-11-02",
+   "time": "18:00:00",
+   "url": "https://wsucougars.com/sports/mens-basketball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs George Fox Bruins",
+   "date": "2026-11-02",
+   "time": "19:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Kibbie Dome",
+   "title": "Idaho Vandals Football vs. Eastern Washington Eagles Football",
+   "date": "2026-11-07",
+   "time": "14:00:00",
+   "url": "https://govandals.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Clearwater River Casino",
+   "title": "Clearwater Combat MMA",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://crcasino.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Lincoln (CA) Oaklanders",
+   "date": "2026-11-08",
+   "time": "14:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Bohler Gymnasium",
+   "title": "Washington State Cougars Womens Volleyball vs. Utah State Aggies Womens Volleyball",
+   "date": "2026-11-12",
+   "time": "18:00:00",
+   "url": "https://wsucougars.com/sports/womens-volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Cal Poly Mustangs",
+   "date": "2026-11-13",
+   "time": "17:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Beasley Coliseum",
+   "title": "Washington State Cougars Basketball vs Northwest University Eagles",
+   "date": "2026-11-14",
+   "time": "10:00:00",
+   "url": "https://wsucougars.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "Kibbie Dome",
+   "title": "Idaho Vandals Football vs. UC Davis Aggies Football",
+   "date": "2026-11-14",
+   "time": "13:00:00",
+   "url": "https://govandals.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State  Cougars Football vs. Colorado State University Rams Football",
+   "date": "2026-11-14",
+   "time": "19:30:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBSSN"
+    ]
+   }
+  },
+  {
+   "venue": "Bohler Gymnasium",
+   "title": "Washington State Cougars Womens Volleyball vs. Boise State Broncos Womens Volleyball",
+   "date": "2026-11-17",
+   "time": "17:00:00",
+   "url": "https://wsucougars.com/sports/womens-volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bohler Gymnasium",
+   "title": "Washington State Cougars Womens Volleyball vs. Gonzaga Bulldogs Womens Volleyball",
+   "date": "2026-11-19",
+   "time": "18:00:00",
+   "url": "https://wsucougars.com/sports/womens-volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Cal State Bakersfield Roadrunners",
+   "date": "2026-11-20",
+   "time": "18:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Dickinson State Blue Hawks",
+   "date": "2026-11-23",
+   "time": "18:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Beasley Coliseum",
+   "title": "Washington State Cougars Basketball vs Sam Houston Bearkats",
+   "date": "2026-11-24",
+   "time": "18:00:00",
+   "url": "https://wsucougars.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "Beasley Coliseum",
+   "title": "Washington State Cougars Basketball vs Idaho Vandals",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://wsucougars.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State  Cougars Football vs. Oregon State Beavers Football",
+   "date": "2026-11-28",
+   "time": "15:30:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
+  },
+  {
+   "venue": "Beasley Coliseum",
+   "title": "Washington State Cougars Basketball vs North Dakota State Bison",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://wsucougars.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs North Dakota State Bison",
+   "date": "2026-12-08",
+   "time": "18:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Clearwater River Casino",
+   "title": "Thompson Square",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://crcasino.com/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Northwest Indian RedHawks",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  }
+ ]
+}
