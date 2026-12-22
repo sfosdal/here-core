@@ -672,6 +672,22 @@
    "time": "14:00",
    "url": "https://www.towertheatre.org/event/swingin-tower-christmas12-20-26",
    "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: Symphony of Lights - New Show Added!",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "url": "https://www.towertheatre.org/event/the-nutcracker-symphony-of-lights---new-show-added-12-21-4pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: Symphony of Lights",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/the-nutcracker-symphony-of-lights-12-21-26",
+   "type": "arts"
   }
  ]
 }
