@@ -1,0 +1,468 @@
+{
+ "events": [
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Cozy Comedy Presents: Gary Gulman: The Grandiloquent Tour",
+   "date": "2026-10-14",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/cozy-comedy-presents-gary-gulman-the-grandiloquent-tour/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-16",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-16/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Afro-Cuban All Stars",
+   "date": "2026-10-16",
+   "time": "20:00",
+   "url": "https://fieldhallevents.org/event/afro-cuban-all-stars/2026-10-16/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-17",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-17/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Afro-Cuban All Stars",
+   "date": "2026-10-17",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/afro-cuban-all-stars/2026-10-17/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Afro-Cuban All Stars",
+   "date": "2026-10-18",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/afro-cuban-all-stars/2026-10-18/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-19",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-19/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-20",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-20/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-21",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-21/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Lyle Lovett and His Small Large Band",
+   "date": "2026-10-21",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/lyle-lovett-and-his-small-large-band/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-22",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-22/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-23",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-23/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Olympic Peninsula Humane Society Presents: The Magic of Motown",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/olympic-peninsula-humane-society-presents-the-magic-of-motown/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Everyone Deserves To Be Seen",
+   "date": "2026-10-24",
+   "time": "10:00",
+   "url": "https://fieldhallevents.org/event/everyone-deserves-to-be-seen-2/2026-10-24/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Field Hall and Port Book & News Present: Port Angeles Book Fest",
+   "date": "2026-10-24",
+   "time": "13:00",
+   "url": "https://fieldhallevents.org/event/field-hall-and-port-book-news-present-port-angeles-book-fest/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Fall Crawl at Field Hall: in Partnership with the Port Angeles Waterfront District",
+   "date": "2026-10-24",
+   "time": "17:00",
+   "url": "https://fieldhallevents.org/event/fall-crawl-at-field-hall-in-partnership-with-the-port-angeles-waterfront-district/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Films @ Field Hall: Little Shop of Horrors",
+   "date": "2026-10-28",
+   "time": "18:30",
+   "url": "https://fieldhallevents.org/event/little-shop-of-horrors/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "National Geographic Live: Battling Bloodsuckers with Ryan Carney",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/battling-bloodsuckers-with-ryan-carney/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Spain Flamenco Arts: Marta Gálvez with the show La Velada",
+   "date": "2026-10-30",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/spain-flamenco-arts-la-velada/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Haunted Theater Experience & Downtown Trick-or-Treat",
+   "date": "2026-10-31",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/haunted-theater/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "All-Ages Halloween Party",
+   "date": "2026-10-31",
+   "time": "16:00",
+   "url": "https://fieldhallevents.org/event/all-ages-halloween-party/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Hot Damn Scandal - Heebie and the Jeebies Halloween",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://fieldhallevents.org/event/hot-damn-scandal-heebie-and-the-jeebies-halloween/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Ghost Stories: Opening night performance for the 27th Annual Forest Storytelling Festival",
+   "date": "2026-11-05",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/ghost-stories-opening-night-performance-for-the-27th-annual-forest-storytelling-festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Story People of Clallam County with Field Hall: 27th Annual Forest Storytelling Festival, Friday Morning Segment",
+   "date": "2026-11-06",
+   "time": "09:00",
+   "url": "https://fieldhallevents.org/event/forest-storytelling-festival-friday-morning/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Story People of Clallam County with Field Hall: 27th Annual Forest Storytelling Festival, Friday Afternoon Segment",
+   "date": "2026-11-06",
+   "time": "13:45",
+   "url": "https://fieldhallevents.org/event/forest-storytelling-festival-friday-afternoon/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Gallery Opening: Natural Structures | A Solo Exhibition by Steve Belz",
+   "date": "2026-11-06",
+   "time": "17:00",
+   "url": "https://fieldhallevents.org/event/natural-structures/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Story People of Clallam County with Field Hall: 27th Annual Forest Storytelling Festival, Friday Evening Performance",
+   "date": "2026-11-06",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/forest-storytelling-festival-friday-performance/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "27th Annual Forest Storytelling Festival: Pacific Northwest Storytelling Community Open House",
+   "date": "2026-11-07",
+   "time": "09:00",
+   "url": "https://fieldhallevents.org/event/pnw-storytelling-community-open-house/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Story People of Clallam County with Field Hall: 27th Annual Forest Storytelling Festival, Saturday Morning Segment",
+   "date": "2026-11-07",
+   "time": "10:30",
+   "url": "https://fieldhallevents.org/event/forest-storytelling-festival-saturday-morning/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Story People of Clallam County with Field Hall: 27th Annual Forest Storytelling Festival, Final Festival Performance",
+   "date": "2026-11-07",
+   "time": "13:45",
+   "url": "https://fieldhallevents.org/event/forest-storytelling-festival-final-performance/",
+   "type": "community"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Benjamin Hunter Band",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/benjamin-hunter/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Free Jazz Sunday with L Dowdell Chamber Jazz",
+   "date": "2026-11-08",
+   "time": "12:00",
+   "url": "https://fieldhallevents.org/event/free-jazz-sunday-7/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Open Mic Monday with Port Angeles Community Players",
+   "date": "2026-11-09",
+   "time": "18:00",
+   "url": "https://fieldhallevents.org/event/port-angeles-community-players/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "The Way Out: A film presented by The Hurricane Ridge Winter Sports Education Foundation",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/the-way-out-a-film-presented-by-the-hurricane-ridge-winter-sports-education-foundation-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Battle of the Bands",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/battle-of-the-bands/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Mermaid Storytime with NOLS",
+   "date": "2026-11-18",
+   "time": "17:30",
+   "url": "https://fieldhallevents.org/event/mermaid-storytime-with-nols/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Films @ Field Hall: The Little Mermaid (Sing-Along!)",
+   "date": "2026-11-18",
+   "time": "18:30",
+   "url": "https://fieldhallevents.org/event/the-little-mermaid-sing-along/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Bob Marley: How Reggae Changed the World",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/bob-marley-how-reggae-changed-the-world/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Five Star Tributes Presents: America Again & Near Diamond",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/near-diamond-america-again/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "46th Annual Seattle International Comedy Competition",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/46th-annual-seattle-international-comedy-competition/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Port Angeles City Ballet & JFFA Present: The Nutcracker",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/port-angeles-city-ballet-jffa-present-the-nutcracker/2026-12-04/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Port Angeles City Ballet & JFFA Present: The Nutcracker",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/port-angeles-city-ballet-jffa-present-the-nutcracker/2026-12-05/1/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Port Angeles City Ballet & JFFA Present: The Nutcracker",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/port-angeles-city-ballet-jffa-present-the-nutcracker/2026-12-05/2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Port Angeles City Ballet & JFFA Present: The Nutcracker",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/port-angeles-city-ballet-jffa-present-the-nutcracker/2026-12-06/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Winter Storytime with NOLS",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "url": "https://fieldhallevents.org/event/winter-storytime/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Films @ Field Hall: The Muppets Christmas Carol",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "url": "https://fieldhallevents.org/event/films-field-hall-the-muppets-christmas-carol/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Moon Coin Productions Presents: An ABBA Christmas with Abra Cadabra",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/moon-coin-productions-presents-an-abba-christmas-with-abra-cadabra/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Christmas in Washington Presents: Geoffrey Castle's Celtic Christmas 20th Anniversary Tour",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://fieldhallevents.org/event/christmas-in-washington-presents-geoffrey-castles-celtic-christmas-20th-anniversary-tour/2026-12-12/4/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Christmas in Washington Presents: Geoffrey Castle's Celtic Christmas 20th Anniversary Tour",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/christmas-in-washington-presents-geoffrey-castles-celtic-christmas-20th-anniversary-tour/2026-12-12/2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "December Free Jazz Sunday with Jessie Lee & Jazz Co featuring Chris Spillman, Sponsored by Hallett Advisors",
+   "date": "2026-12-13",
+   "time": "11:30",
+   "url": "https://fieldhallevents.org/event/free-jazz-sunday-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Music On The Strait Presents Holiday Baroque: Rachell Ellen Wong plays Vivaldi's Four Seasons",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/holiday-baroque/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Open Mic Monday with Deadwood Revival",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://fieldhallevents.org/event/deadwood-revival-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Northwinds Homeschool Band Winter Concert",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/northwinds-homeschool-band-winter-concert/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Allen Fitzpatrick's “A Christmas Carol”",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/a-christmas-carol-a-jffa-in-harmony-event-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Peter Rowan w/ Sam Grisman Project",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/peter-rowan-sam-grisman-project/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Sequim City Band Presents: TubaChristmas",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://fieldhallevents.org/event/tubachristmas/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Amanda Lynn Bacon: Tinsel & Twang",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Amanda Lynn Bacon: Tinsel & Twang",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/2/",
+   "type": "concert"
+  }
+ ]
+}
