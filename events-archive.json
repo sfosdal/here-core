@@ -6645,6 +6645,62 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280438-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-21",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-21",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Kris Deelane Full Moon Celebration Series",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279770-kris-deelane-full-moon-celebration-series",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "MAE.SUN 6th Annual Winter Solstice Party",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
+   "type": "concert"
   }
  ]
 }
