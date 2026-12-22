@@ -1,0 +1,390 @@
+{
+ "events": [
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Ingrid Michaelson",
+   "date": "2026-10-21",
+   "time": "19:30:00",
+   "url": "https://elsinoretheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Angel Street (Gaslight)",
+   "date": "2026-10-22",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3201",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Angel Street (Gaslight)",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3201",
+   "type": "arts"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "90's/Y2K Skate Night",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037239/90-s-y2-k-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Michael Franti Trio",
+   "date": "2026-10-23",
+   "time": "20:00:00",
+   "url": "https://elsinoretheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Angel Street (Gaslight)",
+   "date": "2026-10-24",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3201",
+   "type": "arts"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Amy Bruni: Walking with Ghosts",
+   "date": "2026-10-27",
+   "time": "19:30:00",
+   "url": "https://elsinoretheatre.com/"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Halloween Costume Skate Night",
+   "date": "2026-10-30",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037245/halloween-costume-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Leonid & Friends",
+   "date": "2026-11-01",
+   "time": "19:30:00",
+   "url": "https://www.etix.com/ticket/p/52417573/leonid-friends-2026-tour-salem-elsinore-theatre",
+   "type": "concert"
+  },
+  {
+   "venue": "Oregon State Fairgrounds",
+   "title": "Jurassic Quest – Salem, OR | Oregon State Fair and Expo Center",
+   "date": "2026-11-06",
+   "time": "13:00:00",
+   "url": "https://www.universe.com/events/jurassic-quest-salem-or-oregon-state-fair-and-expo-center-tickets-FTNL92?ref=ticketmaster"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Superhero and Villians Skate Night",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037234/superhero-and-villians-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "The Fab Four: Tribute to the Beatles' A Hard Day's Night",
+   "date": "2026-11-06",
+   "time": "19:30:00",
+   "url": "https://www.etix.com/ticket/p/91798741/the-fab-four-beatlesa-hard-days-night-salem-elsinore-theatre",
+   "type": "concert"
+  },
+  {
+   "venue": "Oregon State Fairgrounds",
+   "title": "Jurassic Quest – Salem, OR | Oregon State Fair and Expo Center",
+   "date": "2026-11-07",
+   "time": "12:00:00",
+   "url": "https://www.universe.com/events/jurassic-quest-salem-or-oregon-state-fair-and-expo-center-tickets-FTNL92?ref=ticketmaster"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Soupapalooza",
+   "date": "2026-11-07",
+   "time": "12:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=9002",
+   "type": "arts"
+  },
+  {
+   "venue": "Oregon State Fairgrounds",
+   "title": "Jurassic Quest – Salem, OR | Oregon State Fair and Expo Center",
+   "date": "2026-11-07",
+   "time": "15:00:00",
+   "url": "https://www.universe.com/events/jurassic-quest-salem-or-oregon-state-fair-and-expo-center-tickets-FTNL92?ref=ticketmaster"
+  },
+  {
+   "venue": "Oregon State Fairgrounds",
+   "title": "Jurassic Quest – Salem, OR | Oregon State Fair and Expo Center",
+   "date": "2026-11-08",
+   "time": "09:00:00",
+   "url": "https://www.universe.com/events/jurassic-quest-salem-or-oregon-state-fair-and-expo-center-tickets-FTNL92?ref=ticketmaster"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Rock and Roll Skate Night",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037238/rock-and-roll-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Straight No Chaser",
+   "date": "2026-11-18",
+   "time": "19:30:00",
+   "url": "https://www.etix.com/ticket/p/99677558/straight-no-chaser-salem-elsinore-theatre",
+   "type": "concert"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Disney Skate Night",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037681/disney-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-22",
+   "time": "14:00",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-25",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Willamette Heritage Center",
+   "title": "Magic at the Mill 2026",
+   "date": "2026-11-27",
+   "time": "17:30",
+   "url": "https://www.willametteheritage.org/calendar/magic-at-the-mill-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Inflatable Costume Skate Night",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037232/inflatable-costume-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Adult/Teen Night",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.merctickets.com/events/188925629/adult-teen-night",
+   "type": "community"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Home Free",
+   "date": "2026-11-29",
+   "time": "19:30:00",
+   "url": "https://elsinoretheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Twins Skate Night",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037240/twins-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Andy Grammer",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://elsinoretheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Willamette Heritage Center",
+   "title": "Coffee Social",
+   "date": "2026-12-09",
+   "time": "08:00",
+   "url": "https://www.willametteheritage.org/calendar/coffee-social/",
+   "type": "community"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Winter wonderland Skate Night",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037231/winter-wonderland-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Pentacle Theatre",
+   "title": "Charles Dickens Writes A Christmas Carol",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
+   "type": "arts"
+  },
+  {
+   "venue": "Willamette Heritage Center",
+   "title": "Sensory-Friendly Santa",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://www.willametteheritage.org/calendar/sensory-friendly-santa-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Rose Auditorium",
+   "title": "Oregon Symphony",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.orsymphony.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Holiday Skate Night",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/187037598/holiday-skate-night",
+   "type": "community"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "A Christmas Story with Peter Billingsley",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://elsinoretheatre.com/"
+  },
+  {
+   "venue": "The Madhouse",
+   "title": "Saturday Open Skate and Holiday Market",
+   "date": "2026-12-19",
+   "time": "16:30",
+   "url": "https://www.merctickets.com/events/189062657/saturday-open-skate-and-holiday-market",
+   "type": "community"
+  }
+ ]
+}
