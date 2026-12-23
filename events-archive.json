@@ -1,0 +1,4508 @@
+{
+ "events": [
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-02-07",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-02-13",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Thirst Friday @ Hula’s!",
+   "date": "2026-03-06",
+   "time": "21:00",
+   "url": "https://hulas.com/event/thirst-friday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-07-06",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Yoza",
+   "date": "2026-09-15",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-yoza-2-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Connor Johnson",
+   "date": "2026-09-17",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-connor-johnson-2-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Lessons",
+   "date": "2026-10-01",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Keiki Hula Lessons",
+   "date": "2026-10-01",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/keiki-hula-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Lei Making Lessons",
+   "date": "2026-10-02",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/lei-making-lesson-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Steel guitar PERFORMANCE",
+   "date": "2026-10-02",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/steel-gutiar-performance-57bxl",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "HŌLEI Music Performance",
+   "date": "2026-10-02",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/holei-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Kahiko Performance",
+   "date": "2026-10-03",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-kahiko-july",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-10-04",
+   "time": "07:30",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-10-04",
+   "time": "09:00",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "ʻUkulele Lessons",
+   "date": "2026-10-05",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/ukulele-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Kawika Trask Trio Performance",
+   "date": "2026-10-06",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/the-kawika-trask-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Under the Sea with the Exploration Vessel Nautilus",
+   "date": "2026-10-07",
+   "time": "02:45",
+   "url": "https://www.bishopmuseum.org/calendar/under-the-sea-with-the-exploration-vessel-nautilus/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "PUʻUHONUA Trio Performance",
+   "date": "2026-10-07",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/puuhonua-performances-july",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Museum After Hours",
+   "date": "2026-10-09",
+   "time": "07:00",
+   "url": "https://www.bishopmuseum.org/calendar/museum-after-hours-october-9-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Under the Sea with the Exploration Vessel Nautilus",
+   "date": "2026-10-09",
+   "time": "07:45",
+   "url": "https://www.bishopmuseum.org/calendar/under-the-sea-with-the-exploration-vessel-nautilus-october-9-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Kanikapila ma Kaiwiʻula",
+   "date": "2026-10-10",
+   "time": "00:00",
+   "url": "https://www.bishopmuseum.org/calendar/kanikapila-ma-kaiwi%ca%bbula/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Shells, Wings & Wonder",
+   "date": "2026-10-10",
+   "time": "00:00",
+   "url": "https://www.bishopmuseum.org/calendar/shells-wings-wonder-october-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-10-11",
+   "time": "07:30",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-10-11",
+   "time": "09:00",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Augustana",
+   "date": "2026-10-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/augustana-blue-note-hawaii-tickets/14782563",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Augustana",
+   "date": "2026-10-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/augustana-blue-note-hawaii-tickets/14782553",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro With Shawn Conley",
+   "date": "2026-10-13",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuro-with-shawn-conley-blue-note-hawaii-tickets/14090694",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro Solo",
+   "date": "2026-10-14",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuro-solo-blue-note-hawaii-tickets/14090714",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro Solo",
+   "date": "2026-10-14",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuro-solo-blue-note-hawaii-tickets/14090724",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Fall dining Gift With Purchase",
+   "date": "2026-10-15",
+   "time": "11:00",
+   "url": "https://www.royalhawaiiancenter.com/events/fall-gift-with-purchase-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Motet Plays Jamiroquai",
+   "date": "2026-10-15",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/the-motet-plays-jamiroquai-blue-note-hawaii-tickets/14261144",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Motet Plays Jamiroquai",
+   "date": "2026-10-15",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/the-motet-plays-jamiroquai-blue-note-hawaii-tickets/14261154",
+   "type": "concert"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "The Stars Tonight",
+   "date": "2026-10-16",
+   "time": "09:00",
+   "url": "https://www.bishopmuseum.org/calendar/the-stars-tonight-2026-winter/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Josh Tatofi",
+   "date": "2026-10-16",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/josh-tatofi-blue-note-hawaii-tickets/14001404",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "WWE Hawaii Live Tour 2026",
+   "date": "2026-10-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/wwe-hawaii-live-tour-2026-honolulu-hawaii-10-16-2026/event/0A0064F1C204B3E6",
+   "type": "sports"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "JoAnn Conducts Beethoven's Triple",
+   "date": "2026-10-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/joann-conducts-beethovens-triple-honolulu-hawaii-10-16-2026/event/0A00650606F06CA7",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "OnoFest & Fall Expo - SATURDAY",
+   "date": "2026-10-17",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/onofest-fall-expo-saturday-honolulu-hawaii-10-17-2026/event/0A0065250C41BC4F"
+  },
+  {
+   "venue": "Ching Athletics Complex",
+   "title": "Hawaii Rainbow Warriors Football vs. New Mexico Lobos Football",
+   "date": "2026-10-17",
+   "time": "16:30:00",
+   "url": "https://hawaiiathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Josh Tatofi",
+   "date": "2026-10-17",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/josh-tatofi-blue-note-hawaii-tickets/14001414",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "WWE Hawaii Live Tour 2026",
+   "date": "2026-10-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/wwe-hawaii-live-tour-2026-honolulu-hawaii-10-17-2026/event/0A0064F1C209B3ED",
+   "type": "sports"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Lea Salonga in Concert",
+   "date": "2026-10-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/lea-salonga-in-concert-honolulu-hawaii-10-17-2026/event/0A00650608296FED",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "Crystal Method (18+)",
+   "date": "2026-10-17",
+   "time": "21:00:00",
+   "url": "https://hbsocialclub.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "OnoFest & Fall Expo - SUNDAY",
+   "date": "2026-10-18",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/onofest-fall-expo-sunday-honolulu-hawaii-10-18-2026/event/0A0065250C4ABCB4"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Witch Perfect",
+   "date": "2026-10-18",
+   "time": "12:30:00",
+   "url": "https://www.ticketweb.com/event/witch-perfect-blue-note-hawaii-tickets/14255414"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Lea Salonga in Concert",
+   "date": "2026-10-18",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/lea-salonga-in-concert-honolulu-hawaii-10-18-2026/event/0A006506082D6FF4",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Rooftop Stargazing",
+   "date": "2026-10-18",
+   "time": "18:30",
+   "url": "https://www.royalhawaiiancenter.com/events/rooftop-stargazing-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Frankie Moreno Trio",
+   "date": "2026-10-18",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/the-frankie-moreno-trio-blue-note-hawaii-tickets/14985323",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase",
+   "date": "2026-10-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14301334"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Lauhala Weaving Lessons",
+   "date": "2026-10-21",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/lauhala-weaving-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Red Nova",
+   "date": "2026-10-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/red-nova-blue-note-hawaii-tickets/15033483",
+   "type": "concert"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Maʻa: Establishing Our Pilina to Kanaloa",
+   "date": "2026-10-22",
+   "time": "08:00",
+   "url": "https://www.bishopmuseum.org/calendar/ma%ca%bba-establishing-our-pilina-to-kanaloa/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Justin Kawika Young",
+   "date": "2026-10-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/justin-kawika-young-blue-note-hawaii-tickets/14860313",
+   "type": "concert"
+  },
+  {
+   "venue": "Waikiki Shell",
+   "title": "Steel Pulse - Reggae Against Racism Tour",
+   "date": "2026-10-23",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/steel-pulse-reggae-against-racism-tour-honolulu-hawaii-10-23-2026/event/0A0064EA50A01A7A",
+   "type": "concert"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Womens Volleyball vs. UNLV Rebels Womens Volleyball",
+   "date": "2026-10-23",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Rick Springfield",
+   "date": "2026-10-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/rick-springfield-blue-note-hawaii-tickets/14335944",
+   "type": "concert"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Behind the Scenes Native Garden Tour",
+   "date": "2026-10-24",
+   "time": "00:00",
+   "url": "https://www.bishopmuseum.org/calendar/behind-the-scenes-native-garden-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Womens Volleyball vs. UNLV Rebels Womens Volleyball",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Rick Springfield",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/rick-springfield-blue-note-hawaii-tickets/14294504",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Grief Sucks: A One Man Show By KevOnStage",
+   "date": "2026-10-24",
+   "time": "19:30:00",
+   "url": "https://www.eventim.us/event/KEVONSTAGE/700059",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "CENTER-WIDE TRICK-OR-TREATING",
+   "date": "2026-10-25",
+   "time": "12:00",
+   "url": "https://www.royalhawaiiancenter.com/events/center-wide-trick-or-treating-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Exhibition on Screen: James McNeill Whistler",
+   "date": "2026-10-25",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/exhibition-on-screen-james-mcneill-whistler-lzx3",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Halloween Keiki Costume Contest",
+   "date": "2026-10-25",
+   "time": "14:00",
+   "url": "https://www.royalhawaiiancenter.com/events/halloween-keiki-costume-contest-waikiki-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Hawaii Pacific Sharks Mens Basketball",
+   "date": "2026-10-25",
+   "time": "17:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "ROGUES",
+   "date": "2026-10-25",
+   "time": "19:00",
+   "url": "https://hbsocialclub.com/event/rogues/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Rick Springfield",
+   "date": "2026-10-25",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/rick-springfield-blue-note-hawaii-tickets/14294514",
+   "type": "concert"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "October Moonwalk",
+   "date": "2026-10-25",
+   "time": "20:00",
+   "url": "https://www.waimeavalley.net/events/moonwalk-oct",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "ʻUkulele Lessons",
+   "date": "2026-10-26",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/ukulele-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mike Lewis Big Band",
+   "date": "2026-10-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mike-lewis-big-band-blue-note-hawaii-tickets/14919103",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Lessons",
+   "date": "2026-10-27",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-10-27",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-10-27/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Kawika Trask Trio Performance",
+   "date": "2026-10-27",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/the-kawika-trask-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-10-27",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-10-27/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jeff Bernat",
+   "date": "2026-10-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/jeff-bernat-blue-note-hawaii-tickets/14958443",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Lauhala Weaving Lessons",
+   "date": "2026-10-28",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/lauhala-weaving-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-10-28",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-10-28/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "PUʻUHONUA Trio Performance",
+   "date": "2026-10-28",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/puuhonua-performances-july",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jeff Bernat",
+   "date": "2026-10-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/jeff-bernat-blue-note-hawaii-tickets/14958453",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Keiki Hula Lessons",
+   "date": "2026-10-29",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/keiki-hula-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Exhibition on Screen: James McNeill Whistler",
+   "date": "2026-10-29",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/exhibition-on-screen-james-mcneill-whistler-lzx3",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-10-29",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-10-29/",
+   "type": "community"
+  },
+  {
+   "venue": "Kumu Kahua Theatre",
+   "title": "Kupua by Haili'ōpua Baker",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/kupua-by-hailiopua-baker-tickets-1989971493305",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Ka'au Crater Boys - The Second Chapter",
+   "date": "2026-10-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/kaau-crater-boys-blue-note-hawaii-tickets/14345434",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Lei Making Lessons",
+   "date": "2026-10-30",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/lei-making-lesson-july",
+   "type": "community"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-10-30",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-229/?event_date=2026-10-30",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft and Gift Fair",
+   "date": "2026-10-30",
+   "time": "12:00",
+   "url": "https://blaisdellcenter.com/event/hawaii-holiday-craft-and-gift-fair/2026-10-30/"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - FRIDAY",
+   "date": "2026-10-30",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-friday-honolulu-hawaii-10-30-2026/event/0A00655410B58A7E"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "HoMA Nights: Celebrating Navratri",
+   "date": "2026-10-30",
+   "time": "17:00",
+   "url": "https://honolulumuseum.org/events/homa-nights-celebrating-navratri-ntjd",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Steel guitar PERFORMANCE",
+   "date": "2026-10-30",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/steel-gutiar-performance-57bxl",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-10-30",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-10-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Ka'au Crater Boys - The Second Chapter",
+   "date": "2026-10-30",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/kaau-crater-boys-blue-note-hawaii-tickets/14345444",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "honolulu dead night",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://hbsocialclub.com/event/honolulu-dead-night/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "The Shining",
+   "date": "2026-10-30",
+   "time": "19:30",
+   "url": "https://blaisdellcenter.com/event/the-shining/2026-10-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "HOT - The Shining",
+   "date": "2026-10-30",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/hot-the-shining-honolulu-hawaii-10-30-2026/event/0A00652FB47D91F2",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Ka'au Crater Boys - The Second Chapter",
+   "date": "2026-10-30",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/kaau-crater-boys-blue-note-hawaii-tickets/14345454",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "it’s a 2000s party: halloween edition",
+   "date": "2026-10-30",
+   "time": "21:30",
+   "url": "https://hbsocialclub.com/event/its-a-2000s-party-halloween-edition/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Who’s Bad – Thriller Nights",
+   "date": "2026-10-31",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000AFjK1MAL",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft and Gift Fair",
+   "date": "2026-10-31",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hawaii-holiday-craft-and-gift-fair/2026-10-31/"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - SATURDAY",
+   "date": "2026-10-31",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-saturday-honolulu-hawaii-10-31-2026/event/0A00655410B98A85"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "GOLDEN: A K-Pop Halloween Kids Party!",
+   "date": "2026-10-31",
+   "time": "12:00:00",
+   "url": "https://www.ticketweb.com/event/golden-a-k-pop-halloween-blue-note-hawaii-tickets/15022033",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-10-31",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mārama",
+   "date": "2026-10-31",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/marama-4w9d",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-10-31",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-55/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Princess Rave Halloween",
+   "date": "2026-10-31",
+   "time": "15:00:00",
+   "url": "https://www.ticketweb.com/event/princess-rave-halloween-blue-note-hawaii-tickets/15033453",
+   "type": "concert"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Outreach – The Land Has Spoken – Tales of Indigenous Horror",
+   "date": "2026-10-31",
+   "time": "16:00",
+   "url": "https://manoa.hawaii.edu/music/event/outreach/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pumpkin Pāʻina",
+   "date": "2026-10-31",
+   "time": "17:00",
+   "url": "https://saltatkakaako.com/event/pumpkin-pa%ca%bbina-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Tales of Haunted Hawai'i Halloween",
+   "date": "2026-10-31",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/tales-of-haunted-hawaii-halloween-blue-note-hawaii-tickets/14280864",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Rocky Horror Picture Show",
+   "date": "2026-10-31",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/the-rocky-horror-picture-show-rs4p",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Rocky Horror Hulaween",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://hulas.com/event/hulaween/",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "5th Annual Twin fin halloween",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/5th-annual-twin-fin-halloween/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "The Last Dive – How Far Would You Go For A Friend?",
+   "date": "2026-11-01",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000EaBePMAV",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - SUNDAY",
+   "date": "2026-11-01",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-sunday-honolulu-hawaii-11-01-2026/event/0A00655410BD8A92"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Maddie's Secret",
+   "date": "2026-11-01",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/maddie-s-secret-18zj",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "HOT - The Shining",
+   "date": "2026-11-01",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/hot-the-shining-honolulu-hawaii-11-01-2026/event/0A00652FB48391F5",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Seattle University Redhawks Mens Basketball",
+   "date": "2026-11-02",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-11-03",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-11-03/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-11-03",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-11-03/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-11-04",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-11-04/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "HHSAA Cheerleading State Championships",
+   "date": "2026-11-04",
+   "time": "18:00",
+   "url": "https://blaisdellcenter.com/event/hhsaa-cheerleading-state-championships/",
+   "type": "sports"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "2026 Zippy's Cheerleading State Championships",
+   "date": "2026-11-04",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/2026-zippys-cheerleading-state-championships-honolulu-hawaii-11-04-2026/event/0A00655DC2606AB7",
+   "type": "sports"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Gramps Morgan",
+   "date": "2026-11-04",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/gramps-morgan-blue-note-hawaii-tickets/15033603",
+   "type": "concert"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pitch Dart Club",
+   "date": "2026-11-04",
+   "time": "19:30",
+   "url": "https://saltatkakaako.com/event/pitch-dart-club/2026-11-04/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-05",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-11-05",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-11-05/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Wailers",
+   "date": "2026-11-05",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/the-wailers-blue-note-hawaii-tickets/14909503",
+   "type": "concert"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Womens Volleyball vs. Nevada Wolfpack Womens Volleyball",
+   "date": "2026-11-05",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Rachmaninoff and Copland",
+   "date": "2026-11-05",
+   "time": "19:30",
+   "url": "https://blaisdellcenter.com/event/rachmaninoff-and-copland/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Rachmaninoff & Copland",
+   "date": "2026-11-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/rachmaninoff-copland-honolulu-hawaii-11-05-2026/event/0A00650608EE718F",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Wailers",
+   "date": "2026-11-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/the-wailers-blue-note-hawaii-tickets/14909513",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "The Epic Tale of the Ramayana",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000DLzNaMAL",
+   "type": "arts"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Everyday Heroes of Hawaiʻi",
+   "date": "2026-11-06",
+   "time": "09:30",
+   "url": "https://windward.hawaii.edu/events/everyday-heroes-of-hawai%ca%bbi/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "HI Finest Black Friday Makeke 2026",
+   "date": "2026-11-06",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hi-finest-black-friday-makeke-2026/2026-11-06/"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-11-06",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-230/?event_date=2026-11-06",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "American Doctor",
+   "date": "2026-11-06",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/american-doctor-yhmc",
+   "type": "arts"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Masterclass – Anthony McGill",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://manoa.hawaii.edu/music/event/masterclass-anthony-mcgill/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "kailua music school bands",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://hbsocialclub.com/event/kailua-music-school-bands/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-11-06/",
+   "type": "concert"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Out of the Blue Swim Presents: Girl’s Night Out",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://saltatkakaako.com/event/out-of-the-blue-swim-presents-girls-night-out/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Wailers",
+   "date": "2026-11-06",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/the-wailers-blue-note-hawaii-tickets/14909533",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-06",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Bethesda University Lion Angels Mens Basketball",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "America – The Happy Trails Tour 2026",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "url": "https://blaisdellcenter.com/event/america-the-happy-trails-tour-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "YG",
+   "date": "2026-11-06",
+   "time": "20:01:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "SoDown",
+   "date": "2026-11-06",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/sodown/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Wailers",
+   "date": "2026-11-06",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/the-wailers-blue-note-hawaii-tickets/14909523",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Rocky Horror Picture Show Spooktacular",
+   "date": "2026-11-07",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000AFe94MAD",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Nānā I Ke Kumu: He Hoʻoilina Ola Ka Hula",
+   "date": "2026-11-07",
+   "time": "07:30",
+   "url": "https://www.bishopmuseum.org/calendar/nana-i-ke-kumu-he-ho%ca%bboilina-ola-ka-hula/",
+   "type": "community"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Arbor Day & Plant Sale",
+   "date": "2026-11-07",
+   "time": "08:00",
+   "url": "https://www.waimeavalley.net/events/arbor-day",
+   "type": "community"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Everyday Heroes of Hawaiʻi",
+   "date": "2026-11-07",
+   "time": "09:30",
+   "url": "https://windward.hawaii.edu/events/everyday-heroes-of-hawai%ca%bbi/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaiian Mission Houses",
+   "title": "‘Ohana Day – November 7 (Free Event)",
+   "date": "2026-11-07",
+   "time": "10:00",
+   "url": "https://missionhouses.org/events/ohana-day-november-7/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "HI Finest Black Friday Makeke 2026",
+   "date": "2026-11-07",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hi-finest-black-friday-makeke-2026/2026-11-07/"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "November Keep It Aloha Card Show",
+   "date": "2026-11-07",
+   "time": "12:00",
+   "url": "https://saltatkakaako.com/event/november-keep-it-aloha-card-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-11-07",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Drowned Land",
+   "date": "2026-11-07",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/drowned-land-723n",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-11-07",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-56/",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Kahiko Performance",
+   "date": "2026-11-07",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-kahiko-july",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Nānā I Ke Kumu: He Hoʻoilina Ola Ka Hula",
+   "date": "2026-11-07",
+   "time": "17:30",
+   "url": "https://www.bishopmuseum.org/calendar/nana-i-ke-kumu-he-ho%ca%bboilina-ola-ka-hula/",
+   "type": "community"
+  },
+  {
+   "venue": "Waikiki Shell",
+   "title": "The Green Titles Tour",
+   "date": "2026-11-07",
+   "time": "18:00",
+   "url": "https://blaisdellcenter.com/event/the-green/",
+   "type": "concert"
+  },
+  {
+   "venue": "Waikiki Shell",
+   "title": "The Green - Titles Tour 2026",
+   "date": "2026-11-07",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/the-green-titles-tour-2026-honolulu-hawaii-11-07-2026/event/0A0065012708FC2F",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Wailers",
+   "date": "2026-11-07",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/the-wailers-blue-note-hawaii-tickets/14909553",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "American Doctor",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/american-doctor-yhmc",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Womens Volleyball vs. Nevada Wolfpack Womens Volleyball",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Aloha Mau Loa – The Mākaha Sons 50 Years",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://blaisdellcenter.com/event/aloha-mau-loa-the-makaha-sons-50-years/",
+   "type": "concert"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Outreach – Imaginary Homelands – The Concert",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/outreach-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Makaha Sons 50th Anniversary",
+   "date": "2026-11-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/makaha-sons-50th-anniversary-honolulu-hawaii-11-07-2026/event/0A0064D8FA6BF863",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T22:21:22.871Z"
+  },
+  {
+   "venue": "The Republik",
+   "title": "YG",
+   "date": "2026-11-07",
+   "time": "20:01:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "beauz",
+   "date": "2026-11-07",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/beauz/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "NEON: Glow-in-the-Dark Dance Party",
+   "date": "2026-11-07",
+   "time": "21:00",
+   "url": "https://hulas.com/event/neon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Wailers",
+   "date": "2026-11-07",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/the-wailers-blue-note-hawaii-tickets/14909543",
+   "type": "concert"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Everyday Heroes of Hawaiʻi",
+   "date": "2026-11-08",
+   "time": "05:00",
+   "url": "https://windward.hawaii.edu/events/everyday-heroes-of-hawai%ca%bbi/",
+   "type": "arts"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "November 8 Kamaʻāina Sunday",
+   "date": "2026-11-08",
+   "time": "09:00",
+   "url": "https://www.iolanipalace.org/event/november-8-kama%ca%bbaina-sunday/?event_date=2026-11-08",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "November Keep It Aloha Card Show",
+   "date": "2026-11-08",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/november-keep-it-aloha-card-show-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "HI Finest Black Friday Makeke 2026",
+   "date": "2026-11-08",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hi-finest-black-friday-makeke-2026/2026-11-08/"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "University of Hawaiʻi Drumline Clinic",
+   "date": "2026-11-08",
+   "time": "13:00",
+   "url": "https://manoa.hawaii.edu/music/event/drumline-clinic/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Art & Science of Longevity: Creativity and Healthy Aging",
+   "date": "2026-11-08",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-art-and-science-of-longevity-creativity-and-healthy-aging-mbns",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. UTA Mavericks Mens Basketball",
+   "date": "2026-11-08",
+   "time": "17:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Billy Gardell",
+   "date": "2026-11-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/billy-gardell-blue-note-hawaii-tickets/14219304",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Portland Pilots Mens Basketball",
+   "date": "2026-11-09",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase",
+   "date": "2026-11-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14386534",
+   "type": "concert"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-11-10",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-11-10/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-11-10",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-11-10/",
+   "type": "community"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Makahiki Festival",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/makahiki",
+   "type": "community"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Veterans Day",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/veterans-day",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-11-11",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-11-11/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Christina Sochor",
+   "date": "2026-11-11",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/christina-sochor-blue-note-hawaii-tickets/14305194",
+   "type": "concert"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Paʻa: Kanaloa Kānaka i Kanaloa — Ea aʻe ka ʻOhana",
+   "date": "2026-11-12",
+   "time": "08:00",
+   "url": "https://www.bishopmuseum.org/calendar/pa%ca%bba-kanaloa-kanaka-i-kanaloa-ea-a%ca%bbe-ka-%ca%bbohana/",
+   "type": "community"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Junior Recital – Leimomi Nahulu",
+   "date": "2026-11-12",
+   "time": "13:30",
+   "url": "https://manoa.hawaii.edu/music/event/junior-recital-leimomi-nahulu/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Drowned Land",
+   "date": "2026-11-12",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/drowned-land-723n",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-11-12",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-11-12/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Paʻa: Kanaloa Kānaka i Kanaloa — Ea aʻe ka ʻOhana",
+   "date": "2026-11-12",
+   "time": "18:00",
+   "url": "https://www.bishopmuseum.org/calendar/pa%ca%bba-kanaloa-kanaka-i-kanaloa-ea-a%ca%bbe-ka-%ca%bbohana/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "DeRay Davis",
+   "date": "2026-11-12",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/deray-davis-blue-note-hawaii-tickets/14925733",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Womens Volleyball vs. Air Force Academy Falcons Womens Volleyball",
+   "date": "2026-11-12",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "DeRay Davis",
+   "date": "2026-11-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/deray-davis-blue-note-hawaii-tickets/14925753",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "zamna after party",
+   "date": "2026-11-13",
+   "time": "00:00",
+   "url": "https://hbsocialclub.com/event/zamna-after-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Market Expo",
+   "date": "2026-11-13",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hawaii-market-expo-2/2026-11-13/"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-11-13",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-231/?event_date=2026-11-13",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "American Doctor",
+   "date": "2026-11-13",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/american-doctor-yhmc",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "50 Years of Aloha ʻĀina Concert & Celebration: Laʻa, Maʻa, Paʻa!",
+   "date": "2026-11-13",
+   "time": "17:00",
+   "url": "https://www.bishopmuseum.org/calendar/50-years-of-aloha-%ca%bbaina-concert-festival-la%ca%bba-ma%ca%bba-pa%ca%bba/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-11-13",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-11-13/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "DeRay Davis",
+   "date": "2026-11-13",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/deray-davis-blue-note-hawaii-tickets/14925763",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "La vita va così (Life Is Life)",
+   "date": "2026-11-13",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/la-vita-va-cosi-life-is-life-5q2d",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "“Manoa” SS27 Fashion Show",
+   "date": "2026-11-13",
+   "time": "19:00",
+   "url": "https://blaisdellcenter.com/event/manoa-ss27-fashion-show/"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Womens Volleyball vs. Air Force Academy Falcons Womens Volleyball",
+   "date": "2026-11-13",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Junior Recital – Amy Taba",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/junior-recital-amy-taba/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Everyday Heroes of Hawaiʻi",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://windward.hawaii.edu/events/everyday-heroes-of-hawai%ca%bbi/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "Alborosie & Shengen Clan",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://hbsocialclub.com/event/alborosie-shengen-clan/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Ocean Alley",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "DeRay Davis",
+   "date": "2026-11-13",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/deray-davis-blue-note-hawaii-tickets/14925743",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Create ʻAPUtunity Experience",
+   "date": "2026-11-14",
+   "time": "09:00",
+   "url": "https://www.bishopmuseum.org/calendar/create-%ca%bbaputunity-experience/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Kanikapila ma Kaiwiʻula",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://www.bishopmuseum.org/calendar/kanikapila-ma-kaiwi%ca%bbula/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "It’s Giving…Market by Honolulu Maker’s Market",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/its-givingmarket-by-honolulu-makers-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Market Expo",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hawaii-market-expo-2/2026-11-14/"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-57/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ching Athletics Complex",
+   "title": "Hawaii Rainbow Warriors Football vs. North Dakota State Bison Football",
+   "date": "2026-11-14",
+   "time": "18:00:00",
+   "url": "https://hawaiiathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Sabrina Claudio",
+   "date": "2026-11-14",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/sabrina-claudio-blue-note-hawaii-tickets/14345524",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Gioia mia (Sweetheart)",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/gioia-mia-sweetheart-ntj5",
+   "type": "arts"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Everyday Heroes of Hawaiʻi",
+   "date": "2026-11-14",
+   "time": "19:30",
+   "url": "https://windward.hawaii.edu/events/everyday-heroes-of-hawai%ca%bbi/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Daniel Caesar – Son of Spergy Tour",
+   "date": "2026-11-14",
+   "time": "20:00",
+   "url": "https://blaisdellcenter.com/event/daniel-caesar-son-of-spergy-tour/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Daniel Caesar - Son Of Spergy Tour",
+   "date": "2026-11-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/daniel-caesar-son-of-spergy-tour-honolulu-hawaii-11-14-2026/event/0A00654FBCA580AF",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-03T22:11:58.432Z"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "tvboo",
+   "date": "2026-11-14",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/tvboo/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Decades: 80s Dance Party",
+   "date": "2026-11-14",
+   "time": "21:00",
+   "url": "https://hulas.com/event/decades-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Sabrina Claudio",
+   "date": "2026-11-14",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/sabrina-claudio-blue-note-hawaii-tickets/14345554",
+   "type": "concert"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "King Kalākaua</span> Birthday",
+   "date": "2026-11-15",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/king-kalakaua",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Community Sunday: Bayanihan: A Celebration of Philippine Culture in Hawaiʻi — Presented by Hawaiian Airlines® Bank of Hawaii World Elite Mastercard®",
+   "date": "2026-11-15",
+   "time": "10:00",
+   "url": "https://honolulumuseum.org/events/community-sunday-bayanihan-a-celebration-of-philippine-culture-in-hawai-i-xd8k",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Market Expo",
+   "date": "2026-11-15",
+   "time": "10:00",
+   "url": "https://blaisdellcenter.com/event/hawaii-market-expo-2/2026-11-15/"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Community Sunday: CAFF for Kids 2026",
+   "date": "2026-11-15",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/community-sunday-caff-for-kids-2026-sywc",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "A Universal Affair with Friends: A Drag Show Presented by Aiko",
+   "date": "2026-11-15",
+   "time": "15:00",
+   "url": "https://hulas.com/event/a-universal-affair/",
+   "type": "concert"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Everyday Heroes of Hawaiʻi",
+   "date": "2026-11-15",
+   "time": "15:00",
+   "url": "https://windward.hawaii.edu/events/everyday-heroes-of-hawai%ca%bbi/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Samadhi Arts Presents: Ma Ka Hana Ka ʻIke",
+   "date": "2026-11-15",
+   "time": "17:00",
+   "url": "https://saltatkakaako.com/event/samadhi-arts-presents-ma-ka-hana-ka-%ca%bbike/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Nonostante (Feeling Better)",
+   "date": "2026-11-15",
+   "time": "17:30",
+   "url": "https://honolulumuseum.org/events/nonostante-feeling-better-fcyf",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "Surfers Healing",
+   "date": "2026-11-15",
+   "time": "18:00",
+   "url": "https://hbsocialclub.com/event/surfers-healing/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Sabrina Claudio",
+   "date": "2026-11-15",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/sabrina-claudio-blue-note-hawaii-tickets/14345534",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Daniel Caesar – Son of Spergy Tour",
+   "date": "2026-11-15",
+   "time": "20:00",
+   "url": "https://blaisdellcenter.com/event/daniel-caesar-son-of-spergy-tour-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Daniel Caesar - Son Of Spergy Tour",
+   "date": "2026-11-15",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/daniel-caesar-son-of-spergy-tour-honolulu-hawaii-11-15-2026/event/0A00654FBCAA80B2",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-03T22:11:58.432Z"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Sabrina Claudio",
+   "date": "2026-11-15",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/sabrina-claudio-blue-note-hawaii-tickets/14345544",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-11-16",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-11-16/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Beleza",
+   "date": "2026-11-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/beleza-blue-note-hawaii-tickets/14390294",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:12:22.649Z",
+    "from": 22.48
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-11-17",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-11-17/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-11-17",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-11-17/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "KOTA The Friend",
+   "date": "2026-11-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/kota-the-friend-blue-note-hawaii-tickets/14276764",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:12:34.566Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Jazz Ensemble Fall 2026 Concert",
+   "date": "2026-11-17",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/jazz-band-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Killswitch Engage (All Ages accompanied by an adult event)",
+   "date": "2026-11-17",
+   "time": "20:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-11-18",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-11-18/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Navigating by the Stars",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://www.bishopmuseum.org/calendar/navigating-by-the-stars-2027/",
+   "type": "community"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "rock n blues w/ live mic",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://hbsocialclub.com/event/rock-n-blues-w-live-mic/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "KOTA The Friend",
+   "date": "2026-11-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/kota-the-friend-blue-note-hawaii-tickets/14276774",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:12:52.052Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Kumu Kahua Theatre",
+   "title": "Breaking News: Beyond The Headlines",
+   "date": "2026-11-18",
+   "time": "19:30",
+   "url": "https://www.eventbrite.com/e/breaking-news-beyond-the-headlines-tickets-2003326376119",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Keiki Hula Lessons",
+   "date": "2026-11-19",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/keiki-hula-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Drowned Land",
+   "date": "2026-11-19",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/drowned-land-723n",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-11-19",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-11-19/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Luenell",
+   "date": "2026-11-19",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/luenell-blue-note-hawaii-tickets/14301424",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:13.971Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "honolulu poetry slam",
+   "date": "2026-11-19",
+   "time": "19:00",
+   "url": "https://hbsocialclub.com/event/honolulu-poetry-slam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Luenell",
+   "date": "2026-11-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/luenell-blue-note-hawaii-tickets/14301434",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:15.892Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Lucy Darling 2026",
+   "date": "2026-11-20",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000C3OtJMAV",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "CreativeMornings Honolulu: “Devotion” with Kevin Lyons",
+   "date": "2026-11-20",
+   "time": "08:00",
+   "url": "https://saltatkakaako.com/event/creativemornings-honolulu-devotion-with-kevin-lyons/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "ʻUkulele Guild of Hawaiʻi Workshops",
+   "date": "2026-11-20",
+   "time": "09:00",
+   "url": "https://www.bishopmuseum.org/calendar/%ca%bbukulele-guild-of-hawai%ca%bbi-workshops/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Lei Making Lessons",
+   "date": "2026-11-20",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/lei-making-lesson-july",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-20",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Member Preview of UNDER/GROUND",
+   "date": "2026-11-20",
+   "time": "16:00",
+   "url": "https://www.bishopmuseum.org/calendar/member-preview-of-under-ground/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "HŌLEI Music Performance",
+   "date": "2026-11-20",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/holei-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Steel guitar PERFORMANCE",
+   "date": "2026-11-20",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/steel-gutiar-performance-57bxl",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Grand Opening: <em>UNDER/GROUND</em>",
+   "date": "2026-11-20",
+   "time": "18:00",
+   "url": "https://www.bishopmuseum.org/calendar/under-ground-opening-celebration/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-11-20",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-11-20/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Kalapana",
+   "date": "2026-11-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/kalapana-blue-note-hawaii-tickets/14317944",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:38.741Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Sustainability Film Series: The Hidden Lives of Whales",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/sustainability-film-series-the-hidden-lives-of-whales-xd13",
+   "type": "arts"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "INTERWOVEN",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/interwoven/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "Rave Mania Hawaii",
+   "date": "2026-11-20",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/rave-mania-hawaii/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Kalapana",
+   "date": "2026-11-20",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/kalapana-blue-note-hawaii-tickets/14317954",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:40.661Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Hawaii’s Favorite Comedians – A Celebration Of Laugh Tour",
+   "date": "2026-11-21",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000AbMzyMAF",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "26th Annual ʻUkulele Guild of Hawaiʻi Exhibition",
+   "date": "2026-11-21",
+   "time": "09:00",
+   "url": "https://www.bishopmuseum.org/calendar/26th-annual-%ca%bbukulele-guild-of-hawai%ca%bbi-exhibition/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Bloom Garden & Art Festival by Honolulu Maker’s Market",
+   "date": "2026-11-21",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/bloom-garden-art-festival-by-honolulu-makers-market-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-11-21",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "American Doctor",
+   "date": "2026-11-21",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/american-doctor-yhmc",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Art Can Be Bigger Than Yourself — B+Hari Signature Neuroarts Gallery Experiences",
+   "date": "2026-11-21",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/art-can-be-bigger-than-yourself-xdc4",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Kahiko Performance",
+   "date": "2026-11-21",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-kahiko-july",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Save Ferris",
+   "date": "2026-11-21",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/save-ferris-blue-note-hawaii-tickets/15020453",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:23:36.666Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Chamber Music Hawaii: Twin Horns",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/chamber-music-hawaii-twin-horns-rs38",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Twin Horns",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://www.chambermusichawaii.org/concert/twin-horns/",
+   "type": "arts"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "UH Javanese Gamelan Ensemble Concert",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/uh-javanese-gamelan-ensemble-concert/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "SOULGASM 19th Anniversary Celebration",
+   "date": "2026-11-21",
+   "time": "20:30",
+   "url": "https://hbsocialclub.com/event/soulgasm-19th-anniversary-celebration/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Locker Room: STUFFED",
+   "date": "2026-11-21",
+   "time": "21:00",
+   "url": "https://hulas.com/event/locker-room/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Save Ferris",
+   "date": "2026-11-21",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/save-ferris-blue-note-hawaii-tickets/15020463",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:23:38.598Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Bloom Garden & Art Festival by Honolulu Maker’s Market",
+   "date": "2026-11-22",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/bloom-garden-art-festival-by-honolulu-makers-market-5/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "CAFF presents: Juliet & the King",
+   "date": "2026-11-22",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/caff-presents-juliet-and-the-king-18zf",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-11-22",
+   "time": "17:30",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Elevations featuring Jesse Wagner of the Aggrolites",
+   "date": "2026-11-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/the-elevations-featuring-jesse-wagner-blue-note-hawaii-tickets/14089564",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "ʻUkulele Lessons",
+   "date": "2026-11-23",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/ukulele-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-11-23",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-11-23/",
+   "type": "concert"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Twin Horns",
+   "date": "2026-11-23",
+   "time": "19:00",
+   "url": "https://www.chambermusichawaii.org/concert/twin-horns-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Kalapana",
+   "date": "2026-11-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/kalapana-blue-note-hawaii-tickets/14317894",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:24:12.013Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Lessons",
+   "date": "2026-11-24",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-11-24",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-11-24/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Kawika Trask Trio Performance",
+   "date": "2026-11-24",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/the-kawika-trask-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-11-24",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-11-24/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Eric Hutchinson",
+   "date": "2026-11-24",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/eric-hutchinson-blue-note-hawaii-tickets/14888823",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Exclusive Holiday Gift",
+   "date": "2026-11-25",
+   "time": "11:00",
+   "url": "https://www.royalhawaiiancenter.com/events/holiday-gift-with-purchase-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Lauhala Weaving Lessons",
+   "date": "2026-11-25",
+   "time": "11:30",
+   "url": "https://www.royalhawaiiancenter.com/events/lauhala-weaving-lessons-july",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-11-25",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-11-25/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Holiday KICK-OFF Show & Aloha Santa Arrival",
+   "date": "2026-11-25",
+   "time": "17:00",
+   "url": "https://www.royalhawaiiancenter.com/events/holiday-kickoff-show-aloha-santa-arrival-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Weekly Holiday Show & Complimentary Photos With Santa",
+   "date": "2026-11-25",
+   "time": "17:00",
+   "url": "https://www.royalhawaiiancenter.com/events/weekly-holiday-performance-and-photos-with-santa-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "ANA ‘Aha Mele Evening & Moonlight Concert",
+   "date": "2026-11-25",
+   "time": "17:00:00",
+   "url": "https://www.ticketweb.com/event/ana-aha-mele-evening-blue-note-hawaii-tickets/14250594",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:08:55.484Z",
+    "from": 140.72
+   }
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "PUʻUHONUA Trio Performance",
+   "date": "2026-11-25",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/puuhonua-performances-july",
+   "type": "community"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Incarnate Word Cardinals Mens Basketball",
+   "date": "2026-11-25",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-25",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "ANA ‘Aha Mele Evening & Moonlight Concert",
+   "date": "2026-11-25",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/ana-aha-mele-evening-blue-note-hawaii-tickets/14250604",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:08:57.681Z",
+    "from": 140.72
+   }
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "No Pressure: Conducta & DJ Swisha",
+   "date": "2026-11-25",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/no-pressure-conducta-dj-swisha/",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "byran gee",
+   "date": "2026-11-25",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/byran-gee/",
+   "type": "concert"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-11-26",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-11-26/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chip Chantry's Thanksgiving In Paradise",
+   "date": "2026-11-26",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chip-chantrys-thanksgiving-in-paradise-blue-note-hawaii-tickets/14238494",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:05.667Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Islandwide Crafts & Food Expo - 3 Day Pass",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.ticketmaster.com/islandwide-crafts-food-expo-3-day-honolulu-hawaii-11-27-2026/event/0A006574ED06D129",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Josh Johnson’s Comedy Band Camp",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000009FaFhMAK",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Active by Teal Black Friday Sale",
+   "date": "2026-11-27",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/active-by-teal-black-friday-sale/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Village Bottle Shop & Tasting Room: My Heart Bleeds Stout",
+   "date": "2026-11-27",
+   "time": "12:00",
+   "url": "https://saltatkakaako.com/event/village-bottle-shop-tasting-room-my-heart-bleeds-stout/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-27",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-27",
+   "time": "14:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Islandwide Craft and Food Expo",
+   "date": "2026-11-27",
+   "time": "15:00",
+   "url": "https://blaisdellcenter.com/event/islandwide-craft-and-food-expo/2026-11-27/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-11-27",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-11-27/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Leonid & Friends",
+   "date": "2026-11-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/leonid-friends-blue-note-hawaii-tickets/14779553",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:18.657Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Drowned Land",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/drowned-land-723n",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Josh Johnson",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.hawaiitheatre.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "honolulu dead night",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://hbsocialclub.com/event/honolulu-dead-night/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Jo Koy: Koy Meets World",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://blaisdellcenter.com/event/jo-koy-koy-meets-world/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "the sponges",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/the-sponges/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Leonid & Friends",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/leonid-friends-blue-note-hawaii-tickets/14779583",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:20.393Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Hawaiian Mission Houses",
+   "title": "Annual Holiday Craft Fair – November 28 (Free Event)",
+   "date": "2026-11-28",
+   "time": "08:30",
+   "url": "https://missionhouses.org/events/annual-holiday-craft-fair-november-28/",
+   "type": "community"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Lā Kū‘oko‘a (Hawaiian Independence Day)",
+   "date": "2026-11-28",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/la-kuokoa",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Islandwide Craft and Food Expo",
+   "date": "2026-11-28",
+   "time": "09:00",
+   "url": "https://blaisdellcenter.com/event/islandwide-craft-and-food-expo/2026-11-28/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "In Good Company",
+   "date": "2026-11-28",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/in-good-company/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Drowned Land",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/drowned-land-723n",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Lā Kūʻokoʻa, Commemorating the Independence Day of the Hawaiian Kingdom",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "url": "https://www.bishopmuseum.org/calendar/la-ku%ca%bboko%ca%bba-commemorating-the-independence-day-of-the-hawaiian-kingdom/",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Josh Johnson",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.hawaiitheatre.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "ManoaDNA",
+   "date": "2026-11-28",
+   "time": "17:30",
+   "url": "https://hbsocialclub.com/event/manoadna/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ching Athletics Complex",
+   "title": "Hawaii Rainbow Warriors Football vs. Sacramento State Hornets Football",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://hawaiiathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Leonid & Friends",
+   "date": "2026-11-28",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/leonid-friends-blue-note-hawaii-tickets/14780643",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:36.409Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Jo Koy: Koy Meets World",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://blaisdellcenter.com/event/jo-koy-koy-meets-world-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Heated Revelry",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://hulas.com/event/heated-revelry/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Leonid & Friends",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/leonid-friends-blue-note-hawaii-tickets/14780653",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:38.152Z",
+    "from": 85.84
+   }
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Islandwide Craft and Food Expo",
+   "date": "2026-11-29",
+   "time": "09:00",
+   "url": "https://blaisdellcenter.com/event/islandwide-craft-and-food-expo/2026-11-29/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "url": "https://blaisdellcenter.com/event/book-of-mormon-4/2026-11-29/1/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "American Doctor",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/american-doctor-yhmc",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Anuhea's \"Grateful & Grooving\" Thanksgiving Celebration",
+   "date": "2026-11-29",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/anuheas-grateful-grooving-thanksgiving-blue-note-hawaii-tickets/14294674",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:52.431Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Rooftop Stargazing",
+   "date": "2026-11-29",
+   "time": "18:30",
+   "url": "https://www.royalhawaiiancenter.com/events/rooftop-stargazing-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-29",
+   "time": "18:30",
+   "url": "https://blaisdellcenter.com/event/book-of-mormon-4/2026-11-29/2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Anuhea's \"Grateful & Grooving\" Thanksgiving Celebration",
+   "date": "2026-11-29",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/anuheas-grateful-grooving-thanksgiving-blue-note-hawaii-tickets/14294684",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:54.299Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-11-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mike Lewis Big Band",
+   "date": "2026-11-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mike-lewis-big-band-blue-note-hawaii-tickets/14919113",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T00:08:05.946Z",
+    "from": 34.28
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-30",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-01",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-01/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-01/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase - Mele KalikiHAHA",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14429914",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T00:08:10.038Z",
+    "from": 22.48
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Cheryl Porter Diva: A Concert With The Kamehameha Schools Choir And Live Quartet",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fg1FGMAZ",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-02",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Composer’s Symposium",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/composers-symposium-2-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pitch Dart Club",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://saltatkakaako.com/event/pitch-dart-club/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Atsuko Okatsuka: The Big Bowl Tour",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000D2HV7MAN",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-03",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Showcase: Windward CC x Blue Startups Entrepreneurship Sprint",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://windward.hawaii.edu/events/showcase-windward-cc-x-blue-startups-entrepreneurship-sprint/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-03/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Merry Christmas to You With Henry Kapono & Friends",
+   "date": "2026-12-03",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/merry-christmas-to-you-with-blue-note-hawaii-tickets/14217374",
+   "type": "concert"
+  },
+  {
+   "venue": "Kumu Kahua Theatre",
+   "title": "The Work Presents: How to Explain Snow to a Turtle",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/the-work-presents-how-to-explain-snow-to-a-turtle-tickets-2005431257877",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Atsuko Okatsuka: The Big Bowl Tour",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/instances/a0FUl00000Cs1t3MAB",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "The Book of Mormon (Touring)",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-03-2026/event/0A00648EB7E882C2",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Merry Christmas to You With Henry Kapono & Friends",
+   "date": "2026-12-03",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/merry-christmas-to-you-with-blue-note-hawaii-tickets/14217384",
+   "type": "concert"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-12-04",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-232/?event_date=2026-12-04",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "December Keep It Aloha Pau Hana Card Show",
+   "date": "2026-12-04",
+   "time": "14:00",
+   "url": "https://saltatkakaako.com/event/december-keep-it-aloha-card-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "My Sassy Girl (4K Restoration)",
+   "date": "2026-12-04",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/my-sassy-girl-4k-restoration-18pg",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Hōʻike Paepoʻo a me Kahanalu",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://www.bishopmuseum.org/calendar/ho%ca%bbike-paepo%ca%bbo-a-me-kahanalu/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-12-04/",
+   "type": "concert"
+  },
+  {
+   "venue": "Waikiki Shell",
+   "title": "Iration – Where It All Began Tour special guests: Kanaka Fyah & Twin Fin",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://blaisdellcenter.com/event/iration-where-it-all-began-tour-special-guests-kanaka-fyah-twin-fin/",
+   "type": "concert"
+  },
+  {
+   "venue": "Waikiki Shell",
+   "title": "Iration",
+   "date": "2026-12-04",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/iration-honolulu-hawaii-12-04-2026/event/0A006518071612F0",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Josh Tatofi",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/josh-tatofi-blue-note-hawaii-tickets/14001444",
+   "type": "concert"
+  },
+  {
+   "venue": "Kumu Kahua Theatre",
+   "title": "The Work Presents: The Thirteenth Book",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/the-work-presents-the-thirteenth-book-tickets-2005431379240",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Palilapalooza",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/palilapalooza-9fys",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Atsuko Okatsuka: The Big Bowl Tour",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000D2HV7MAN",
+   "type": "arts"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "***Canceled*** Honolulu Chamber Music Series – Motus Quartet",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://honoluluchambermusicseries.org/concert/motusquartet/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://blaisdellcenter.com/event/book-of-mormon-2/2026-12-04/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "The Book of Mormon (Touring)",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-04-2026/event/0A00648EB7EC82CA",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "tsu nami",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/tsu-nami/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Josh Tatofi",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/josh-tatofi-blue-note-hawaii-tickets/14001474",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Mele Kalikimaka, EI Nei",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Du1I5MAJ",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "December Keep It Aloha Holiday Market",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/december-keep-it-aloha-holiday-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mysterious Skin (4K Remaster)",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/mysterious-skin-4k-remaster-q1zy",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Kamehameha Schools Christmas Concert",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "url": "https://blaisdellcenter.com/event/kamehameha-schools-christmas-concert/2026-12-05/1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaiian Mission Houses",
+   "title": "Honolulu City Lights Parade",
+   "date": "2026-12-05",
+   "time": "16:30",
+   "url": "https://fareharbor.com/embeds/book/missionhouses/items/765775/?full-items=yes&flow=no",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-05/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Josh Tatofi",
+   "date": "2026-12-05",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/josh-tatofi-blue-note-hawaii-tickets/14001464",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:01.949Z",
+    "from": 68.65
+   }
+  },
+  {
+   "venue": "Kumu Kahua Theatre",
+   "title": "2500th Annual Holiday Mascot Retreat",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/2500th-annual-holiday-mascot-retreat-tickets-2005431471516",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Kamehameha Schools Christmas Concert",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://blaisdellcenter.com/event/kamehameha-schools-christmas-concert/2026-12-05/2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "HI Sk8 Films 2026",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/hi-sk8-films-2026-h35d",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Josh Tatofi",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/josh-tatofi-blue-note-hawaii-tickets/14001454",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:04.134Z",
+    "from": 68.65
+   }
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Masters Of Illusion – Up Close & Personal",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000EhUyrMAF",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Honolulu Merry Markets @ SALT",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/honolulu-merry-markets-salt/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Art Can Support Finding Your Flow — B+Hari Signature Neuroarts Gallery Experiences",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://honolulumuseum.org/events/art-can-support-finding-your-flow-sypt",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "url": "https://blaisdellcenter.com/event/book-of-mormon-4/2026-12-06/1/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "NEVERENDING: Songs of Yesterday, Today & Tomorrow",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.ticketweb.com/event/neverending-songs-of-yesterday-today-blue-note-hawaii-tickets/14305884",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:07:46.644Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Art Can Support Finding Your Flow — B+Hari Signature Neuroarts Gallery Experiences",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/art-can-support-finding-your-flow-sypt",
+   "type": "arts"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "108th Semi-Annual Pau Hana Concert – Fall 2026",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://manoa.hawaii.edu/music/event/108th-semi-annual-pau-hana-fall-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Mimosas & Marys Daytime Drag Show: Jiggle All the Way",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://hulas.com/event/mimosas-and-marys/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-12-06",
+   "time": "17:30",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Ho'okena for the Holidays",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/hookena-for-the-holidays-blue-note-hawaii-tickets/14238444",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:07:48.690Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "url": "https://blaisdellcenter.com/event/book-of-mormon-4/2026-12-06/2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-07/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mariah Carey Christmas Tribute by Jiayin",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mariah-carey-christmas-tribute-by-blue-note-hawaii-tickets/14448584",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:32.160Z",
+    "from": 27.86
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Piano-Vocal Collaboration Concert",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/piano-vocal-collaboration-concert/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Kupuna Movie Mornings – “It’s A Wonderful Life” (1946)",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fqq3WMAR",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-08",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-08/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-08/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Kaia Soul: A Very Soulful Christmas",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/kaia-soul-a-very-soulful-blue-note-hawaii-tickets/14448844",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:42.478Z",
+    "from": 27.86
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "UH Chamber Groups",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/uh-chamber-groups/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-09",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-09/",
+   "type": "community"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. University of Hawaii Hilo Vulcan Mens Basketball",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Brother Noland",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/brother-noland-blue-note-hawaii-tickets/15054493",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T20:46:14.128Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Debbie Gibson’s Winterlicious",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000003n2bdMAA",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-10",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-10/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Brother Noland",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/brother-noland-blue-note-hawaii-tickets/15054503",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:48.004Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "UH Chamber Concert – Lin",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/uh-chamber-concert-lin/",
+   "type": "arts"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Prince Lot Kapuāiwa Birthday",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/prince-lot",
+   "type": "community"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-12-11",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-233/?event_date=2026-12-11",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Sip & Shop",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "url": "https://www.bishopmuseum.org/calendar/sip-shop/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "HŌLEI Music Performance",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/holei-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Steel guitar PERFORMANCE",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/steel-guitar-performance",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-12-11/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-11",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301364",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:12.183Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Makana Mele: Featuring Keauhou and Hālau Mōhala ‘Ilima",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://windward.hawaii.edu/events/makana-mele-featuring-keauhou-and-halau-mohala-ilima/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "gravedgr",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/gravedgr/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "NGHTMRE - Ages 18+",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301394",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:05.744Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Mele Kalikimaka Marketplace - SATURDAY",
+   "date": "2026-12-12",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/mele-kalikimaka-marketplace-saturday-honolulu-hawaii-12-12-2026/event/0A006574ED88D1D7",
+   "type": "community",
+   "tickets": {
+    "box": 9934,
+    "resale": 0,
+    "checked": "2026-12-10T00:29:41.595Z",
+    "from": 6
+   }
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Kanikapila ma Kaiwiʻula",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.bishopmuseum.org/calendar/kanikapila-ma-kaiwi%ca%bbula/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Sunshine People Market x A Pinch of SALT",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/sunshine-people-market-x-a-pinch-of-salt/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-13/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Ballet Hawaii's The Nutcracker",
+   "date": "2026-12-12",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Kahiko Performance",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-kahiko",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-12/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-12",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301374",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:14:40.634Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Southeastern Louisiana Lions Mens Basketball",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Locker Room: UNWRAPPED",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://hulas.com/event/locker-room/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Emo Nite - Ages 18+",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301384",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:14:52.467Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "kill the noise",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://hbsocialclub.com/event/kill-the-noise/",
+   "type": "concert"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "December 13 Kamaʻāina Sunday",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "url": "https://www.iolanipalace.org/event/december-13-kama%ca%bbaina-sunday/?event_date=2026-12-13",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Mele Kalikimaka Marketplace - SUNDAY",
+   "date": "2026-12-13",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/mele-kalikimaka-marketplace-sunday-honolulu-hawaii-12-13-2026/event/0A006574ED84D1CE",
+   "type": "community",
+   "tickets": {
+    "box": 9999,
+    "resale": 0,
+    "checked": "2026-12-10T00:30:03.896Z",
+    "from": 6
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Treehouse Brick&Mortar Film Camera & Vinyl Record Swap Meet",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://saltatkakaako.com/event/treehouse-brickmortar-film-camera-vinyl-record-swap-meet/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Ballet Hawaii's The Nutcracker",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-13-2026/event/0A00653DB0B8EB5A",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Whose Live Anyway?",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.hawaiitheatre.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Frank Sinatra Birthday Celebration",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/frank-sinatra-birthday-celebration-blue-note-hawaii-tickets/14387044",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:09.374Z",
+    "from": 34.28
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-14/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase - Mele KalikiHAHA",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14421474",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T00:08:56.770Z",
+    "from": 17.09
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-15",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-15/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Kawika Trask Trio Performance",
+   "date": "2026-12-15",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/the-kawika-trask-trio-2027",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Tank and The Bangas",
+   "date": "2026-12-15",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/tank-and-the-bangas-blue-note-hawaii-tickets/15026943",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:41:58.542Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-15/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Tank and The Bangas",
+   "date": "2026-12-15",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/tank-and-the-bangas-blue-note-hawaii-tickets/15026953",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:44.391Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-16",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-16/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "PUʻUHONUA Trio Performance",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/puuhonua-trio-performances",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-16",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001554",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:56.118Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Hapa Holiday Extravaganza",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/hapa-holiday-extravaganza-honolulu-hawaii-12-16-2026/event/0A00650609B97397",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-16",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001564",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:58.162Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mysterious Skin (4K Remaster)",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/mysterious-skin-4k-remaster-q1zy",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-17",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-17/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Message in a Bottleneck: An Ancestral Journey Across the Pacific",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://www.bishopmuseum.org/calendar/message-in-a-bottleneck-an-ancestral-journey-across-the-pacific/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001604",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:09.809Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "John Mulaney: Mister Whatever",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/john-mulaney-mister-whatever-honolulu-hawaii-12-17-2026/event/0A0064BBCFE5B380",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-17",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001624",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:11.737Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-12-18",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-234/?event_date=2026-12-18",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - FRIDAY",
+   "date": "2026-12-18",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-friday-honolulu-hawaii-12-18-2026/event/0A0065827F812B7F",
+   "type": "community",
+   "tickets": {
+    "box": 10000,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:23.749Z",
+    "from": 7
+   }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Free Parking Flea Market",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://saltatkakaako.com/event/free-parking-flea-market-8/",
+   "type": "community"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "‘Tis the Season Dance Party with Asian Blend & Funkshun",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "url": "https://hbsocialclub.com/event/asian-blend-w-funkshun/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-12-18/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001614",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:10.299Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "The Stars Tonight: Trivia Dome",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "url": "https://www.bishopmuseum.org/calendar/the-stars-tonight-trivia-dome-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mysterious Skin (4K Remaster)",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/mysterious-skin-4k-remaster-q1zy",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "The Stars Tonight: Trivia Dome",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.bishopmuseum.org/calendar/the-stars-tonight-trivia-dome-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Micro Mania Wrestling",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://jointherepublik.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-18",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001574",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:30.096Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Princess Bernice Pauahi Bishop Birthday",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/princess-bernice-bishop",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "E Ō, E Ka Wahine",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "url": "https://www.bishopmuseum.org/calendar/e-o-e-ka-wahine-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - SATURDAY",
+   "date": "2026-12-19",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-saturday-honolulu-hawaii-12-19-2026/event/0A0065827F882B88",
+   "type": "community",
+   "tickets": {
+    "box": 8831,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:39.463Z",
+    "from": 7
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-14/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "My Sassy Girl (4K Restoration)",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/my-sassy-girl-4k-restoration-18pg",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-19/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-19",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881863",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:09.041Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Elf in Concert",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-19-2026/event/0A00650EA3B70E7E",
+   "type": "arts"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Micro Mania Wrestling",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://jointherepublik.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "A Perfect Circle plus Special Guest Puscifer",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/a-perfect-circle-plus-special-guest-honolulu-hawaii-12-19-2026/event/0A0064A6ACBFC607",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "fashion club rave: vol. XIII",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/fashion-club-rave-vol-xiii/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Decades: 90s Holiday Edition – All I Want For Christmas Is You",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://hulas.com/event/decades-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881873",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:21.517Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Winter Mākeke: Holiday Art & Makers Market by Ad 2 Hawaiʻi",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/winter-makeke-holiday-art-makers-market-by-ad-2-hawai%ca%bbi/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - SUNDAY",
+   "date": "2026-12-20",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-sunday-honolulu-hawaii-12-20-2026/event/0A0065827F8E2B8C",
+   "type": "community",
+   "tickets": {
+    "box": 9982,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:44.860Z",
+    "from": 7
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pets & Pilina: Bark in the Park",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://saltatkakaako.com/event/pets-pilina-bark-in-the-park/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Elf in Concert",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-20-2026/event/0A00650EA3BB0E93",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. UC Irvine Anteaters Mens Basketball",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Rooftop Stargazing",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "url": "https://www.royalhawaiiancenter.com/events/rooftop-stargazing-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881883",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T04:04:03.332Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-20",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881893",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:09:13.976Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-21/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Liza Treyger",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/liza-treyger-blue-note-hawaii-tickets/14364624",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T08:25:50.974Z",
+    "from": 34.28
+   }
+  }
+ ]
+}
