@@ -2564,6 +2564,14 @@
    "time": "19:00:00",
    "url": "https://omahaperformingarts.org/our-venues/holland",
    "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Mannheim Steamroller",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "concert"
   }
  ]
 }
