@@ -1,27 +1,27 @@
 {
   "anchorage": {
-    "live": false
+    "live": true
   },
   "atlanta": {
-    "live": false
+    "live": true
   },
   "austin": {
-    "live": false
+    "live": true
   },
   "bend": {
     "live": true
   },
   "bigisland": {
-    "live": false
+    "live": true
   },
   "cancun": {
-    "live": false
+    "live": true
   },
   "chicago": {
-    "live": false
+    "live": true
   },
   "denver": {
-    "live": false
+    "live": true
   },
   "eugene": {
     "live": true
@@ -33,16 +33,16 @@
     "live": true
   },
   "greenbay": {
-    "live": false
+    "live": true
   },
   "hawaii": {
-    "live": false
+    "live": true
   },
   "honolulu": {
-    "live": false
+    "live": true
   },
   "lacrosse": {
-    "live": false
+    "live": true
   },
   "lasvegas": {
     "live": true
@@ -51,25 +51,25 @@
     "live": true
   },
   "lincoln": {
-    "live": false
+    "live": true
   },
   "lqa": {
     "live": false
   },
   "madison": {
-    "live": false
+    "live": true
   },
   "maui": {
-    "live": false
+    "live": true
   },
   "miami": {
-    "live": false
+    "live": true
   },
   "milwaukee": {
-    "live": false
+    "live": true
   },
   "omaha": {
-    "live": false
+    "live": true
   },
   "pioneersquare": {
     "live": false
@@ -96,9 +96,9 @@
     "live": true
   },
   "stlouis": {
-    "live": false
+    "live": true
   },
   "tango": {
-    "live": false
+    "live": true
   }
 }
