@@ -3926,6 +3926,43 @@
     "checked": "2026-12-20T20:56:07.452Z",
     "from": 41.75
    }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Factory",
+   "title": "A Drag Queen Christmas",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/a-drag-queen-christmas-saint-louis-missouri-12-22-2026/event/210064BEDE903EF1",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:02:02.553Z",
+    "from": 70.25
+   }
+  },
+  {
+   "venue": "The Pageant",
+   "title": "El Monstero - a Tribute To Pink Floyd",
+   "date": "2026-12-22",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-monstero-a-tribute-to-pink-saint-louis-missouri-12-22-2026/event/06006536AE38C3B3",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:02:22.581Z",
+    "from": 41.75
+   }
   }
  ]
 }
