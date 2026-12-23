@@ -5259,6 +5259,22 @@
     "checked": "2026-12-20T20:56:10.208Z",
     "from": 11.5
    }
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "The Muppet Christmas Carol In Concert",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Mariachi Sol De Mexico",
+   "date": "2026-12-22",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
   }
  ]
 }
