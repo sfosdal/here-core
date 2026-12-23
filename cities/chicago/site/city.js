@@ -411,7 +411,7 @@
       icon: 'marks/venues/allstatearena.com.png',
       tm: { id: 'KovZpa2MCe', match: 'allstate arena', fallbackUrl: 'https://rosemont.com/allstate/event-calendar/', exclude: /parking/i },
       feed: { kind: 'cards', secondary: true, url: 'https://rosemont.com/allstate/',
-        item: /<article class="bde-loop-item ee-post">/, title: /(?=[\s\S]*?href="(https:\/\/rosemont\.com\/allstate\/event\/[^"]+)")(?=[\s\S]*?<h[2-6] class="[^"]*bde-heading[^"]*">(?!\s*\d{1,2}:\d{2} ?[AP]M\s*<)\s*([^<]*?)\s*<\/h[2-6]>)/, when: /bde-code-block[^>]*>\s*([^<]*?)\s*<\/div>(?:[\s\S]*?<h[2-6][^>]*>\s*(\d{1,2}:\d{2} ?[AP]M)\s*<)?/ },
+        item: /<article class="bde-loop-item ee-post">/, title: /(?=[\s\S]*?href="(https:\/\/rosemont\.com\/allstate\/event\/[^"]+)")(?=[\s\S]*?<h[2-6] class="[^"]*bde-heading[^"]*">(?!\s*\d{1,2}:\d{2} ?[AP]M\b)\s*([^<]*?)\s*<\/h[2-6]>)/, when: /bde-code-block[^>]*>\s*([^<]*?)\s*<\/div>(?:[\s\S]*?<h[2-6][^>]*>\s*(\d{1,2}:\d{2} ?[AP]M\b[^<]*)<)?/ },
       alias: /allstate arena/i,
     },
     'Rosemont Theatre': {
@@ -425,7 +425,7 @@
       icon: 'marks/venues/rosemonttheatre.com.png',
       tm: { id: 'KovZpa2BOe', match: 'rosemont theatre', fallbackUrl: 'https://rosemont.com/theatre/' },
       feed: { kind: 'cards', secondary: true, url: 'https://rosemont.com/theatre/',
-        item: /<article class="bde-loop-item ee-post">/, title: /(?=[\s\S]*?href="(https:\/\/rosemont\.com\/theatre\/event\/[^"]+)")(?=[\s\S]*?<h[2-6] class="[^"]*bde-heading[^"]*">(?!\s*\d{1,2}:\d{2} ?[AP]M\s*<)\s*([^<]*?)\s*<\/h[2-6]>)/, when: /bde-code-block[^>]*>\s*([^<]*?)\s*<\/div>(?:[\s\S]*?<h[2-6][^>]*>\s*(\d{1,2}:\d{2} ?[AP]M)\s*<)?/ },
+        item: /<article class="bde-loop-item ee-post">/, title: /(?=[\s\S]*?href="(https:\/\/rosemont\.com\/theatre\/event\/[^"]+)")(?=[\s\S]*?<h[2-6] class="[^"]*bde-heading[^"]*">(?!\s*\d{1,2}:\d{2} ?[AP]M\b)\s*([^<]*?)\s*<\/h[2-6]>)/, when: /bde-code-block[^>]*>\s*([^<]*?)\s*<\/div>(?:[\s\S]*?<h[2-6][^>]*>\s*(\d{1,2}:\d{2} ?[AP]M\b[^<]*)<)?/ },
       alias: /rosemont theat/i,
     },
     'Ravinia': {
