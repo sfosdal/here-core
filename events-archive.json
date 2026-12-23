@@ -12309,8 +12309,8 @@
    "tickets": {
     "box": null,
     "resale": 0,
-    "checked": "2026-12-20T20:47:34.428Z",
-    "from": 120.44
+    "checked": "2026-12-22T23:22:57.278Z",
+    "from": 104.94
    }
   },
   {
@@ -12455,6 +12455,125 @@
    "date": "2026-12-21",
    "time": "20:00",
    "url": "https://dice.fm/event/6ad81caf876a060001a51be1",
+   "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "UIC Flames Women's Basketball v Valparaiso",
+   "date": "2026-12-22",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/uic-flames-womens-basketball-v-valparaiso-chicago-illinois-12-22-2026/event/04006545BFDAA95C",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:01:02.258Z",
+    "from": 15.3
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "South Loop Stand Up",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/south-loop-stand-up-49/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Open Decks",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b0f9671864cfd0001203fdc",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Wintrust Arena",
+   "title": "DePaul Blue Demons Mens Basketball vs. Canisius Golden Griffins Mens Basketball",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.wintrustarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-22-2026/event/070064D1ACF5761E",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:01:22.279Z",
+    "from": 209.88
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-22-2026/event/070064EDC1F53643",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:01:42.348Z",
+    "from": 110.4
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The CheckOut",
+   "title": "Gaudete Brass Christmas",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6af3a4179b0579000130c728",
+   "end": "20:40",
+   "type": "concert"
+  },
+  {
+   "venue": "Symphony Center",
+   "title": "Merry, Merry Chicago!",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://cso.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "A Midnight Hour Christmas: Stockings Full of Soul",
+   "date": "2026-12-22",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b020cc8f8420a0001d125ac",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Kyote Arena // Cabaza De Chivo // Los Galácticos // Blue Note Experience",
+   "date": "2026-12-22",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af6a1f7c4992d0001d3e0be",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Tipsy Tuesday w/ Mr. Blotto",
+   "date": "2026-12-22",
+   "time": "20:30",
+   "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-216/",
    "type": "concert"
   }
  ]
