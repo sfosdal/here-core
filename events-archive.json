@@ -6957,6 +6957,72 @@
     "checked": "2026-12-20T20:55:27.037Z",
     "from": 55.05
    }
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Women's Basketball vs. Boston College Eagles",
+   "date": "2026-12-22",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-womens-basketball-vs-boston-coral-gables-florida-12-22-2026/event/0D0065376D4B2A1C",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:58:38.595Z",
+    "from": 5.75
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Holiday Movie Night At Kaseya Center",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://www.kaseyacenter.com/events/detail/holiday-event",
+   "type": "sports"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Snow White and the Seven Dwarfs by the United European Ballet Company",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/snow-white-and-the-seven-dwarfs-miami-beach-florida-12-22-2026/event/0D00649BE2197A1E",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-22-2026/event/0D006437B46ACD33",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:59:18.956Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-22-2026/event/0D00651BD7D2ADF6",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:59:38.968Z",
+    "from": 55.05
+   }
   }
  ]
 }
