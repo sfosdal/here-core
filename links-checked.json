@@ -1,10 +1,10 @@
 {
  "links": {
-  "https://epicgreenbay.com/upcoming-events/": "2026-12-20",
+  "https://epicgreenbay.com/upcoming-events/": "2026-12-23",
   "https://www.oshkosharena.com/events": "2026-12-21",
-  "https://www.packers.com/lambeau-field/lambeau-field-events/": "2026-12-20",
-  "https://www.reschcenter.com/": "2026-12-20",
-  "https://www.reschcenter.com/events": "2026-12-20"
+  "https://www.packers.com/lambeau-field/lambeau-field-events/": "2026-12-23",
+  "https://www.reschcenter.com/": "2026-12-23",
+  "https://www.reschcenter.com/events": "2026-12-23"
  },
  "guard": {
   "https://epicgreenbay.com/upcoming-events/": "2026-12-21",
