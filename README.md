@@ -51,7 +51,8 @@ hotels, motels, guest houses, chalets, hostels, apartments and campgrounds
 inside the map's frame from OpenStreetMap and keeps only those with their own
 website; they go into `local-map.json` as `stay`. The layer starts off and the
 visitor's choice is remembered. A tap shows the name, the kind and a link to
-the website. Rebuild the map (`node scripts/build-local-map.mjs`) after turning
+the website. `stay: [south, west, north, east]` keeps only the places inside
+that box; Leavenworth uses it to leave out the Wenatchee hotels. Rebuild the map (`node scripts/build-local-map.mjs`) after turning
 it on.
 
 ## No comments in what a site serves

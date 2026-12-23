@@ -153,7 +153,7 @@
       boundary: { osm: 237799 },
       bbox: [47.43, -120.705, 47.625, -120.31],
       home: [47.545, -120.7, 47.62, -120.645],
-      stay: true,
+      stay: [47.54, -120.71, 47.63, -120.63],
       roads: ['motorway', 'trunk', 'primary', 'secondary'],
       tolerance: 0.4,
       labels: [

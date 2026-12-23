@@ -163,7 +163,7 @@ if (M.kind === 'island') {
     credit: ['Shoreline', 'waters', 'roads', M.boundary?.osm != null && 'the city line', M.stay && 'places to stay'].filter(Boolean).join(', ').replace(/, ([^,]+)$/, ' and $1') + ' © OpenStreetMap contributors, ODbL.' + (M.boundary?.credit ? ' ' + M.boundary.credit : '') };
   if (M.stay) {
     const st = await overpass(`[out:json][timeout:180];nwr[tourism~"^(${STAY_KINDS.join('|')})$"](${bbox});out center tags;`);
-    ground.stay = stayPlaces(st.elements, px, { w: W, h: H });
+    ground.stay = stayPlaces(st.elements, px, { w: W, h: H }, M.stay);
     console.log(`stay: ${ground.stay.length} places to stay with their own website (of ${st.elements.length} in the frame)`);
   }
   console.log(`urban: ${coast.length} coast chain(s) → ${sea.rings.length} sea ring(s), ${waterRings.length} waters, roads ${Object.entries(roads).map(([c, d]) => c + ' ' + d.length).join(', ')}`);

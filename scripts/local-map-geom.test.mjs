@@ -86,3 +86,12 @@ test('stayPlaces keeps named places to stay that have their own website, inside 
     { name: 'Linderhof Inn', kind: 'hotel', url: 'http://www.linderhof.com/', xy: [30, 20] },
   ]);
 });
+
+test('stayPlaces with a box keeps only the places inside it; true keeps them all', () => {
+  const px = ([lon, lat]) => [(lon + 121) * 100, (48 - lat) * 100];
+  const inn = (name, lat, lon) => ({ type: 'node', lat, lon, tags: { tourism: 'hotel', name, website: 'https://inn.example' } });
+  const all = [inn('Linderhof Inn', 47.597, -120.667), inn('Residence Inn', 47.44, -120.317)];
+  const names = (box) => stayPlaces(all, px, { w: 100, h: 100 }, box).map((p) => p.name);
+  assert.deepEqual(names([47.54, -120.71, 47.63, -120.63]), ['Linderhof Inn']);
+  assert.deepEqual(names(true), ['Linderhof Inn', 'Residence Inn']);
+});
