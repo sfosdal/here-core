@@ -4503,6 +4503,80 @@
     "checked": "2026-12-20T08:25:50.974Z",
     "from": 34.28
    }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-22",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-22/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-12-22",
+   "time": "17:30",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chrisette Michele",
+   "date": "2026-12-22",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chrisette-michele-blue-note-hawaii-tickets/14383124",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:18:39.600Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-22/",
+   "type": "community"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Alabama State Hornets Mens Basketball",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chrisette Michele",
+   "date": "2026-12-22",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/chrisette-michele-blue-note-hawaii-tickets/14383134",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:18:41.492Z",
+    "from": 46.08
+   }
   }
  ]
 }
