@@ -1,0 +1,4646 @@
+{
+ "events": [
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-10-15",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Dreaming Room",
+   "date": "2026-10-15",
+   "time": "18:30",
+   "url": "https://pioneersquare.org/our-events/the-dreaming-room/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Skullrockit C4 • Lunar Pilots • Happy Feather",
+   "date": "2026-10-15",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/skullrockit-c4-lunar-pilots-happy-feather/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Shannon Lay + Blake Burgess Show",
+   "date": "2026-10-15",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/shannon-lay-blake-burgess-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Alex Dugdale",
+   "date": "2026-10-15",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Sculpt & Sip – live nude model – wine – intro sculpting",
+   "date": "2026-10-15",
+   "time": "19:30",
+   "url": "https://pioneersquare.org/our-events/sculpt-sip-live-nude-model-wine-intro-sculpting-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "PALACE with Rollo Doherty",
+   "date": "2026-10-15",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1414741/palace-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "1st Gen presents W.I.P. At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-10-15",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/1st-gen-presents-wip-at-trinity-seattles-1-thursday-night-party-tickets-1993025922184",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-10-16",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Kids on Fire • Age of Kid (Japan) • Phantom Racer • Goodbye Viking",
+   "date": "2026-10-16",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/kids-on-fire-age-of-kid-japan-phantom-racer-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "George Colligan",
+   "date": "2026-10-16",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Pattie Gonia",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1250264/pattie-gonia-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-10-16",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1992901845066",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-10-17",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Occidental Square Flea",
+   "date": "2026-10-17",
+   "time": "12:00",
+   "url": "https://downtownseattle.org/event/occidental-square-flea/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Anarchist Chess Club (free!)",
+   "date": "2026-10-17",
+   "time": "14:00",
+   "url": "https://pioneersquare.org/our-events/anarchist-chess-club-free/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Seattle Battle Jacket Club (free!)",
+   "date": "2026-10-17",
+   "time": "14:00",
+   "url": "https://pioneersquare.org/our-events/seattle-battle-jacket-club-free/",
+   "type": "community"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Party with a Purpose",
+   "date": "2026-10-17",
+   "time": "16:00",
+   "url": "https://www.eventbrite.com/e/party-with-a-purpose-tickets-1999653234654",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "March to the Match (before the CF Montréal game)",
+   "date": "2026-10-17",
+   "time": "18:00",
+   "url": "https://weareecs.com/march-to-the-match",
+   "type": "community",
+   "free": true
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "The Selassie Ites • The Green Room",
+   "date": "2026-10-17",
+   "time": "19:30",
+   "url": "https://centralsaloon.com/events/ska-island-the-green-room-selassie-ites/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "George Colligan",
+   "date": "2026-10-17",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea",
+   "type": "concert"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Sounders FC vs. CF Montréal",
+   "date": "2026-10-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/seattle-sounders-fc-vs-cf-montreal-seattle-washington-10-17-2026/event/0F006383C475846F",
+   "type": "sports"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Des Santos",
+   "date": "2026-10-17",
+   "time": "20:00",
+   "url": "https://ma.to/event/des-santos-2026-10-17"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Tinlicker with Helsloot",
+   "date": "2026-10-17",
+   "time": "20:45:00",
+   "url": "https://www.axs.com/events/1414733/tinlicker-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-10-17",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1992902219185",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Two Sides British Cafe Takeover",
+   "date": "2026-10-18",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/two-sides-british-cafe-takeover/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Brunch & Brush – Mimosas & Espresso!",
+   "date": "2026-10-18",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/brunch-brush-mimosas-espresso-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "A (Very Casual) Chess Club",
+   "date": "2026-10-18",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/a-very-casual-chess-club-5/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Spooky Sunday Craft Club: free art supply library + craft brunch",
+   "date": "2026-10-18",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/spooky-sunday-craft-club-free-art-supply-library-craft-brunch-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Rain City Rewind (90s Rock Tribute) with Midnight Snack (Alt Rock Covers)",
+   "date": "2026-10-18",
+   "time": "17:00",
+   "url": "https://centralsaloon.com/events/covers-nights-feat-rain-city-rewind-w-midnight-snack/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Mom Jeans with Harrison Gordon, Sobs",
+   "date": "2026-10-18",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1438479/mom-jeans-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-10-19",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Disposable Parts Edition 5 Party",
+   "date": "2026-10-19",
+   "time": "19:00",
+   "url": "https://ma.to/event/disposable-parts-edition-5-2026-10-19"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-10-19",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-efs75",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Music Karaoke",
+   "date": "2026-10-19",
+   "time": "20:00",
+   "url": "https://ma.to/event/music-karaoke-2026-10-19"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-10-20",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Rise Against: Ricochet 2026",
+   "date": "2026-10-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/rise-against-ricochet-2026-seattle-washington-10-20-2026/event/0F00646ABB58972E",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "REZN",
+   "date": "2026-10-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/rezn-baba-yaga-tickets/14911443",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "The Blasting Company",
+   "date": "2026-10-20",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1493740/the-blasting-company-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "T-Mobile Park",
+   "title": "Seattle Mariners Gift Cards",
+   "date": "2026-10-21",
+   "time": "",
+   "url": "https://am.ticketmaster.com/mariners/buy/marinersgiftcards?camefrom=tmredr",
+   "type": "sports"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Lowlander Brewery Launch Party",
+   "date": "2026-10-21",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/our-events/lowlander-brewery-launch-party/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Gavin Prophet • Lioneer • Honeyed",
+   "date": "2026-10-21",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/gavin-prophet-lioneer-honeyed/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Karaoke with a Guest Band",
+   "date": "2026-10-21",
+   "time": "20:00",
+   "url": "https://ma.to/event/karaoke-with-a-guest-band-2026-10-21"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Sunset Rollercoaster with Cloudriver",
+   "date": "2026-10-21",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1383437/sunset-rollercoaster-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-10-22",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Jazz: José Gonzales Trio",
+   "date": "2026-10-22",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-jazz-jose-gonzales-trio/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Xiphoid Dementia • Infinexhuma • Knifecream • Other",
+   "date": "2026-10-22",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/xiphoid-dementia-infinexhuma-knifecream-other/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Buster Williams Trio",
+   "date": "2026-10-22",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns-p4t3h",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Sculpt & Sip – live nude model – wine – intro sculpting",
+   "date": "2026-10-22",
+   "time": "19:30",
+   "url": "https://pioneersquare.org/our-events/sculpt-sip-live-nude-model-wine-intro-sculpting-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Charles Wesley Godwin with Lily Fitts",
+   "date": "2026-10-22",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1449696/charles-wesley-godwin-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-10-22",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-1993026086676",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-10-23",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "meet Kiki for Tarot",
+   "date": "2026-10-23",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/meet-kiki-for-tarot/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Rivkah Ross",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns-p4t3h-kmw77",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Noches de Rock: Halloween Edition",
+   "date": "2026-10-23",
+   "time": "20:00",
+   "url": "https://ma.to/event/noches-de-rock-halloween-23-oct-2026"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Daði Freyr with Bríet",
+   "date": "2026-10-23",
+   "time": "20:30:00",
+   "url": "https://www.axs.com/events/1383141/dai-freyr-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-10-23",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1992901900231",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-10-24",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Yoga with Nancy Nomellini from Mother Yoga Studio",
+   "date": "2026-10-24",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/yoga-with-nancy-nomellini-from-mother-yoga-studio/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Make Your Own Nail Set",
+   "date": "2026-10-24",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/make-your-own-nail-set/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "MAKE-YOUR-OWN-COSTUME: A Free DIY Workshop/Craft/Sewing Day!!",
+   "date": "2026-10-24",
+   "time": "15:00",
+   "url": "https://pioneersquare.org/our-events/make-your-own-costume-a-free-diy-workshop-craft-sewing-day/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Artist Talk & Reception – Rebecca Woodhouse: Intwined",
+   "date": "2026-10-24",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/artist-talk-reception-rebecca-woodhouse-intwined/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Reception & Artist Talk – Shima Star: Dance With Color",
+   "date": "2026-10-24",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/reception-artist-talk-shima-star-dance-with-color/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Reception & Artist Talk – Kathy Bussert-Webb: Healing From Nature & Discovering Her Sculptural Materials",
+   "date": "2026-10-24",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/reception-artist-talk-kathy-bussert-webb-healing-from-nature-discovering-her-sculptural-materials/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Bill Anschell",
+   "date": "2026-10-24",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns-p4t3h-kmw77-s2zb7",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Motrik, Buckhorn, Mamma Casserole",
+   "date": "2026-10-24",
+   "time": "20:00",
+   "url": "https://ma.to/event/motrik-buckhorn-25-oct-2026"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "2026 Monsta X World Tour [The X : Nexus] In Seattle",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/2026-monsta-x-world-tour-the-seattle-washington-10-24-2026/event/0F006482D94050A3",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Paul Cauthen with Leon Majcen",
+   "date": "2026-10-24",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1504631/paul-cauthen-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-10-24",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1992902292404",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-10-25",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202610251000",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pokemon Trick or Trade at G2",
+   "date": "2026-10-25",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/pokemon-trick-or-trade-at-g2/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Spooky Sunday Craft Club: free art supply library + craft brunch",
+   "date": "2026-10-25",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/spooky-sunday-craft-club-free-art-supply-library-craft-brunch/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Tarot & Sip (includes your own deck to take home) – 21+",
+   "date": "2026-10-25",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/our-events/tarot-sip-includes-your-own-deck-to-take-home-21-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Kansas City Chiefs",
+   "date": "2026-10-25",
+   "time": "17:20:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-kansas-city-chiefs-seattle-washington-10-25-2026/event/0F006482E69174BF",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   }
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "ARTMS",
+   "date": "2026-10-25",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1518382/artms-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs Chiefs Afterparty with WAVVVY",
+   "date": "2026-10-25",
+   "time": "20:00",
+   "url": "https://centralsaloon.com/events/seahawks-vs-chiefs-afterparty-with-wavvvy/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   }
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "We Are Scientists",
+   "date": "2026-10-25",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/we-are-scientists-baba-yaga-tickets/14978893",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-10-26",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "The Tubs + Touch Girl Apple Blossom",
+   "date": "2026-10-26",
+   "time": "19:00",
+   "url": "https://ma.to/event/the-tubs-26-oct-2026"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-10-26",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Music Karaoke",
+   "date": "2026-10-26",
+   "time": "20:00",
+   "url": "https://ma.to/event/music-karaoke-2026-10-26"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-10-27",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Fall Community Networking Event",
+   "date": "2026-10-27",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/fall-community-networking-event/",
+   "type": "community"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Basement with High Vis, Big Boy and Lowertown",
+   "date": "2026-10-27",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1435443/basement-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Julian Speaks",
+   "date": "2026-10-27",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/julian-speaks-1",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "She's Green: Swallowtail Tour",
+   "date": "2026-10-27",
+   "time": "20:00",
+   "url": "https://ma.to/event/shes-green-27-oct-2026"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Shes Green",
+   "date": "2026-10-27",
+   "time": "20:00:00",
+   "url": "https://babayagaseattle.com/"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Celebrating Theodore Roosevelt’s 168th Birthday at The Beautiful Things Exhibit",
+   "date": "2026-10-28",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/celebrating-theodore-roosevelts-168th-birthday-at-the-beautiful-things-exhibit/",
+   "type": "community"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Seattle Photo Book Club",
+   "date": "2026-10-28",
+   "time": "17:00",
+   "url": "https://ma.to/event/seattle-photo-book-club-2026-10-28",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "March to the Match (before the Houston game)",
+   "date": "2026-10-28",
+   "time": "18:00",
+   "url": "https://weareecs.com/events/",
+   "type": "community",
+   "free": true
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "The Entourage",
+   "date": "2026-10-28",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/the-entourage/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Tending the Altar | Little Altars Everywhere",
+   "date": "2026-10-28",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/tending-the-altar-little-altars-everywhere/",
+   "type": "community"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Catch Your Breath with Tx2, Arankai and Colorblind",
+   "date": "2026-10-28",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1462631/catch-your-breath-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Bruce Phares",
+   "date": "2026-10-28",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns-p4t3h-kmw77-s2zb7-fxsn8-psg6t",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "The Haunt (21+ Event)",
+   "date": "2026-10-28",
+   "time": "19:30:00",
+   "url": "https://babayagaseattle.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Sounders FC vs. Houston Dynamo",
+   "date": "2026-10-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/seattle-sounders-fc-vs-houston-dynamo-seattle-washington-10-28-2026/event/0F006383ED639A54",
+   "type": "sports"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Karaoke with a Guest Band",
+   "date": "2026-10-28",
+   "time": "20:00",
+   "url": "https://ma.to/event/karaoke-with-a-guest-band-2026-10-28",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-10-29",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Meet Gengar at Going Twice",
+   "date": "2026-10-29",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/meet-gengar-at-going-twice/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Maker Bar: Floating Floralscapes Pop-Up with The Works Seattle",
+   "date": "2026-10-29",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/maker-bar-floating-floralscapes-pop-up-with-the-works-seattle/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Uncovering the History of Seattle’s Central Waterfront",
+   "date": "2026-10-29",
+   "time": "17:30",
+   "url": "https://waterfrontparkseattle.org/blog/event/uncovering-the-history-of-seattles-central-waterfront-2026/?date=202610291730",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Chop Chop Game Night",
+   "date": "2026-10-29",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/chop-chop-game-night/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Scott Yoder • Fruit Juice • The Prince On",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/scott-yoder-fruit-juice-the-prince-on/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Paint And Sip (Watercolor Series) – (Age 21+)",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/paint-and-sip-watercolor-series-age-21-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Jeremy Pelt",
+   "date": "2026-10-29",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns-p4t3h-kmw77-s2zb7-fxsn8",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Frankie and the Witch Fingers",
+   "date": "2026-10-29",
+   "time": "20:00",
+   "url": "https://ma.to/event/frankie-and-the-witch-fingers-30-oct-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Frankie and the Witch Fingers (21+ Event)",
+   "date": "2026-10-29",
+   "time": "20:00:00",
+   "url": "https://babayagaseattle.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-10-29",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-1997645315915",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-10-30",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Boo! Seattle",
+   "date": "2026-10-30",
+   "time": "12:00:00",
+   "url": "https://on.fgtix.com/trk/YXGQ",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Jazz: Mark Lewis Quartet",
+   "date": "2026-10-30",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-jazz-mark-lewis-quartet/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Ghost Stories at Pioneer Park",
+   "date": "2026-10-30",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/our-events/ghost-stories-at-pioneer-park/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "La Dolce Vita Aperitivo🫒",
+   "date": "2026-10-30",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/la-dolce-vita-aperitivo%f0%9f%ab%92/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Halloween Friday w/ DIO(ish) + Open Veins + Hellslaught",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/halloween-friday-w-dioish-open-veins-hellslaught/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Butch Harrison",
+   "date": "2026-10-30",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/jerry-steinhilber-hgztd-929a2-j37rt-rfd6x-jaakk-b7akt-rtx72-9yyjr-7abz6-hs4mh-g4mk9-tsjr7-64hg5-7z83k-3z7y3-3yl2l-5z9gg-4gsmy-67dlj-g4h62-7ccbf-n9am3-49bkd-acxea-zjbns-p4t3h-kmw77-s2zb7-fxsn8-2m8mh",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Charcoal & Sip – live nude model – instruction & supplies",
+   "date": "2026-10-30",
+   "time": "19:30",
+   "url": "https://pioneersquare.org/our-events/charcoal-sip-live-nude-model-instruction-supplies-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Frankie and the Witch Fingers",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://ma.to/event/frankie-and-the-witch-fingers-31-oct-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Frankie and the Witch Fingers (21+ Event)",
+   "date": "2026-10-30",
+   "time": "20:00:00",
+   "url": "https://babayagaseattle.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Halloween Friday at Trinity • Seattle's Biggest Party",
+   "date": "2026-10-30",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/halloween-friday-at-trinity-seattles-biggest-party-tickets-1999437700987",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Tickets Available At The Door Halloween Friday at Trinity",
+   "date": "2026-10-30",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/tickets-available-at-the-door-halloween-friday-at-trinity-tickets-1999437700987",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-10-31",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Trick or Treating at Occidental Square",
+   "date": "2026-10-31",
+   "time": "11:00",
+   "url": "https://downtownseattle.org/event/trick-or-treating-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Trick or Treat in Pioneer Square",
+   "date": "2026-10-31",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/trick-or-treat-in-pioneer-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Meet & Greet with Shima Star",
+   "date": "2026-10-31",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/meet-greet-with-shima-star/",
+   "type": "community"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Boo! Seattle",
+   "date": "2026-10-31",
+   "time": "12:00:00",
+   "url": "https://on.fgtix.com/trk/YXGQ",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Trick or Treat: Costume Contest & Lushy at Occidental Fine Arts Center",
+   "date": "2026-10-31",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/trick-or-treat-costume-contest-lushy-at-occidental-fine-arts-center/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-10-31",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202610311500",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Spooky Salsa & Boo‑Chata at Pier 66",
+   "date": "2026-10-31",
+   "time": "18:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/spooky-salsa-boo-chata/?date=202610311800",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "HALLOWE-EMO",
+   "date": "2026-10-31",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/hallowe-emo/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Kerry Politzer",
+   "date": "2026-10-31",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/d8hr2zfwac266gy",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Baba Yaga Live Music Night",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://ma.to/event/baba-yaga-live-music-night-2026-10-31",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Frankie and the Witch Fingers",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://ma.to/event/frankie-and-the-witch-fingers-01-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Halloween at Reload Saturdays at Trinity • Entertaining Seattle's Dance",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://www.eventbrite.com/e/halloween-at-reload-saturdays-at-trinity-entertaining-seattles-dance-tickets-1999438868479",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Txts Avail @ Door also sections(21+) hit up vipservicetrinity@gmail.com",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://www.eventbrite.com/e/txts-avail-door-also-sections21-hit-up-vipservicetrinitygmailcom-tickets-1999438868479",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Reign FC vs. Orlando Pride",
+   "date": "2026-11-01",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/seattle-reign-fc-vs-orlando-pride-seattle-washington-11-01-2026/event/0F006454A56ACF3B",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-01",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611011500",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "The Entourage • Killbilly • Analog Citizens",
+   "date": "2026-11-01",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/killbilly-analog-citizens-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-11-02",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Chicago Bears",
+   "date": "2026-11-02",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-chicago-bears-seattle-washington-11-02-2026/event/0F006482E68774AB",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN"
+    ]
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-11-02",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-e53h6",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs Bears Afterparty with Wavvvy",
+   "date": "2026-11-02",
+   "time": "20:00",
+   "url": "https://centralsaloon.com/events/seahawks-vs-bears-afterparty-with-wavvvy/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "ESPN"
+    ]
+   }
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Sienna Spiro with Summer Joy",
+   "date": "2026-11-02",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1480581/sienna-spiro-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-11-03",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Secrets of Seattle’s Historic Shoreline Walking Tour",
+   "date": "2026-11-03",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/secrets-of-seattles-historic-shoreline-walking-tour/?date=202611031000",
+   "type": "community"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Ian Sweet with Luella",
+   "date": "2026-11-03",
+   "time": "19:00",
+   "url": "https://ma.to/event/ian-sweet-03-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Jessie Reyez: A Little Vengeance Tour",
+   "date": "2026-11-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jessie-reyez-a-little-vengeance-tour-seattle-washington-11-03-2026/event/0F006514DBD57BB1",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Jessie Reyez (Not an Event Ticket)",
+   "date": "2026-11-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-jessie-reyez-not-seattle-washington-11-03-2026/event/0F006518A64C9B19"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Moon Panda: Satellite Tour",
+   "date": "2026-11-04",
+   "time": "20:00",
+   "url": "https://ma.to/event/moon-panda-satellite-tour-2026-11-04",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "November First Thursday Art Walk: 11/5",
+   "date": "2026-11-05",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/art-walks/november-first-thursday-art-walk-11-5/",
+   "type": "arts"
+  },
+  {
+   "venue": "Baba Obscura",
+   "type": "concert",
+   "url": "https://babaobscura.com/schedule",
+   "date": "2026-11-05",
+   "time": "18:00",
+   "title": "Weep Wave",
+   "lineup": [
+    "DJ Alex White",
+    "Dalmatia",
+    "Frond",
+    "RUB",
+    "Weep Wave"
+   ],
+   "sets": [
+    {
+     "stage": "Baba Yaga Up",
+     "acts": [
+      {
+       "act": "DJ Alex White",
+       "start": "18:00",
+       "end": "20:00"
+      }
+     ]
+    },
+    {
+     "stage": "Baba Yaga Down",
+     "acts": [
+      {
+       "act": "Dalmatia",
+       "start": "18:30",
+       "end": "19:10"
+      },
+      {
+       "act": "Frond",
+       "start": "19:30",
+       "end": "20:15"
+      },
+      {
+       "act": "RUB",
+       "start": "20:40",
+       "end": "21:30"
+      },
+      {
+       "act": "Weep Wave",
+       "start": "21:50",
+       "end": "22:50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-05",
+   "time": "18:00",
+   "end": "20:00",
+   "title": "DJ Alex White",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-05",
+   "time": "18:30",
+   "end": "19:10",
+   "title": "Dalmatia",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Jacqueline Tabor || Pioneer Square Art Walk Afterparty",
+   "date": "2026-11-05",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/jacqueline-tabor-pioneer-square-art-walk-afterparty/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-05",
+   "time": "19:30",
+   "end": "20:15",
+   "title": "Frond",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "First Thursday Art Walk - Free Show",
+   "date": "2026-11-05",
+   "time": "20:00",
+   "url": "https://seattlejazzfellowship.org/events/1st-thursday-art-walk-free-show-xpyjj-scpy8-c7e9h-nb2z8-nakx6",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Aria Live",
+   "date": "2026-11-05",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1504711/aria-live-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-05",
+   "time": "20:40",
+   "end": "21:30",
+   "title": "RUB",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-05",
+   "time": "21:50",
+   "end": "22:50",
+   "title": "Weep Wave",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-11-05",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-1998022888244",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Obscura Day II",
+   "date": "2026-11-06",
+   "time": "17:00",
+   "url": "https://ma.to/event/obscura-day-ii-06-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Obscura",
+   "type": "concert",
+   "url": "https://babaobscura.com/schedule",
+   "date": "2026-11-06",
+   "time": "18:20",
+   "title": "Rose City Band, Mdou Moctar",
+   "lineup": [
+    "Muneca",
+    "Erica Rose and the Ragged School",
+    "Emily Kokal (Warpaint)",
+    "Shifters!!",
+    "New Stallions",
+    "Carrion Kids",
+    "Biblioteka",
+    "CASI",
+    "jjuujjuu",
+    "Naked Giants",
+    "Spoon Benders",
+    "Serpentfoot",
+    "Skating Polly",
+    "Mdou Moctar",
+    "Packaging",
+    "Alex Vile",
+    "Downtown Boys",
+    "The Macks",
+    "King Youngblood",
+    "Night Beats",
+    "DJ Sarah Savannah",
+    "Rose City Band"
+   ],
+   "sets": [
+    {
+     "stage": "Baba Yaga Up",
+     "acts": [
+      {
+       "act": "Muneca",
+       "start": "18:20",
+       "end": "18:50"
+      },
+      {
+       "act": "Carrion Kids",
+       "start": "19:40",
+       "end": "20:25"
+      },
+      {
+       "act": "Spoon Benders",
+       "start": "21:05",
+       "end": "21:50"
+      },
+      {
+       "act": "Downtown Boys",
+       "start": "22:40",
+       "end": "23:35"
+      },
+      {
+       "act": "DJ Sarah Savannah",
+       "start": "23:45",
+       "end": "01:00"
+      }
+     ]
+    },
+    {
+     "stage": "Axis North",
+     "acts": [
+      {
+       "act": "Erica Rose and the Ragged School",
+       "start": "18:45",
+       "end": "19:30"
+      },
+      {
+       "act": "Biblioteka",
+       "start": "20:00",
+       "end": "20:45"
+      },
+      {
+       "act": "Skating Polly",
+       "start": "21:25",
+       "end": "22:10"
+      },
+      {
+       "act": "The Macks",
+       "start": "23:00",
+       "end": "23:50"
+      }
+     ]
+    },
+    {
+     "stage": "Baba Yaga Down",
+     "acts": [
+      {
+       "act": "Emily Kokal (Warpaint)",
+       "start": "18:50",
+       "end": "19:45"
+      },
+      {
+       "act": "jjuujjuu",
+       "start": "20:25",
+       "end": "21:05"
+      },
+      {
+       "act": "Mdou Moctar",
+       "start": "21:50",
+       "end": "22:45"
+      },
+      {
+       "act": "Night Beats",
+       "start": "23:40",
+       "end": "00:40"
+      }
+     ]
+    },
+    {
+     "stage": "Central Saloon",
+     "acts": [
+      {
+       "act": "Shifters!!",
+       "start": "19:30",
+       "end": "20:00"
+      },
+      {
+       "act": "CASI",
+       "start": "20:20",
+       "end": "21:00"
+      },
+      {
+       "act": "Serpentfoot",
+       "start": "21:20",
+       "end": "22:00"
+      },
+      {
+       "act": "Alex Vile",
+       "start": "22:20",
+       "end": "23:05"
+      },
+      {
+       "act": "King Youngblood",
+       "start": "23:30",
+       "end": "00:20"
+      }
+     ]
+    },
+    {
+     "stage": "Axis South",
+     "acts": [
+      {
+       "act": "New Stallions",
+       "start": "19:30",
+       "end": "20:00"
+      },
+      {
+       "act": "Naked Giants",
+       "start": "20:40",
+       "end": "21:15"
+      },
+      {
+       "act": "Packaging",
+       "start": "22:10",
+       "end": "23:00"
+      },
+      {
+       "act": "Rose City Band",
+       "start": "00:00",
+       "end": "01:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "18:20",
+   "end": "18:50",
+   "title": "Muneca",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "18:45",
+   "end": "19:30",
+   "title": "Erica Rose and the Ragged School",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "18:50",
+   "end": "19:45",
+   "title": "Emily Kokal (Warpaint)",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Nicole Yvette",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "end": "20:00",
+   "title": "Shifters!!",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "end": "20:00",
+   "title": "New Stallions",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "19:40",
+   "end": "20:25",
+   "title": "Carrion Kids",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "20:00",
+   "end": "20:45",
+   "title": "Biblioteka",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "20:20",
+   "end": "21:00",
+   "title": "CASI",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "20:25",
+   "end": "21:05",
+   "title": "jjuujjuu",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "20:40",
+   "end": "21:15",
+   "title": "Naked Giants",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "21:05",
+   "end": "21:50",
+   "title": "Spoon Benders",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "21:20",
+   "end": "22:00",
+   "title": "Serpentfoot",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "21:25",
+   "end": "22:10",
+   "title": "Skating Polly",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "21:50",
+   "end": "22:45",
+   "title": "Mdou Moctar",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-11-06",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997644797364",
+   "type": "concert"
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "22:10",
+   "end": "23:00",
+   "title": "Packaging",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "22:20",
+   "end": "23:05",
+   "title": "Alex Vile",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "22:40",
+   "end": "23:35",
+   "title": "Downtown Boys",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "23:00",
+   "end": "23:50",
+   "title": "The Macks",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "23:30",
+   "end": "00:20",
+   "title": "King Youngblood",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "23:40",
+   "end": "00:40",
+   "title": "Night Beats",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-06",
+   "time": "23:45",
+   "end": "01:00",
+   "title": "DJ Sarah Savannah",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-07",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "00:00",
+   "end": "01:00",
+   "title": "Rose City Band",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Introduction to Stained Glass",
+   "date": "2026-11-07",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/introduction-to-stained-glass-8/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Glass Portrait Workshop",
+   "date": "2026-11-07",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/glass-portrait-workshop/",
+   "type": "community"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Native Vision",
+   "date": "2026-11-07",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138080",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Peony Princess Mini-Concert: Happily Ever After",
+   "date": "2026-11-07",
+   "time": "13:30",
+   "url": "https://pioneersquare.org/our-events/peony-princess-mini-concert-happily-ever-after/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Peony Princess Mini-Concert: Happily Ever After",
+   "date": "2026-11-07",
+   "time": "14:30",
+   "url": "https://pioneersquare.org/our-events/peony-princess-mini-concert-happily-ever-after-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-07",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611071500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Artist Reception – Sarah Barnett, Matthew Behrend, Marcus Lelle",
+   "date": "2026-11-07",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/artist-reception-sarah-barnett-matthew-behrend-marcus-lelle/",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Sounders FC vs. Los Angeles Football Club",
+   "date": "2026-11-07",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/seattle-sounders-fc-vs-los-angeles-seattle-washington-11-07-2026/event/0F006383C3AA8409",
+   "type": "sports"
+  },
+  {
+   "venue": "Baba Obscura",
+   "type": "concert",
+   "url": "https://babaobscura.com/schedule",
+   "date": "2026-11-07",
+   "time": "17:00",
+   "title": "Provoker, Black Mountain",
+   "lineup": [
+    "Melts",
+    "SUX",
+    "Little Venom",
+    "Linda From Work",
+    "Mikey Moo",
+    "Alex E.T.",
+    "The Shivas",
+    "Zailee Haze",
+    "Nathan Nothing",
+    "Kadabra",
+    "So Pitted",
+    "Brent Amaker and the Rodeo",
+    "The Drags",
+    "Sugar Candy Mountain",
+    "The Grizzled Mighty",
+    "Federale",
+    "The Spyrals",
+    "The Gories",
+    "Dark Chisme",
+    "The Intelligence",
+    "Black Mountain",
+    "Strawberry Fuzz",
+    "The Black Tones",
+    "Zookraught",
+    "Provoker",
+    "Orquesta Pacífico Tropical"
+   ],
+   "sets": [
+    {
+     "stage": "Baba Yaga Up",
+     "acts": [
+      {
+       "act": "Melts",
+       "start": "17:00",
+       "end": "17:35"
+      },
+      {
+       "act": "Linda From Work",
+       "start": "18:15",
+       "end": "18:50"
+      },
+      {
+       "act": "Kadabra",
+       "start": "19:45",
+       "end": "20:15"
+      },
+      {
+       "act": "The Grizzled Mighty",
+       "start": "21:05",
+       "end": "21:45"
+      },
+      {
+       "act": "Black Mountain",
+       "start": "22:45",
+       "end": "23:50"
+      },
+      {
+       "act": "Orquesta Pacífico Tropical",
+       "start": "00:00",
+       "end": "01:00"
+      }
+     ]
+    },
+    {
+     "stage": "Central Saloon",
+     "acts": [
+      {
+       "act": "SUX",
+       "start": "17:20",
+       "end": "18:00"
+      },
+      {
+       "act": "Mikey Moo",
+       "start": "18:15",
+       "end": "18:50"
+      },
+      {
+       "act": "Zailee Haze",
+       "start": "19:10",
+       "end": "19:50"
+      },
+      {
+       "act": "Brent Amaker and the Rodeo",
+       "start": "20:10",
+       "end": "20:55"
+      },
+      {
+       "act": "Federale",
+       "start": "21:25",
+       "end": "22:10"
+      },
+      {
+       "act": "The Intelligence",
+       "start": "22:35",
+       "end": "23:20"
+      },
+      {
+       "act": "The Black Tones",
+       "start": "23:30",
+       "end": "00:15"
+      }
+     ]
+    },
+    {
+     "stage": "Baba Yaga Down",
+     "acts": [
+      {
+       "act": "Little Venom",
+       "start": "17:40",
+       "end": "18:15"
+      },
+      {
+       "act": "The Shivas",
+       "start": "18:50",
+       "end": "19:30"
+      },
+      {
+       "act": "The Drags",
+       "start": "20:25",
+       "end": "21:10"
+      },
+      {
+       "act": "The Gories",
+       "start": "21:50",
+       "end": "22:40"
+      },
+      {
+       "act": "Zookraught",
+       "start": "23:35",
+       "end": "00:35"
+      }
+     ]
+    },
+    {
+     "stage": "Axis North",
+     "acts": [
+      {
+       "act": "Alex E.T.",
+       "start": "18:40",
+       "end": "19:20"
+      },
+      {
+       "act": "So Pitted",
+       "start": "20:05",
+       "end": "20:45"
+      },
+      {
+       "act": "The Spyrals",
+       "start": "21:30",
+       "end": "22:10"
+      },
+      {
+       "act": "Strawberry Fuzz",
+       "start": "23:05",
+       "end": "00:00"
+      }
+     ]
+    },
+    {
+     "stage": "Axis South",
+     "acts": [
+      {
+       "act": "Nathan Nothing",
+       "start": "19:20",
+       "end": "20:00"
+      },
+      {
+       "act": "Sugar Candy Mountain",
+       "start": "20:40",
+       "end": "21:25"
+      },
+      {
+       "act": "Dark Chisme",
+       "start": "22:15",
+       "end": "23:00"
+      },
+      {
+       "act": "Provoker",
+       "start": "00:00",
+       "end": "01:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "17:00",
+   "end": "17:35",
+   "title": "Melts",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "17:20",
+   "end": "18:00",
+   "title": "SUX",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "17:40",
+   "end": "18:15",
+   "title": "Little Venom",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "18:15",
+   "end": "18:50",
+   "title": "Linda From Work",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "18:15",
+   "end": "18:50",
+   "title": "Mikey Moo",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "18:40",
+   "end": "19:20",
+   "title": "Alex E.T.",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "18:50",
+   "end": "19:30",
+   "title": "The Shivas",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Sammy Virji: North America Tour 2026 Part Two",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sammy-virji-north-america-tour-2026-seattle-washington-11-07-2026/event/0F0064EAC9F9C68F",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "19:10",
+   "end": "19:50",
+   "title": "Zailee Haze",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "19:20",
+   "end": "20:00",
+   "title": "Nathan Nothing",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Ray Larsen",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "19:45",
+   "end": "20:15",
+   "title": "Kadabra",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "20:05",
+   "end": "20:45",
+   "title": "So Pitted",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "20:10",
+   "end": "20:55",
+   "title": "Brent Amaker and the Rodeo",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "20:25",
+   "end": "21:10",
+   "title": "The Drags",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "20:40",
+   "end": "21:25",
+   "title": "Sugar Candy Mountain",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "21:05",
+   "end": "21:45",
+   "title": "The Grizzled Mighty",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "21:25",
+   "end": "22:10",
+   "title": "Federale",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "21:30",
+   "end": "22:10",
+   "title": "The Spyrals",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "21:50",
+   "end": "22:40",
+   "title": "The Gories",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-11-07",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1997645134372",
+   "type": "concert"
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "22:15",
+   "end": "23:00",
+   "title": "Dark Chisme",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "22:35",
+   "end": "23:20",
+   "title": "The Intelligence",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "22:45",
+   "end": "23:50",
+   "title": "Black Mountain",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "23:05",
+   "end": "00:00",
+   "title": "Strawberry Fuzz",
+   "stage": "Baba Obscura · North stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "23:30",
+   "end": "00:15",
+   "title": "The Black Tones",
+   "stage": "Baba Obscura",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-07",
+   "time": "23:35",
+   "end": "00:35",
+   "title": "Zookraught",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Axis Pioneer Square",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "00:00",
+   "end": "01:00",
+   "title": "Provoker",
+   "stage": "Baba Obscura · South stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "00:00",
+   "end": "01:00",
+   "title": "Orquesta Pacífico Tropical",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-11-08",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202611081000",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Arizona Cardinals",
+   "date": "2026-11-08",
+   "time": "13:25:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-arizona-cardinals-seattle-washington-11-08-2026/event/0F006482E68374A4",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-08",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611081500",
+   "type": "community"
+  },
+  {
+   "venue": "Baba Obscura",
+   "type": "concert",
+   "url": "https://babaobscura.com/schedule",
+   "date": "2026-11-08",
+   "time": "15:00",
+   "title": "The Black Angels",
+   "lineup": [
+    "Jewel Loree DJ Set",
+    "Brute",
+    "Roy G. Biv",
+    "Monsterwatch",
+    "Ghostwoman",
+    "Noches de Rock After Party",
+    "The Black Angels"
+   ],
+   "sets": [
+    {
+     "stage": "Baba Yaga Up",
+     "acts": [
+      {
+       "act": "Jewel Loree DJ Set",
+       "start": "15:00",
+       "end": "17:00"
+      }
+     ]
+    },
+    {
+     "stage": "Baba Yaga Down",
+     "acts": [
+      {
+       "act": "Brute",
+       "start": "17:15",
+       "end": "17:50"
+      },
+      {
+       "act": "Roy G. Biv",
+       "start": "18:05",
+       "end": "18:45"
+      },
+      {
+       "act": "Monsterwatch",
+       "start": "19:00",
+       "end": "20:00"
+      },
+      {
+       "act": "Noches de Rock After Party",
+       "start": "20:30",
+       "end": "00:40"
+      }
+     ]
+    },
+    {
+     "stage": "Showbox at the Market",
+     "acts": [
+      {
+       "act": "Ghostwoman",
+       "start": "20:15",
+       "end": "21:15"
+      },
+      {
+       "act": "The Black Angels",
+       "start": "21:35",
+       "end": "22:35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "15:00",
+   "end": "17:00",
+   "title": "Jewel Loree DJ Set",
+   "stage": "Baba Obscura · Up stage",
+   "set": true
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs Cardinals Afterparty w/ Eel Sallad",
+   "date": "2026-11-08",
+   "time": "17:00",
+   "url": "https://centralsaloon.com/events/seahawks-vs-cardinals-afterparty-w-eel-sallad/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "17:15",
+   "end": "17:50",
+   "title": "Brute",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "18:05",
+   "end": "18:45",
+   "title": "Roy G. Biv",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "19:00",
+   "end": "20:00",
+   "title": "Monsterwatch",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "type": "concert",
+   "url": "https://babaobscura.com/tickets",
+   "date": "2026-11-08",
+   "time": "20:30",
+   "end": "00:40",
+   "title": "Noches de Rock After Party",
+   "stage": "Baba Obscura · Down stage",
+   "set": true
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Noches de Rock",
+   "date": "2026-11-08",
+   "time": "21:00",
+   "url": "https://ma.to/event/noches-de-rock-08-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-11-09",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Askysoblack • O Miles Per Hour • Commoner • Bonney Rubble",
+   "date": "2026-11-09",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/askysoblack-o-miles-per-hour-commoner-bonny-rubble/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-11-09",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-k9lrz",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-11-10",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Tasty Tuesdays",
+   "date": "2026-11-10",
+   "time": "07:00",
+   "url": "https://ma.to/event/tasty-tuesdays-10-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Accendino • 4Ust Collective // Live Band In Seattle Taping!",
+   "date": "2026-11-10",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/clinton-fearon-the-boogie-brown-band-accendino-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "All Ages Jam Session",
+   "date": "2026-11-10",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/all-ages-jam-session-etyrm-2jj4l-pgb9y-k3mnj",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "James Ivy with Harry Teardrop",
+   "date": "2026-11-10",
+   "time": "20:00",
+   "url": "https://ma.to/event/james-ivy-with-harry-teardrop-10-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Hearth",
+   "date": "2026-11-11",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/the-hearth/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Matt Unger – Record Release Party! w/ 4UST • FarReaches",
+   "date": "2026-11-11",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/matt-unger-record-release-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Disposable Parts",
+   "date": "2026-11-11",
+   "time": "20:00",
+   "url": "https://ma.to/event/disposable-parts-11-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-11-12",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Second Thursday: Live Music Lunch Hour with The Marco de Carvalho Trio featuring Hans Teuber and Jeff Busch",
+   "date": "2026-11-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/second-thursday-live-music-lunch-hour-with-the-marco-de-carvalho-trio-featuring-hans-teuber-and-jeff-busch/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Black Nite Crash + Glass Rabbit + Sam Cobra",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/sam-cobra-glass-rabbit/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Thomas Marriott",
+   "date": "2026-11-12",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Boys in Blush",
+   "date": "2026-11-12",
+   "time": "20:00",
+   "url": "https://ma.to/event/boys-in-blush-12-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-11-12",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-1998022910310",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Friday the 13th: Yoga with Nancy Nomellini from Mother Yoga Studio",
+   "date": "2026-11-13",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/friday-the-13th-yoga-with-nancy-nomellini-from-mother-yoga-studio/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Friday the 13th at Mama Bird Tattoo",
+   "date": "2026-11-13",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/friday-the-13th-at-mama-bird-tattoo/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Dinner with Friends",
+   "date": "2026-11-13",
+   "time": "17:30",
+   "url": "https://waterfrontparkseattle.org/blog/event/dinner-with-friends-2026/?date=202611131730",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Afroditi Psarra: Pythia Embodied (Artist Talk)",
+   "date": "2026-11-13",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/afroditi-psarra-pythia-embodied-artist-talk/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Mutual Shock • Atomic Pines • Manwoman",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://centralsaloon.com/events/mutual-shock-atomic-pines-manwoman/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Cory Weeds",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Mutual Shock, Atomic Pines, and ManWoMan",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://pioneersquare.org/our-events/mutual-shock-atomic-pines-and-manwoman/",
+   "type": "community"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Holy Wave with Queen Serene",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://ma.to/event/holy-wave-with-queen-serene-13-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "nimino with Fletch",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1617000/nimino-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-11-13",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997644904685",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-14",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Kindling: Bookbinding Workshop",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/kindling-bookbinding-workshop/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Tony Angell Artist Talk",
+   "date": "2026-11-14",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/tony-angell-artist-talk/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Meet Bulbasaur at Going Twice",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://pioneersquare.org/our-events/meet-bulbasaur-at-going-twice/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-14",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611141500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: LaZzi",
+   "date": "2026-11-14",
+   "time": "15:00",
+   "url": "https://pioneersquare.org/our-events/live-music-lazzi/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "🇮🇹⚽ Italian Foosball Tournament – Let The Games Begin! 🏆🔥",
+   "date": "2026-11-14",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/%f0%9f%87%ae%f0%9f%87%b9%e2%9a%bd-italian-foosball-tournament-let-the-games-begin-%f0%9f%8f%86%f0%9f%94%a5/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dogstrum • Martyr Party • Hillside ’77",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/martyr-party-hillside-77/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Massy Ferguson, Tinsley & Tony",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://ma.to/event/massy-ferguson-at-baba-yaga-14-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Ben Black",
+   "date": "2026-11-14",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Massy Ferguson (21+ Event)",
+   "date": "2026-11-14",
+   "time": "19:30:00",
+   "url": "https://babayagaseattle.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-11-14",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1997645163459",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-15",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611151500",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Eve’s Black Heart • Shadowhouse • Glitt",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/glitt-the-palace-of-tears-eves-black-heart-girls-in-a-car/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "BOYNEXTDOOR",
+   "date": "2026-11-15",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1477898/boynextdoor-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Jena von Jupiter",
+   "date": "2026-11-15",
+   "time": "20:00",
+   "url": "https://ma.to/event/jena-von-jupiter-15-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-11-16",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Lovely Colours + Chairs For Giants // Band In Seattle – Live Taping!",
+   "date": "2026-11-16",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/band-in-seattle-season-12/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Story of the Year & Silverstein with Stand Atlantic and Footballhead",
+   "date": "2026-11-16",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1534964/story-of-the-year-silverstein-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-11-16",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-yjrs9",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Denise Jvlia",
+   "date": "2026-11-16",
+   "time": "20:00",
+   "url": "https://ma.to/event/denise-jvlia-16-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-11-17",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Lil Lebowsxi • Iris Kymm // Band In Seattle – Season 12 Live Taping!",
+   "date": "2026-11-17",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/band-in-seattle-season-12-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Paul de Barros reads from “Jackson Street After Hours” with Ken Steiner",
+   "date": "2026-11-17",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-yjrs9-jy725",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Pretty Sick",
+   "date": "2026-11-17",
+   "time": "20:00:00",
+   "url": "https://babayagaseattle.com/"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Bonobo with 1-800 GIRLS",
+   "date": "2026-11-17",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1479406/bonobo-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Diving Board + 3rd On Pike",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/diving-board-3rd-on-pike-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baba Yaga",
+   "title": "Poysenberry, Living With A Bear",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://ma.to/event/poysenberry-live-at-baba-yaga-2026-11-18",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Sarah Hanahan",
+   "date": "2026-11-18",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-y4579",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "KINO",
+   "date": "2026-11-18",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1405847/kino-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-11-19",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "RESGIVING 2026",
+   "date": "2026-11-19",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/resgiving-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Third Thursday: Life Drawing Session",
+   "date": "2026-11-19",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/third-thursday-life-drawing-session-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Sounders FC vs. Real Salt Lake",
+   "date": "2026-11-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/seattle-sounders-fc-vs-real-salt-seattle-washington-11-19-2026/event/0F00654770402879",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-14T18:28:14.580Z",
+    "from": 48.4
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Sidney Hauser",
+   "date": "2026-11-19",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-11-19",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-1998022928364",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-20",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Jazz: The Peck Jazz Trio",
+   "date": "2026-11-20",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-jazz-the-peck-jazz-trio/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "FIKR – Seattle Hindi-Rock Live!",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "url": "https://centralsaloon.com/events/fikr-seattle-hindi-rock-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Victor Noriega",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Thundercat with fera",
+   "date": "2026-11-20",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1516580/thundercat-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-11-20",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997644978907",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-21",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Brawl Of The Wild: U of M Griz vs. Msu Bobcats",
+   "date": "2026-11-21",
+   "time": "10:00",
+   "url": "https://centralsaloon.com/events/brawl-of-the-wild-u-of-m-griz-vs-msu-bobcats/",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "The Stories Water Keeps",
+   "date": "2026-11-21",
+   "time": "12:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/the-stories-water-keeps/?date=202611211200",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-21",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611211500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: Michael Nicolella",
+   "date": "2026-11-21",
+   "time": "15:00",
+   "url": "https://pioneersquare.org/our-events/live-music-michael-nicolella/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Sugar Of A Down (System Of A Down) • Falling Forever (Evanescence) • One-X (Three Days Grace)",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/sugar-of-a-down-system-of-a-down-falling-forever-evanescence-one-x-three-days-grace/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Matt Williams",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-11-21",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1997645264762",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "The Stories Water Keeps",
+   "date": "2026-11-22",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/the-stories-water-keeps/?date=202611221000",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-22",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611221500",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Minikiss – Live @ Central Saloon w/ Special Guests DIO-ISH",
+   "date": "2026-11-22",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/minikiss/",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-11-23",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-11-23",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "GWAR with Midnight, Mac Sabbath, Nailed Shut",
+   "date": "2026-11-23",
+   "time": "19:45:00",
+   "url": "https://www.axs.com/events/1423219/gwar-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-11-24",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Industry Tuesday w/ The Red Permanence + Paned",
+   "date": "2026-11-24",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/industry-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "SAOSIN with Silent Planet, Like Moths to Flames, and Save Us",
+   "date": "2026-11-24",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1433012/saosin-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Julian Speaks",
+   "date": "2026-11-24",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/julian-speaks-1-x254l",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Black Wednesday! • Thanksgiving Pre Party!",
+   "date": "2026-11-25",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/black-wednesday-thanksgiving-pre-party-tickets-2004691375870",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-11-26",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Thanksgiving @ Central Saloon – We’re Open!",
+   "date": "2026-11-26",
+   "time": "11:00",
+   "url": "https://centralsaloon.com/events/thanksgiving-central-saloon-were-open/",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "RIIO w/ Nathan Nzanga • Faby • Perreo Boys • Goldie Stacs • Rocko y Dayan • Angelica René",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/riio-w-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "The Amity Affliction with blessthefall, Orthodox, and Buried in Spring",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1516625/the-amity-affliction-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997645057141",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Fly for Freedom",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138075",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Nonmodern • Student Nurse • Gailwolf",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/student-nurse-the-femurs-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Julian Priester",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Steve Lacy (Not an Event Ticket)",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-steve-lacy-not-seattle-washington-11-28-2026/event/0F006505CBF9342A",
+   "tickets": {
+    "box": 107,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:29.462Z",
+    "from": 60
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Steve Lacy: Oh yeah? Tour",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/steve-lacy-oh-yeah-tour-seattle-washington-11-28-2026/event/0F006505934273DF",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 174,
+    "checked": "2026-11-25T00:20:32.082Z",
+    "from": 191.65
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Victory Hall",
+   "title": "Bassrush Presents Blanke x Virtual Riot",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6a865b6969326600019ad9a8",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "TVBOO with Doctor P, TwoPercent, Ozztin",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1541145/tvboo-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1997645282816",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Watch Party",
+   "date": "2026-11-29",
+   "time": "12:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-watch-party/?date=202611291200",
+   "type": "community"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Winning Her Wings",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138076",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202611291500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Death Cafe",
+   "date": "2026-11-29",
+   "time": "16:30",
+   "url": "https://pioneersquare.org/our-events/death-cafe-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Edison Cabinet • Faith In Strangers + Maul Cop // A Benefit for the Neumos Security Union",
+   "date": "2026-11-29",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/come-respectfully-thrash-for-the-neumos-security-union-edison-cabinet-bremerton-wa-punk-https-too-fm-lbjlpp5-faith-in-strangers-seattle-noise-punk-https-linktr-ee-faithin/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Neurosis with Blackwater Holylight and Great Falls",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1599113/neurosis-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-11-30",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Mind The Gap || Brit-Rock Night",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/mind-the-gap-brit-rock-night/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-11-30",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Night Lovell with 1nonly",
+   "date": "2026-11-30",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1632098/night-lovell-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+   "status": "cancelled",
+   "statusSince": "2026-10-27T17:18:33.092Z"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Digital Darlings • Poached // Band In Seattle – Live Show Taping",
+   "date": "2026-12-01",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/digital-darlings-band-in-seattle-live-show-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Yung Gravy with Terror Reid, holottacheese",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1580827/yung-gravy-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Silver Torches • Mountain Holler // Live Band in Seattle Taping!",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/silver-torches-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Art Sale: Private Preview Night",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/holiday-art-sale-private-preview-night/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Preview Night: Self-Portraits That Tell Stories",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/preview-night-self-portraits-that-tell-stories/",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "L T Denny Holiday Open House",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/l-t-denny-holiday-open-house/",
+   "type": "community"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Sunset Art Walk Markets",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://downtownseattle.org/event/sunset-art-walk-markets/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Wreath Bar and Holiday Tree Lot",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/our-events/wreath-bar-and-holiday-tree-lot/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "December First Thursday Art Walk: 12/3",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/art-walks/december-first-thursday-art-walk-12-3/",
+   "type": "arts"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Jacqueline Tabor || Pioneer Square First Thursday Art Walk",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/jacqueline-tabor-pioneer-square-first-thursday-art-walk-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "First Thursday Art Walk - Free Show",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://seattlejazzfellowship.org/events/1st-thursday-art-walk-free-show-xpyjj-scpy8-c7e9h-nb2z8-nakx6-f7j3n",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109576585",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B: 2-Day Pass",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/tape-b-2day-pass-seattle-washington-12-04-2026/event/0F0064F4CB69E2C8",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Wamu Theater Amplified: 2-Day Tape B (Not an Event Ticket)",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-2day-tape-b-seattle-washington-12-04-2026/event/0F0064F899EAADA4"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Gnome for the Holidays",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://downtownseattle.org/event/gnome-for-the-holidays/",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "23rd Annual Aspj – Night 1",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/23rd-annual-aspj/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Traitors: Murder Mystery",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/the-traitors-murder-mystery/",
+   "type": "community"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tape-b-seattle-washington-12-04-2026/event/0F0064F4C041D0B7",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Tape B (Not an Event Ticket)",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-tape-b-not-seattle-washington-12-04-2026/event/0F0064F713DBDB32"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Alex Chadsey Trio",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Frost Children with Kuru",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1587773/frost-children-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000102910647",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "23rd Annual Aspj – Night 2",
+   "date": "2026-12-05",
+   "time": "07:00",
+   "url": "https://centralsaloon.com/events/23rd-annual-aspj-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612051100",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle SantaCon",
+   "title": "Seattle SantaCon 2026",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1976780015239",
+   "type": "community"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Within the Silence",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138077",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Hemlock Market",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/hemlock-market-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612051500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Saturday Shenanigans at Gallery Erato: Channel Redd",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/saturday-shenanigans-at-gallery-erato-channel-redd/",
+   "type": "community"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tape-b-seattle-washington-12-05-2026/event/0F0064F4C3DCD65E",
+   "type": "concert",
+   "tickets": {
+    "box": 1514,
+    "resale": 49,
+    "checked": "2026-12-02T01:17:38.982Z",
+    "from": 60
+   }
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Whitechapel with Netherwalker, The Acacia Strain, Chelsea Grin",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1479294/whitechapel-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Tape B (Not an Event Ticket)",
+   "date": "2026-12-05",
+   "time": "19:05:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-tape-b-not-seattle-washington-12-05-2026/event/0F0064F89A47AE5C",
+   "tickets": {
+    "box": 200,
+    "resale": 0,
+    "checked": "2026-12-02T01:17:54.690Z",
+    "from": 35
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Wayne Horvitz",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5-hen2e-w9saz",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000106211520",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Europa Gallery Holiday Market",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/europa-gallery-holiday-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612061100",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holidays & HEAs",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/holidays-heas/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Writing Workshop",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-writing-workshop/?date=202612061200",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612061500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Saturday Shenanigans at Gallery Erato: Channel Redd",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/saturday-shenanigans-at-gallery-erato-channel-redd/",
+   "type": "community"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "2026 ONEUS World Tour: Full Moon",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Triumph: The Rock & Roll Machine Reloaded Tour",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/triumph-the-rock-roll-machine-reloaded-seattle-washington-12-06-2026/event/0F0065130A64E3E0",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-31T05:10:25.399Z"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-12-07",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202612071000",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Dallas Cowboys",
+   "date": "2026-12-07",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-dallas-cowboys-seattle-washington-12-07-2026/event/0F006482E68C74B1",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-06T20:26:04.449Z",
+    "from": 154.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Rock ‘n’ Roll Fantasy Camp Presents: Sounds of Seattle: Vol. 2 || Performance!",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/rock-n-roll-fantasy-camp-presents-sounds-of-seattle-vol-2-performance/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-dfs66",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs. Cowboys Post-Game Get-Down w/ Wavvvy Dance Party",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://centralsaloon.com/events/seahawks-vs-cowboys-afterparty-w-wavvvy-dance-party-2/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   }
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Covers for Cancer: Element 47 • Merchant Mariner • The Getaways",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/covers-for-cancer-element-47-merchant-mariner-the-getaways/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Youth Jam Session",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/all-ages-jam-session-etyrm-2jj4l-pgb9y-k3mnj-lw6e7",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Hearth Salon | The Quitting Party",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/hearth-salon-the-quitting-party/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "The Red Permanence with Special Guests",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/the-red-permanence-with-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Second Thursday: Live Music Lunch Hour with Sarah Fletcher",
+   "date": "2026-12-10",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/second-thursday-live-music-lunch-hour-with-sarah-fletcher/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Musical Theatre Trivia",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/musical-theatre-trivia/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dogstrum • W.I.T. • Special Guests",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/dogstrum-w-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-cece-winans-featuring-angie-seattle-washington-12-10-2026/event/0F0064E2D49DBD86",
+   "type": "concert",
+   "tickets": {
+    "box": 531,
+    "resale": 56,
+    "checked": "2026-12-10T00:37:59.716Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Christmas with CeCe Winans | Official Ticket + Hotel Packages",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://travel.ticketmaster.com/en-US/event/140287175/pf?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_ChristmasWithCeCeWinans1210",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Brian Kirk",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5-hen2e",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109627738",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Yoga in Pioneer Square with Nancy Nomellini from Mother Yoga Studio",
+   "date": "2026-12-11",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/holiday-yoga-in-pioneer-square-with-nancy-nomellini-from-mother-yoga-studio/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music + Life Drawing with Dxvincenzo – Cello & Soundscapes",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-music-life-drawing-with-dxvincenzo-cello-soundscapes/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Jazz Night at Browne Family Vineyards",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://pioneersquare.org/our-events/holiday-jazz-night-at-browne-family-vineyards/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Hail Santa: Night 1",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/hail-santa-night-1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "George Fludas",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Hedex with Sir Kutz, Bambú",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1637294/hedex-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000105056064",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Holiday Ice Skating Rink in Occidental Square",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://downtownseattle.org/event/holiday-ice-skating-rink-in-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Introduction to Stained Glass",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/introduction-to-stained-glass-7/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Day Made Holiday Market",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/day-made-holiday-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612121100",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Winter Moon Tea Tasting",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/winter-moon-tea-tasting/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle SantaCon",
+   "title": "Seattle SantaCon 2026",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1976780015239",
+   "type": "community"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Occidental Square Holiday Bazaar",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://downtownseattle.org/event/occidental-square-holiday-bazaar/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Korean Ink Wash Painting Workshop: Sagunja-Plum Blossoms",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/korean-ink-wash-painting-workshop-sagunja-plum-blossoms/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: Single Bodies",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/live-music-single-bodies/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Cone and Steiner Holiday Market",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/cone-and-steiner-holiday-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612121500",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Hail Santa Xvi : Night 2",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/hail-santa-xvi-night-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: More The Merrier (Not an Event Ticket)",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-more-the-merrier-seattle-washington-12-12-2026/event/0F00653DEFEF2026",
+   "tickets": {
+    "box": 180,
+    "resale": 0,
+    "checked": "2026-12-10T02:01:04.602Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "White Rabbit Group Presents More The Merrier ft. Two Friends (18+)",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/white-rabbit-group-presents-more-the-seattle-washington-12-12-2026/event/0F00653BD3A7CE56",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1553,
+    "resale": 0,
+    "checked": "2026-12-10T02:01:07.420Z",
+    "from": 54.75
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "George Colligan",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7-mx3x9",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Angine de Poitrine with zouz",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1497554/angine-de-poitrine-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000107266676",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202612131000",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612131100",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Market by 210",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/holiday-market-by-210/",
+   "type": "community"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. New York Giants",
+   "date": "2026-12-13",
+   "time": "13:25:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-new-york-giants-seattle-washington-12-13-2026/event/0F006482E69E74E3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:52:33.125Z",
+    "from": 175.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612131500",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Eel Sallad || Seahawks vs Giants Afterparty!",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://centralsaloon.com/events/eden-seahawks-vs-giants-afterparty/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dead Bars • Terra Nobody // Live Band In Seattle Taping",
+   "date": "2026-12-14",
+   "time": "06:00",
+   "url": "https://centralsaloon.com/events/dead-bars-terra-nobody-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-6x27z",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Victoria Monet (Not an Event Ticket)",
+   "date": "2026-12-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-victoria-monet-not-seattle-washington-12-14-2026/event/0F006522AA649C55",
+   "status": "cancelled",
+   "statusSince": "2026-11-13T20:37:37.557Z"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Weep Wave • Tumors // Live Band In Seattle Taping!",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/band-in-seattle-season-12-8/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Loom",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/the-loom/",
+   "type": "community"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-16",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "TV Star • 44Go // Band In Seattle – Live Taping!",
+   "date": "2026-12-16",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/tv-star-44go-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Tending the Altar | Oracles & Archetypes",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/tending-the-altar-oracles-archetypes/",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-17",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Third Thursday: Life Drawing Session",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/third-thursday-life-drawing-session-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dust Mice + Special Guests",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "David Marriott",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000110662834",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-18",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: The Tim Park Jazz Ensemble",
+   "date": "2026-12-18",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-music-the-tim-park-jazz-ensemble/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "College Radio – EP Release w/ Living With A Bear • Digital Darlings",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/college-radio-ep-release-w-living-with-a-bear-digital-darlings/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Brittany Anjou",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7-9ypak",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Colors Presents: R&B Only",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1606975/colors-presents-r-b-only-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000106145322",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Pop Up at Populus",
+   "date": "2026-12-19",
+   "time": "00:00",
+   "url": "https://pioneersquare.org/our-events/holiday-pop-up-at-populus/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Magic: Winter Solstice Rituals",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/holiday-magic-winter-solstice-rituals/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle SantaCon",
+   "title": "Seattle SantaCon 2026",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1976780015239",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Winter Solstice Market",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-winter-solstice-market/?date=202612191200",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Watch Party",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-watch-party/?date=202612191200",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612191500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pearl String Quartet – Holiday Favorites & Christmas Music",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "url": "https://pioneersquare.org/our-events/pearl-string-quartet-holiday-favorites-christmas-music/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Sad Santa Emo Nite",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/sad-santa-emo-nite/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Julian Priester",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7-9ypak-p9pk6",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "ZULAN - Ages 21+",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.showboxpresents.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000108297760",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Pop Up at Populus",
+   "date": "2026-12-20",
+   "time": "00:00",
+   "url": "https://pioneersquare.org/our-events/holiday-pop-up-at-populus/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Winter Solstice Market",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-winter-solstice-market/?date=202612201100",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612201500",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-lfbgh",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  }
+ ]
+}
