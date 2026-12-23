@@ -1,0 +1,2020 @@
+{
+ "events": [
+  {
+   "venue": "Hui Noʻeau",
+   "title": "Mālama Wao Akua 2026",
+   "date": "2026-09-11",
+   "time": "17:00",
+   "url": "https://www.huinoeau.com/exhibitions/2026/9/malama-wao-akua",
+   "type": "arts"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "Witch Perfect",
+   "date": "2026-10-23",
+   "time": "",
+   "url": "https://mauionstage.thundertix.com/events/267770",
+   "type": "arts"
+  },
+  {
+   "venue": "Pacific Whale Foundation",
+   "title": "Fins & Frights Night at Maui Ocean Center",
+   "date": "2026-10-24",
+   "time": "",
+   "url": "https://pacificwhale.org/event/fins-frights-night-at-maui-ocean-center/",
+   "type": "community"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "Broadway on Maui",
+   "date": "2026-10-24",
+   "time": "",
+   "url": "https://mauionstage.thundertix.com/events/271418",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-10-26",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145521",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Cowboys vs Eagles",
+   "date": "2026-10-26",
+   "time": "14:15",
+   "url": "https://lahainacannerymall.com/event/cowboys-vs-eagles/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-10-27",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138289",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-10-28",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "John Cruz Island Style Series",
+   "date": "2026-10-28",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/john-cruz-island-style-series-oct-28-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "The Land Has Spoken",
+   "date": "2026-10-28",
+   "time": "19:00",
+   "url": "https://mauiarts.org/show-details/the-land-has-spoken",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-10-29",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145522",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-10-29",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Panthers vs Packers",
+   "date": "2026-10-29",
+   "time": "14:15",
+   "url": "https://lahainacannerymall.com/event/panthers-vs-packers/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-10-29",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-95/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-10-29",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145524",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Scary Night Cinema - Rocky Horror Picture Show",
+   "date": "2026-10-29",
+   "time": "18:30",
+   "url": "https://mauiarts.org/show-details/scary-night-cinema-rocky-horror-picture-show",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "The Toxic Avenger (the musical)",
+   "date": "2026-10-29",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/the-toxic-avenger-oct-29-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Old School Fridays - Halloween Thriller Edition",
+   "date": "2026-10-30",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/old-school-fridays-halloween-thriller-edition",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-10-30",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145523",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "\"A Starry Night Cinema” with Imua Family Services Keiki Halloween Festival",
+   "date": "2026-10-30",
+   "time": "17:00",
+   "url": "https://mauiarts.org/show-details/a-starry-night-cinema-with-imua-family-services-keiki-halloween-festival",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Joe Benedett",
+   "date": "2026-10-30",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/joebenedett/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "The Toxic Avenger (the musical)",
+   "date": "2026-10-30",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/the-toxic-avenger-oct-30-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pacific Whale Foundation",
+   "title": "October 31st Māʻalaea Harbor Cleanup: Celebrate Halloween with PWF",
+   "date": "2026-10-31",
+   "time": "",
+   "url": "https://pacificwhale.org/event/ma%ca%bbalaea-harbor-cleanup/",
+   "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Sickening Saturday On Halloween!",
+   "date": "2026-10-31",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/sickening-saturday-on-halloween",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-10-31",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Magic Shows",
+   "date": "2026-10-31",
+   "time": "12:00",
+   "url": "https://lahainacannerymall.com/event/magic-shows/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "The Toxic Avenger (the musical)",
+   "date": "2026-10-31",
+   "time": "16:00",
+   "url": "https://proartsmaui.org/event/the-toxic-avenger-oct-31-2026-4pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Halloween Spooktacular",
+   "date": "2026-10-31",
+   "time": "16:00",
+   "url": "https://lahainacannerymall.com/event/halloween-spooktacular/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Roundabouts – Halloween Dance Party",
+   "date": "2026-10-31",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/roundabouts-halloween-dance-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "The Toxic Avenger (the musical)",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://proartsmaui.org/event/the-toxic-avenger-oct-31-2026-8pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-11-01",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Eagles vs. Commanders",
+   "date": "2026-11-01",
+   "time": "15:20",
+   "url": "https://lahainacannerymall.com/event/eagles-vs-commanders/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-11-01",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-95/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Magic in Paradise",
+   "date": "2026-11-01",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/magic-in-paradise-nov-1-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "November One Night Only",
+   "date": "2026-11-02",
+   "time": "",
+   "url": "https://www.mauionstage.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-02",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146278",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Bears vs Seahawks",
+   "date": "2026-11-02",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/bears-vs-seahawks/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-04",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146279",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-11-04",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Country Night!",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/country-night-16",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-05",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146280",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-11-05",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Jaguars vs Ravens",
+   "date": "2026-11-05",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/jaguars-vs-ravens/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-11-05",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-98/",
+   "type": "concert"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "Wailuku First Friday",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://www.mauionstage.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Anuhea + Friends",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/anuhea-friends",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-06",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146281",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "2026 Hawaiian Airlines Made In Maui County Festival",
+   "date": "2026-11-06",
+   "time": "13:30",
+   "url": "https://mauiarts.org/show-details/2026-hawaiian-airlines-made-in-maui-county-festival",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Kihei Sons",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/mondokane/",
+   "type": "concert"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "SoDown - Scenes of Consciousness Tour",
+   "date": "2026-11-07",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/sodown",
+   "type": "concert"
+  },
+  {
+   "venue": "Lānaʻi Culture & Heritage Center",
+   "title": "Volunteer Day: Kānepu‘u Preserve",
+   "date": "2026-11-07",
+   "time": "08:30",
+   "url": "https://lanaichc.org/event/volunteer-day-kanepu%ca%bbu-preserve/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-11-07",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Magic Shows",
+   "date": "2026-11-07",
+   "time": "12:00",
+   "url": "https://lahainacannerymall.com/event/magic-shows/",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "2026 Hawaiian Airlines Made In Maui County Festival",
+   "date": "2026-11-07",
+   "time": "13:30",
+   "url": "https://mauiarts.org/show-details/2026-hawaiian-airlines-made-in-maui-county-festival",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Avi Ronen",
+   "date": "2026-11-07",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/avi-ronen/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Jamie Lawrence",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/jamie-lawrence-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Steve Grimes: Greatest Hits",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/steve-grimes-greatest-hits/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "AMERICA",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/america2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Pacific Whale Foundation",
+   "title": "Papahānaumokuākea Talk Story Session",
+   "date": "2026-11-08",
+   "time": "",
+   "url": "https://pacificwhale.org/event/papahanaumokuakea-talk-story-session/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-11-08",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Magic in Paradise",
+   "date": "2026-11-08",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/magic-in-paradise-nov-8-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-11-08",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-97/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Justin Kawika Young",
+   "date": "2026-11-08",
+   "time": "17:00",
+   "url": "https://mauiarts.org/show-details/justin-kawika-young2026",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Shrek the Musical (A Concert Reading)",
+   "date": "2026-11-08",
+   "time": "18:00",
+   "url": "https://proartsmaui.org/event/shrek-the-musical-a-concert-reading-nov-8-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-11-08",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145525",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Bills vs Vikings",
+   "date": "2026-11-09",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/bills-vs-vikings/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-11-10",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138291",
+   "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "OG Camo - Mcxi Live",
+   "date": "2026-11-11",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/og-camo-mcxi-live",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-11-11",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-12",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146283",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-11-12",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Commanders vs. Giants",
+   "date": "2026-11-12",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/commanders-vs-giants/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-11-12",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-94/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Standup Comedy Showcase",
+   "date": "2026-11-12",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/standup-comedy-showcase-nov-12-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pacific Whale Foundation",
+   "title": "Kapukaulua Dunes Restoration",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://pacificwhale.org/event/kapukaulua-dunes-restoration/",
+   "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Pretty In Pink Baddies",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/baddies-pretty-in-pink",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Weather or Not",
+   "date": "2026-11-13",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/weather-or-not-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Anthony Pfluke with special guests NĀMAKA Cosma & Kevin Brown",
+   "date": "2026-11-13",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/anthony-pfluke-with-special-guests-namaka-cosma-kevin-brown",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Alborosie & Shengen Clan",
+   "date": "2026-11-14",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/alborosie-shengen-clan",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui OnStage Education & Youth Program presents “The Enchanted Bookshop”",
+   "date": "2026-11-14",
+   "time": "11:00",
+   "url": "https://proartsmaui.org/event/maui-onstage-education-youth-program-presents-the-enchanted-bookshop-nov-14-2026-11am/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-11-14",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "46th Annual HAWAIʻI International Film Festival (Hiff)",
+   "date": "2026-11-14",
+   "time": "13:00",
+   "url": "https://mauiarts.org/show-details/46th-annual-hawaii-international-film-festival-hiff",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui OnStage Education & Youth Program presents “The Enchanted Bookshop”",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/maui-onstage-education-youth-program-presents-the-enchanted-bookshop-nov-14-2pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Friday Night Art Night",
+   "date": "2026-11-14",
+   "time": "16:00",
+   "url": "https://lahainacannerymall.com/event/friday-night-art-night-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "In Between",
+   "date": "2026-11-14",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/in-between-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Tempa and Naor with Keith Cochrane",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/tempa-and-naor/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Home In The Islands",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://mauiarts.org/show-details/home-in-the-islands",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Kellen Erskine: Stand Up Comedy",
+   "date": "2026-11-14",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/kellen-erskine-nov-14-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-11-15",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "46th Annual HAWAIʻI International Film Festival (Hiff)",
+   "date": "2026-11-15",
+   "time": "13:00",
+   "url": "https://mauiarts.org/show-details/46th-annual-hawaii-international-film-festival-hiff",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui OnStage Education & Youth Program presents “The Enchanted Bookshop”",
+   "date": "2026-11-15",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/maui-onstage-education-youth-program-presents-the-enchanted-bookshop-nov-15-2026-2pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-11-15",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-87/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-11-15",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146594",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Steve Grimes: Greatest Hits Encore Performance",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/steve-grimes-greatest-hits/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Chargers vs Ravens",
+   "date": "2026-11-16",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/chargers-vs-ravens/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-11-17",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138292",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Kihei Community Association",
+   "date": "2026-11-17",
+   "time": "18:30",
+   "url": "https://proartsmaui.org/event/kihei-community-association-nov-17-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-11-18",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138293",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-11-18",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "John Cruz Island Style Series",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/john-cruz-island-style-series-nov-18-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Colts vs. Texans",
+   "date": "2026-11-19",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/colts-vs-texans/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-11-19",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-93/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Ho’ike: Halau Nā Leilehua ‘O Emalia",
+   "date": "2026-11-19",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/hoike-halau-na-leilehua-o-emalia-nov-19-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pacific Whale Foundation",
+   "title": "Enchantress & Freeborne Gallery Art Night",
+   "date": "2026-11-20",
+   "time": "",
+   "url": "https://pacificwhale.org/event/art-fundraiser/",
+   "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "2000s Decades Party",
+   "date": "2026-11-20",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/2000s-decades-party-3",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-20",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146715",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Trans Day of Remembrance",
+   "date": "2026-11-20",
+   "time": "17:00",
+   "url": "https://proartsmaui.org/event/trans-day-of-remembrance-nov-15-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Storyland Jazz Band -Swing Dance!",
+   "date": "2026-11-20",
+   "time": "18:00",
+   "url": "https://mulligansontheblue.com/event/storyland-jazz-band-swing-dance/",
+   "type": "concert"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "Raise the Roof Fundraiser",
+   "date": "2026-11-21",
+   "time": "",
+   "url": "https://www.mauionstage.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Fiesta Saturdays - Dia De Los Muertos",
+   "date": "2026-11-21",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/fiesta-saturdays-dia-de-los-muertos-2",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui OnStage Education & Youth Program presents “The Enchanted Bookshop”",
+   "date": "2026-11-21",
+   "time": "11:00",
+   "url": "https://proartsmaui.org/event/maui-onstage-education-youth-program-presents-the-enchanted-bookshop-nov-21-2026-11am/",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui OnStage Education & Youth Program presents “The Enchanted Bookshop”",
+   "date": "2026-11-21",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/maui-onstage-education-youth-program-presents-the-enchanted-bookshop-nov-21-2026-2pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Tempa + Naor with Michael Ferenci",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/tempa-naor-with-keith-cochrane/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui Bellydance Company presents Zoe Jakes and Jillina Carlano",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/maui-bellydance-company-presents-zoe-jakes-and-jillina-carlano/",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Maui OnStage Education & Youth Program presents “The Enchanted Bookshop”",
+   "date": "2026-11-22",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/maui-onstage-education-youth-program-presents-the-enchanted-bookshop-nov-22-2026-2pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Hawaii’s Favorite Comedians – A Celebration Of Laughs! Tour with Frank Delima, featuring Andy Bumatai & Augie T",
+   "date": "2026-11-22",
+   "time": "15:00",
+   "url": "https://mauiarts.org/show-details/hawaiis-favorite-comedians-a-celebration-of-laughs-tour-with-frank-delima-featuring-andy-bumatai-augie-t",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-11-22",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-98/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-11-22",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146786",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Magic in Paradise",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/magic-in-paradise-nov-22-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Civic Center",
+   "title": "Southwest Maui Invitational 2026",
+   "date": "2026-11-23",
+   "time": "",
+   "url": "https://mauiinvitational.webflow.io/travel-packages",
+   "type": "sports"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-11-24",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138294",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-11-25",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138295",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Packers vs Rams",
+   "date": "2026-11-25",
+   "time": "15:00",
+   "url": "https://lahainacannerymall.com/event/packers-vs-rams/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-11-25",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Theatrical Lighting Design Masterclass with S. Benjamin Farrar of Farrar Design",
+   "date": "2026-11-25",
+   "time": "18:00",
+   "url": "https://proartsmaui.org/event/theatrical-lighting-design-masterclass-with-s-benjamin-farrar-of-farrar-design/",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-26",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146716",
+   "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Kabaka Pyramid",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/kabaka-pyramid",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Broncos vs Steelers",
+   "date": "2026-11-27",
+   "time": "10:00",
+   "url": "https://lahainacannerymall.com/event/broncos-vs-steelers/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-11-27",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Scott Baird",
+   "date": "2026-11-27",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/scott-baird-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Spanksgiving",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/spanksgiving-nov-27-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Sickening Saturday",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/sickeningsaturday-dragshow",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-28",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146717",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-5/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Joe Benedett",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/joe-benedett/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "R.E. Metoyer Blues, Rock & Soul Revue",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/r-e-metoyer-blues-rock-soul-revue/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Free Range Comedy",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/free-range-comedy-nov-28-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hale Hōʻikeʻike",
+   "title": "Lā Kūʻokoʻa",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-11-29",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-11-29",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147804",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-11-29",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-93/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Reading of David Auburn’s Proof",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/a-reading-of-david-auburns-proof/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Panthers vs Buccaneers",
+   "date": "2026-11-30",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/panthers-vs-buccaneers/",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "JO Koy: Koy Meets World Tour",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://mauiarts.org/show-details/jo-koy-koy-meets-world-tour",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Mark Da Shark",
+   "date": "2026-12-01",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/mark-da-shark/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Ocean Tones Collective",
+   "date": "2026-12-01",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/ocean-tones-collective/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-01",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138296",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "World AIDS Day",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/world-aids-day-dec-1-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Sunburn",
+   "date": "2026-12-02",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/sunburn/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-02",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138297",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Country Holiday - Line Dancing Night",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/country-holiday",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Chiefs vs Rams",
+   "date": "2026-12-03",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/chiefs-vs-rams/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-98/",
+   "type": "concert"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "Wailuku First Friday",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.mauionstage.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Night At The Disco!",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/night-at-the-disco",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Kihei Sons",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/kihei-sons/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/makahiki-dec-4-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pacific Whale Foundation",
+   "title": "Whale Season Kickoff Cleanup: Stable Road Beach",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://pacificwhale.org/event/whale-season-kickoff-cleanup/",
+   "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Beico x Cartagena",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/beico-x-cartagena",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147806",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-6/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "url": "https://proartsmaui.org/event/makahiki-dec-5-2026-4pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "The Band Before Time",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/the-band-before-time/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "IRATION",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://mauiarts.org/show-details/iration2026",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/makahiki-dec-5-2026-730pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Twin Fin - The California Sober Winter Tour",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/twin-fin",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-12-06",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147807",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/makahiki-dec-6-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Maui Pops Orchestra - Holiday Pops",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://mauiarts.org/show-details/maui-pops-orchestra-holiday-pops-2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-94/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147812",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Magic in Paradise",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/magic-in-paradise-dec-6-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-07",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147808",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Cowboys vs Seawhawks",
+   "date": "2026-12-07",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/cowboys-vs-seawhawks/",
+   "type": "community"
+  },
+  {
+   "venue": "Lānaʻi Culture & Heritage Center",
+   "title": "Stewardship Program Public Meeting",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "url": "https://lanaichc.org/event/lana%ca%bbi-community-stewardship-hunting-meeting/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Book Launch of ‘Ike ‘Ia: Māhū and LGBTQIA+ Lives and Histories in West Maui​",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "url": "https://proartsmaui.org/event/17543/",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Sheryl Renee Cabaret Series presents Joyful, Joyful, A Holiday Show!",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "url": "https://proartsmaui.org/event/sheryl-renee-cabaret-series-presents-joyful-joyful-a-holiday-show-dec-8-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-09",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138299",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "John Cruz Island Style Series",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/john-cruz-island-style-series-dec-9-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-10",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147809",
+   "type": "community"
+  },
+  {
+   "venue": "Lānaʻi Culture & Heritage Center",
+   "title": "Hawaii Library Association Presentation",
+   "date": "2026-12-10",
+   "time": "12:00",
+   "url": "https://www.hawaiilibraryassociation.org/event-calendar.html",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-12-10",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Vikings vs Patriots",
+   "date": "2026-12-10",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/vikings-vs-patriots-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-94/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "The Blind Boys of Alabama",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://mauiarts.org/show-details/the-blind-boys-of-alabama",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/makahiki-dec-10-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "YELLOWMAN",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/yellowman-1",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Roots School Production: Superheroes",
+   "date": "2026-12-11",
+   "time": "12:00",
+   "url": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-11-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Ocean Tones Collective",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/ocean-tones-collective-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/makahiki-dec-11-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Marty Feraʻs Maui Midnight Band",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://events.ticketleap.com/tickets/aloha/maui-midnight-band",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Whose Live Anyway?",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/whose-live-anyway2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "House Party",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/corbin-glover-electro-house-party",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147811",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Wavvy",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/wavvy-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-7/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Roots School Production: Superheroes",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-12-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Ka Leiali’i Serenaders",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://lahainacannerymall.com/event/ka-leialii-serenaders-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Dicarpio Band",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/dicarpio-band-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Alexander Academy Presents The Nutcracker Ballet",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://mauiarts.org/show-details/alexander-academy-presents-the-nutcracker-ballet",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Jamie Lawrence",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/jamie-lawrence-4/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/makahiki-dec-12-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Jiaoying Summers",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/jiaoying-summers",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-12-13",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-5/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/makahiki-dec-13-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Maui Music Mission",
+   "date": "2026-12-13",
+   "time": "14:30",
+   "url": "https://lahainacannerymall.com/event/maui-music-mission-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-100/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148006",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Alexander Academy Presents The Nutcracker Ballet",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "url": "https://mauiarts.org/show-details/alexander-academy-presents-the-nutcracker-ballet",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Gathering of the Eagles (Esqalph etse Kwelengsen)",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/gathering-of-the-eagles-esqalph-etse-kwelengsen/",
+   "type": "arts"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "December One night Only",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.mauionstage.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Kalama Intermediate Ukulele Band and Hula",
+   "date": "2026-12-14",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/kalama-intermediate-ukulele-band-and-hula/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Steelers vs Jaguars",
+   "date": "2026-12-14",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/steelers-vs-jaguars-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-15",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138300",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/jake-shimabukuros-holidays-in-hawaii_2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-16",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138301",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "John Cruz Island Style Series",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/john-cruz-island-style-series-dec-16-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Pueo Day",
+   "date": "2026-12-17",
+   "time": "12:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148005",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-12-17",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons-5/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "49ers vs Chargers",
+   "date": "2026-12-17",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/49ers-vs-chargers-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Kalama Intermediate Ukulele Band and Hula",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "url": "https://lahainacannerymall.com/event/kalama-intermediate-ukulele-band-and-hula-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Mulligans Magic Show",
+   "date": "2026-12-17",
+   "time": "18:30",
+   "url": "https://mulligansontheblue.com/event/mulligans-magic-show-95/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Soulful Maui Holiday",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/a-soulful-maui-holiday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "2000s Decades PARTY-NAUGHTY Or Nice!",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/2000s-decades-party-4",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-18",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148316",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Festival of Harps",
+   "date": "2026-12-18",
+   "time": "16:30",
+   "url": "https://lahainacannerymall.com/event/festival-of-harps/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Kihei Sons",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "url": "https://lahainacannerymall.com/event/kihei-sons-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "John Mulaney",
+   "date": "2026-12-18",
+   "time": "18:30",
+   "url": "https://mauiarts.org/show-details/john-mulaney",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Soulful Maui Holiday",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/a-soulful-maui-holiday-dec-18-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Anthony Pfluke",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/anthony-pfluke_dec2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Fiesta Saturdays - Christmas Edition!",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/fiesta-saturdays-christmas-edition",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-8/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Magic Shows",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://lahainacannerymall.com/event/magic-shows-2/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Soulful Maui Holiday",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/a-soulful-maui-holiday-dec-19-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Sunburn",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/sunburn-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Chris Nevinʻs 50th Birthday Bash",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/chris-nevin%ca%bbs-50th-birthday-bash/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI, A King is Born",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://mauiarts.org/show-details/halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born-2026",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Irene Tu",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/irene-tu-dec-19-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-12-20",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-6/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148318",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Soulful Maui Holiday",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/a-soulful-maui-holiday-dec-20-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "19th Annual Maui `Ukulele Festival",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://mauiarts.org/show-details/19th-annual-maui-ukulele-festival",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-96/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148317",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Magic in Paradise",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/magic-in-paradise-dec-20-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Patriots vs Chiefs",
+   "date": "2026-12-21",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/patriots-vs-chiefs-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Sketch the Moon in the Park After Dark",
+   "date": "2026-12-21",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148319",
+   "type": "community"
+  }
+ ]
+}
