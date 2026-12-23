@@ -1,0 +1,1188 @@
+{
+ "events": [
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Football vs Ohio Bobcats",
+   "date": "2026-09-05",
+   "time": "11:00:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs New Mexico Lobos",
+   "date": "2026-09-10",
+   "time": "18:30:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Baylor Bears",
+   "date": "2026-09-11",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Georgia Tech Yellow Jackets",
+   "date": "2026-09-12",
+   "time": "14:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Football vs Bowling Green Falcons",
+   "date": "2026-09-12",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs North Carolina Tar Heels",
+   "date": "2026-09-18",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Football vs North Dakota Fighting Hawks",
+   "date": "2026-09-19",
+   "time": "18:15:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Florida Gulf Coast Eagles",
+   "date": "2026-09-20",
+   "time": "12:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Missouri Tigers",
+   "date": "2026-09-23",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Rutgers Scarlet Knights",
+   "date": "2026-09-25",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Ohio State Buckeyes",
+   "date": "2026-09-26",
+   "time": "20:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Football vs Maryland Terrapins",
+   "date": "2026-10-03",
+   "time": "15:00:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Football vs Indiana Hoosiers",
+   "date": "2026-10-10",
+   "time": "11:00:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Volleyball vs Wisconsin Badgers",
+   "date": "2026-10-10",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Matt Mathews",
+   "date": "2026-10-15",
+   "time": "19:00:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-10-15",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/14339504",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Bingo Loco",
+   "date": "2026-10-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/bingo-loco-bourbon-theatre-tickets/15038023"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Womens Volleyball vs. Purdue Boilermakers Womens Volleyball",
+   "date": "2026-10-17",
+   "time": "16:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Sioux City Musketeers",
+   "date": "2026-10-17",
+   "time": "18:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "PBR: Ram Challenger Series",
+   "date": "2026-10-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/pbr-ram-challenger-series-lincoln-nebraska-10-17-2026/event/060064B5F1903FA0",
+   "type": "sports"
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Boogie T w/ SubDocta",
+   "date": "2026-10-17",
+   "time": "20:00:00",
+   "url": "https://theroyalgrove.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Mr. and Miss Fire & Brimstone 2026",
+   "date": "2026-10-17",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mr-and-miss-fire-bourbon-theatre-tickets/14262804"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Danielle Nicole",
+   "date": "2026-10-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/danielle-nicole-bourbon-theatre-tickets/14198614",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Lords of Acid - Cheeky Freaky Tour Pt 2",
+   "date": "2026-10-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/lords-of-acid-bourbon-theatre-tickets/14226354",
+   "type": "concert"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Womens Volleyball vs. UCLA Bruins Womens Volleyball",
+   "date": "2026-10-22",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. Wayne State Wildcats Womens Basketball",
+   "date": "2026-10-23",
+   "time": "18:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Muskegon Lumberjacks",
+   "date": "2026-10-23",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Trick Police, Paisty Jenny",
+   "date": "2026-10-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/trick-police-paisty-jenny-bourbon-theatre-tickets/14948813",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "TVBOO",
+   "date": "2026-10-23",
+   "time": "21:00:00",
+   "url": "https://theroyalgrove.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Womens Volleyball vs. USC Trojans Womens Volleyball",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "American Aquarium, Kalyn Fay",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/american-aquarium-kalyn-fay-bourbon-theatre-tickets/14988553",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "GOLDEN: A K-Pop Kids Party!",
+   "date": "2026-10-25",
+   "time": "11:00:00",
+   "url": "https://www.ticketweb.com/event/golden-a-k-pop-kids-bourbon-theatre-tickets/14240684",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Chris Stapleton's All-American Road Show",
+   "date": "2026-10-26",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/chris-stapletons-allamerican-road-show-lincoln-nebraska-10-26-2026/event/06006425DA7EA5F4",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "SunSquabi, Dark Oceanz Live",
+   "date": "2026-10-28",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/sunsquabi-dark-oceanz-live-bourbon-theatre-tickets/14284364",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Sunsquabi After Party",
+   "date": "2026-10-28",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/sunsquabi-after-party-bourbon-theatre-tickets/14408044",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-10-29",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/14382724",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Omaha Lancers",
+   "date": "2026-10-30",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "PETROCK: A Spooky Smooth Night of Music",
+   "date": "2026-10-30",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/petrock-a-spooky-smooth-night-bourbon-theatre-tickets/15025093",
+   "type": "concert"
+  },
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Cornhuskers Football vs. Washington Huskies Football",
+   "date": "2026-10-31",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Halloween: Space Wizard wsg Gunpoint",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/halloween-space-wizard-wsg-gunpoint-bourbon-theatre-tickets/14291134",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Halloween 2026 at The Royal Grove - Ages 18+",
+   "date": "2026-10-31",
+   "time": "21:00:00",
+   "url": "https://theroyalgrove.com/"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "BLITZKID: Modern Hel Tour 2026 with Silksun & Absence+Alchemy",
+   "date": "2026-11-01",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/blitzkid-modern-hel-tour-2026-bourbon-theatre-tickets/14262944",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Le Moyne Dolphins Mens Basketball",
+   "date": "2026-11-02",
+   "time": "18:30:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Claudio Simonetti's Goblin Performing Tenebre",
+   "date": "2026-11-03",
+   "time": "19:30",
+   "url": "https://www.ticketweb.com/event/claudio-simonettis-goblin-performing-tenebre-bourbon-theatre-tickets/14304434",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "NSAA Girls Volleyball Championship -Wednesday- B, C1, A - First Round",
+   "date": "2026-11-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/nsaa-girls-volleyball-championship-wednesday-b-lincoln-nebraska-11-04-2026/event/060065489EB08A9E",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "NSAA Girls Volleyball Championship -Thursday- D2, D1, C2 - First Round",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://www.ticketmaster.com/nsaa-girls-volleyball-championship-thursday-d2-lincoln-nebraska-11-05-2026/event/060065489EE68AEC",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "NSAA Girls Volleyball Championship -Friday- All Classes - Semifinals",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://www.ticketmaster.com/nsaa-girls-volleyball-championship-friday-all-lincoln-nebraska-11-06-2026/event/060065489F418BC4",
+   "type": "sports"
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Ahee - Ages 18+",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://theroyalgrove.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Ventura Boulevard: A Tom Petty Celebration",
+   "date": "2026-11-06",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/ventura-boulevard-a-tom-petty-bourbon-theatre-tickets/14891283",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Waterloo Black Hawks",
+   "date": "2026-11-07",
+   "time": "18:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Blade Rave",
+   "date": "2026-11-07",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/blade-rave-bourbon-theatre-tickets/15041443",
+   "type": "concert"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Wrestling vs. Wyoming Cowboys Wrestling",
+   "date": "2026-11-08",
+   "time": "15:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "The Funeral Portrait, Pinknoise, Anyone Else",
+   "date": "2026-11-10",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/the-funeral-portrait-pinknoise-anyone-bourbon-theatre-tickets/14974943",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. North Carolina A & T Aggies Womens Basketball",
+   "date": "2026-11-10",
+   "time": "19:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Lindenwood Lions Mens Basketball",
+   "date": "2026-11-11",
+   "time": "20:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "The Prince Experience - Ages 18+",
+   "date": "2026-11-12",
+   "time": "18:30:00",
+   "url": "https://theroyalgrove.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Womens Volleyball vs. Illinois Fighting Illini Womens Volleyball",
+   "date": "2026-11-12",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Lily Rose, Erin Kinsey",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/lily-rose-erin-kinsey-bourbon-theatre-tickets/14209604",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Hot Wheels Monster Trucks Live Glow-N-Fire",
+   "date": "2026-11-14",
+   "time": "11:30:00",
+   "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-glownfire-lincoln-nebraska-11-14-2026/event/060064C468BC2FA3",
+   "type": "sports"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Womens Volleyball vs. Iowa Hawkeyes Womens Volleyball",
+   "date": "2026-11-14",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   }
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Sioux Falls Stampede",
+   "date": "2026-11-14",
+   "time": "18:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Hot Wheels Monster Trucks Live Glow-N-Fire",
+   "date": "2026-11-14",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-glownfire-lincoln-nebraska-11-14-2026/event/060064C469122FDA",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Perception Zero, Lazarus Go Home, Everybody's Friend",
+   "date": "2026-11-14",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/perception-zero-lazarus-go-home-bourbon-theatre-tickets/14334374",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Hot Wheels Monster Trucks Live Glow-N-Fire",
+   "date": "2026-11-15",
+   "time": "13:30:00",
+   "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-glownfire-lincoln-nebraska-11-15-2026/event/060064C46992303B",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. Mount St. Mary's Mountaineers Womens Basketball",
+   "date": "2026-11-17",
+   "time": "18:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Womens Volleyball vs. Minnesota Gophers Womens Volleyball",
+   "date": "2026-11-17",
+   "time": "19:30:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "A Killer's Confession, Dizasterpiece, Dead Things, Sister Scarlet, Bleeding Horizon",
+   "date": "2026-11-18",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/a-killers-confession-dizasterpiece-dead-bourbon-theatre-tickets/14202374",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:12:59.829Z",
+    "from": 28.27
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. South Dakota Coyotes Mens Basketball",
+   "date": "2026-11-18",
+   "time": "19:30:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Midwest Dead Coalition, Antelope Valley Boys",
+   "date": "2026-11-19",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/midwest-dead-coalition-antelope-valley-bourbon-theatre-tickets/14351984",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:19.702Z",
+    "from": 16.42
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Third Day, Chris Tomlin, Tobymac",
+   "date": "2026-11-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/third-day-chris-tomlin-tobymac-lincoln-nebraska-11-20-2026/event/060064A886577E49",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Hotel Desperado: A Tribute to The Eagles",
+   "date": "2026-11-20",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/hotel-desperado-a-tribute-to-bourbon-theatre-tickets/14872753",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:13:48.573Z",
+    "from": 27.24
+   }
+  },
+  {
+   "venue": "Memorial Stadium",
+   "title": "Nebraska Football vs Ohio State Buckeyes",
+   "date": "2026-11-21",
+   "time": "11:00:00",
+   "url": "https://huskers.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ],
+    "radio": [
+     "ERADM"
+    ]
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/15059853",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Grand Theft After Dark – Season 1: The Vault Heist",
+   "date": "2026-11-21",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/grand-theft-after-dark-bourbon-theatre-tickets/14364074",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:14:21.854Z",
+    "from": 27.24
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Hardly Working Comedy Tour",
+   "date": "2026-11-22",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/hardly-working-comedy-tour-bourbon-theatre-tickets/14363434",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:24:01.994Z",
+    "from": 22.09
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Sicksense, Trackside, Neo Sol",
+   "date": "2026-11-24",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/sicksense-trackside-neo-sol-bourbon-theatre-tickets/14286274",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:24:28.297Z",
+    "from": 23.12
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. Kansas City Roos Womens Basketball",
+   "date": "2026-11-24",
+   "time": "19:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Southern Jaguars Basketball",
+   "date": "2026-11-25",
+   "time": "16:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Omaha Lancers",
+   "date": "2026-11-25",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Amorphis, Insomnium, Hinayana",
+   "date": "2026-11-25",
+   "time": "19:30",
+   "url": "https://www.ticketweb.com/event/insomnium-amorphis-hinayana-bourbon-theatre-tickets/14277934",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:09:03.340Z",
+    "from": 38.05
+   }
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Sioux City Musketeers",
+   "date": "2026-11-27",
+   "time": "17:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Plack Blague, Melo Vi8e5, Vempire",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/plack-blague-melo-vi8e5-vempire-bourbon-theatre-tickets/14339224",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:23.995Z",
+    "from": 17.45
+   }
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/14339524",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:43.450Z",
+    "from": 8.21
+   }
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Reaper - Ages 18+",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://theroyalgrove.com/"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. Nebraska Omaha Mavericks Womens Basketball",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "GWAR: Gor Gor Must Die",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/gwar-gor-gor-must-die-bourbon-theatre-tickets/14879073",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-01T23:54:15.692Z",
+    "from": 38.57
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Ohio State Buckeyes Mens Basketball",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "2026 NCAA Division 1 Women's Volleyball Tournament: First Round (South Dakota State vs. Miami, Nebraska vs. Fdu)",
+   "date": "2026-12-03",
+   "time": "16:30:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "2026 NCAA Division 1 Women's Volleyball Tournament: Second Round",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Bingo Loco: Christmas Special",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/bingo-loco-christmas-special-bourbon-theatre-tickets/14344404",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Fargo Force",
+   "date": "2026-12-04",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Dynasty Combat Sports: Seasons Beatings 2026",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dynasty-combat-sports-seasons-beatings-2026-lincoln-nebraska-12-04-2026/event/0600654D03418194",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-12-04",
+   "time": "21:30:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/15083723",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Fargo Force",
+   "date": "2026-12-05",
+   "time": "18:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "The Wildwoods, The Building",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/the-wildwoods-the-building-bourbon-theatre-tickets/14334474",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:13.581Z",
+    "from": 33.93
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Christmas Together with Amy Grant, Michael W. Smith, and CeCe Winans",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/christmas-together-with-amy-grant-michael-lincoln-nebraska-12-05-2026/event/06006495AEB92095",
+   "type": "concert",
+   "tickets": {
+    "box": 1172,
+    "resale": 99,
+    "checked": "2026-12-02T01:13:00.248Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Christmas Together with Amy Grant | Official Ticket + Hotel Packages",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://travel.ticketmaster.com/en-US/package-forward/92442890?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_AmyGrant1205",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. University of North Dakota Womens Basketball",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silent Civilian \"Rebirth of the Temple\" 20th Anniversary",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/silent-civilian-rebirth-of-the-bourbon-theatre-tickets/14359654",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T20:46:17.920Z",
+    "from": 27.24
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "NCAA Womens Volleyball - Lincoln Regional: 3rd Round",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Improv Comedy w/ The Disassociates ft. Fake Beef",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.ticketweb.com/event/improv-comedy-w-the-disassociates-bourbon-theatre-tickets/14262894",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:17.917Z",
+    "from": 22.09
+   }
+  },
+  {
+   "venue": "Royal Grove",
+   "title": "Handcuffs & Honkytonks Tour - Ages 18+",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://theroyalgrove.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Sioux Falls Stampede",
+   "date": "2026-12-12",
+   "time": "18:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Silver Ticket Karaoke",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/15104823",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "El Desmadre Party",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/el-desmadre-party-bourbon-theatre-tickets/14372394",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-09T18:45:16.840Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T00:21:44.008Z",
+    "from": 27.24
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "NCAA Womens Volleyball - Lincoln Regional: Quarterfinals",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Downtown Lincoln Business Benefit",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://www.ticketweb.com/event/downtown-lincoln-business-benefit-bourbon-theatre-tickets/14440174",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:15.854Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. Mount St. Mary's Mountaineers Mens Basketball",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Des Moines Buccaneers",
+   "date": "2026-12-18",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Santa Rave",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://www.ticketweb.com/event/santa-rave-bourbon-theatre-tickets/14375854",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:17.711Z",
+    "from": 23.12
+   }
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "Power and Progress Winter Party",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.ticketweb.com/event/power-and-progress-winter-party-bourbon-theatre-tickets/14391494",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:09:51.461Z",
+    "from": 27.24
+   }
+  },
+  {
+   "venue": "Bob Devaney Sports Center",
+   "title": "Nebraska Cornhuskers Wrestling vs. Campbell Fighting Camels Wrestling",
+   "date": "2026-12-19",
+   "time": "18:00:00",
+   "url": "https://huskers.com/sports/volleyball/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "The Ice Box",
+   "title": "Lincoln Stars vs. Des Moines Buccaneers",
+   "date": "2026-12-19",
+   "time": "19:05:00",
+   "url": "https://lincolnstars.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lied Center for Performing Arts",
+   "title": "Mamma Mia! (Touring)",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.liedcenter.org/",
+   "type": "arts"
+  }
+ ]
+}
