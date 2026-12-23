@@ -1,0 +1,2508 @@
+{
+ "events": [
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Hoʻolauleʻa — Afook-Chinen Civic Auditorium",
+   "date": "2026-04-05",
+   "time": "09:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Merrie Monarch Invitational Hawaiian Arts Fair",
+   "date": "2026-04-08",
+   "time": "09:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Hōʻike Performances — Edith Kanakaʻole Stadium",
+   "date": "2026-04-08",
+   "time": "18:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Merrie Monarch Invitational Hawaiian Arts Fair",
+   "date": "2026-04-09",
+   "time": "09:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Miss Aloha Hula — Edith Kanakaʻole Stadium",
+   "date": "2026-04-09",
+   "time": "18:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Merrie Monarch Invitational Hawaiian Arts Fair",
+   "date": "2026-04-10",
+   "time": "09:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Group Hula Kahiko — Edith Kanakaʻole Stadium",
+   "date": "2026-04-10",
+   "time": "18:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Merrie Monarch Royal Parade",
+   "date": "2026-04-11",
+   "time": "10:30",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Merrie Monarch Festival",
+   "title": "Group Hula ʻAuana & Awards — Edith Kanakaʻole Stadium",
+   "date": "2026-04-11",
+   "time": "18:00",
+   "url": "https://www.merriemonarch.com/2026-merrie_monarch_festival/",
+   "type": "community"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Neave Trio",
+   "date": "2026-09-23",
+   "time": "19:00",
+   "url": "https://www.hawaiiconcertsociety.org/2026-27-season",
+   "type": "concert"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Mackenzie Melemed, Piano",
+   "date": "2026-09-30",
+   "time": "19:00",
+   "url": "https://www.hawaiiconcertsociety.org/2026-27-season",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-10-02",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-9/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Thursday Night at the Center: VAC Voices",
+   "date": "2026-10-08",
+   "time": "17:00",
+   "url": "https://volcanoartcenter.org/ep-events/thursday-night-at-the-center-vac-voices-october-8th-at-5pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Tomáš Kubínek - Miracle Man",
+   "date": "2026-10-08",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17469",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-10-09",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-10/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Hula in the Park — Gallery",
+   "date": "2026-10-10",
+   "time": "10:30",
+   "url": "https://volcanoartcenter.org/ep-events/hula-in-the-park-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Concert: A Tribute to Bob Dylan by the Ing Crowd",
+   "date": "2026-10-10",
+   "time": "17:30",
+   "url": "https://volcanoartcenter.org/ep-events/concert-a-tribute-to-bob-dylan-by-the-ing-crowd/",
+   "type": "arts"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Iestyn Davies, Countertenor & Oliver Wass, Harp",
+   "date": "2026-10-13",
+   "time": "19:00",
+   "url": "https://www.hawaiiconcertsociety.org/2026-27-season",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-10-16",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-11/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "VAC Annual Forest Fair",
+   "date": "2026-10-17",
+   "time": "10:00",
+   "url": "https://volcanoartcenter.org/ep-events/vac-annual-forest-fair/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-10-23",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-12/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Dark Side of the Beach",
+   "date": "2026-10-24",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/darkside-of-the-beach/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Street Fighter",
+   "date": "2026-10-25",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/street-fighter-2026-10-25-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Women's Soccer vs Dominican Penguins - Senior Day",
+   "date": "2026-10-26",
+   "time": "12:30",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1709",
+   "type": "sports"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Men's Soccer vs Dominican Penguins - Senior Day",
+   "date": "2026-10-26",
+   "time": "15:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1709",
+   "type": "sports"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-10-28",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Street Fighter",
+   "date": "2026-10-28",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/street-fighter-2026-10-28-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Women's Volleyball vs Concordia Golden Eagles",
+   "date": "2026-10-28",
+   "time": "18:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1687",
+   "type": "sports"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "The Land Has Spoken - Tales of Indigenous Horror",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17470",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-10-30",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-13/",
+   "type": "arts"
+  },
+  {
+   "venue": "ʻImiloa Astronomy Center",
+   "title": "Halloween at ʻImiloa: Carnival of The Deep",
+   "date": "2026-10-30",
+   "time": "15:00",
+   "url": "https://imiloahawaii.org/event-calendar/2026/10/30/halloween-at-imiloa-carnival-of-the-deep",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "The Land Has Spoken: Tales of Indigenous Horrors",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/the-land-has-spoken-tales-of-indigenous-horrors/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Haunted Palace",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-haunted-palace/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Wildwood",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/wildwood-2026-10-30-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "Annual Halloween Bingo Scavenger Hunt at Kahuku.",
+   "date": "2026-10-31",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=143277",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "Spooky Scavenger Hunt at Kīlauea Summit",
+   "date": "2026-10-31",
+   "time": "12:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=143276",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "2026 HalloQueen Trick or Treat Event",
+   "date": "2026-10-31",
+   "time": "16:00",
+   "url": "https://www.queensmarketplace.com/event/2026-halloqueen-trick-or-treat-event/",
+   "type": "community"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Women's Volleyball vs Point Loma Sea Lions - Senior Night + Bank of Hawaii",
+   "date": "2026-10-31",
+   "time": "18:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1688",
+   "type": "sports"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Haunted Palace",
+   "date": "2026-10-31",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-haunted-palace/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Wildwood",
+   "date": "2026-10-31",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/wildwood-2026-10-31-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Kahilu – The Gift of Place (Film Screening)",
+   "date": "2026-11-01",
+   "time": "14:00",
+   "url": "https://kahilu.org/events/kahilu-the-gift-of-place/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Wildwood",
+   "date": "2026-11-01",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/wildwood-2026-11-01-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-11-04",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Wildwood",
+   "date": "2026-11-04",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/wildwood-2026-11-04-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Hula & Cultural Demonstrations 2026",
+   "date": "2026-11-04",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/hula-and-cultural-demonstrations-2026/"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "County of Hawaii Agrifood Summit",
+   "date": "2026-11-05",
+   "time": "10:00",
+   "url": "https://www.honokaapeople.com/event-details/county-of-hawaii-agrifood-summit-1",
+   "type": "concert"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Women's Soccer vs #1 Point Loma vs #4 Biola - Semifinal Round",
+   "date": "2026-11-05",
+   "time": "11:00",
+   "url": "https://fan.hudl.com/tickets/VGlja2V0ZWRFdmVudDZhZGE4MWIxOGQ3NWYxZjM3ODY0YTk3ZQ==",
+   "type": "sports"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Women's Soccer vs Concordia Golden Eagles - Semifinal Round",
+   "date": "2026-11-05",
+   "time": "14:30",
+   "url": "https://fan.hudl.com/tickets/VGlja2V0ZWRFdmVudDZhZGE4MWIxOGQ3NWYxZjM3ODY0YTk3ZQ==",
+   "type": "sports"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Wildwood",
+   "date": "2026-11-05",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/wildwood-2026-11-05-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-06",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-11-06",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-14/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Made In Hawai’i Artisan Market — Hale Halawai County Pavilion",
+   "date": "2026-11-06",
+   "time": "14:00",
+   "url": "https://konacoffeefest.com/event/made-in-hawaii-artisan-market/",
+   "type": "community"
+  },
+  {
+   "venue": "KBXtreme",
+   "title": "The Green",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://www.thegreen808.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Cultural Festival Lantern Parade — Kailua Pier to Hale Halawai County Pavilion",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-cultural-festival-lantern-parade/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Multicultural Showcase — Hale Halawai County Pavilion",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://konacoffeefest.com/event/multicultural-showcase/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Dave Abearʻs A Very Jerry Band",
+   "date": "2026-11-06",
+   "time": "18:30",
+   "url": "https://www.honokaapeople.com/event-details/dave-abears-a-very-jerry-band",
+   "type": "concert"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Hawaiian Weapons and Warrior Arts",
+   "date": "2026-11-07",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145666",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-07",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "The Holualoa Coffee And Art Stroll — Historic Holualoa Village",
+   "date": "2026-11-07",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/holualoa-coffee-and-art-stroll/",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "VAC Golf Tournament at Volcano Golf Course",
+   "date": "2026-11-07",
+   "time": "09:00",
+   "url": "https://volcanoartcenter.org/ep-events/vac-golf-tournament-at-volcano-golf-course-november-7th/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "The Holualoa School Legacy Project: At the Holualoa Coffee & Art Stroll — Holualoa Elementary School Cafeteria",
+   "date": "2026-11-07",
+   "time": "09:30",
+   "url": "https://konacoffeefest.com/event/the-holualoa-school-legacy-project-at-the-holualoa-coffee-art-stroll/",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "2026 PKL ‘Ohana Festival",
+   "date": "2026-11-07",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/pkl-ohana-festival/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "KCCF Cultural Activities & Demos at the Donkey Mill Art Center",
+   "date": "2026-11-07",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/cultural-activities-at-the-donkey-mill-art-center/",
+   "type": "community"
+  },
+  {
+   "venue": "Vulcan Gym & Fields",
+   "title": "Vulcans Women's Soccer vs #2 Concordia vs #4 Biola - Championship Match",
+   "date": "2026-11-07",
+   "time": "12:00",
+   "url": "https://fan.hudl.com/tickets/VGlja2V0ZWRFdmVudDZhZGE4MjhjM2E0ZmRiNjE1MjBjODgzMA==",
+   "type": "sports"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Artist Demonstration with Cindy Conklin at VAC Gallery in Hawai’i Volcanoes National Park — Gallery",
+   "date": "2026-11-07",
+   "time": "13:00",
+   "url": "https://volcanoartcenter.org/ep-events/artist-demonstration-with-cindy-conklin-at-vac-gallery-in-hawaii-volcanoes-national-park/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Guided By Horses",
+   "date": "2026-11-07",
+   "time": "15:30",
+   "url": "https://kahilu.org/events/guided-by-horses/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "EA (Sovereign)",
+   "date": "2026-11-07",
+   "time": "17:30",
+   "url": "https://kahilu.org/events/ea-sovereign/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Ucc Miss Kona Coffee Scholarship Competition — Outrigger Kona Resort & Spa",
+   "date": "2026-11-07",
+   "time": "18:00",
+   "url": "https://konacoffeefest.com/event/miss-kona-coffee-scholarship-competition/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Love, Devotion and Surrender",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/love-devotion-and-surrender/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Forgotten Island",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/forgotten-island-2026-11-07-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "The Navigator",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://kahilu.org/events/the-navigator/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-08",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Cultural Festival 2nd Annual Pickle & Pour Pickleball Tournament — Holua Racquet & Paddle",
+   "date": "2026-11-08",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/1st-annual-pickle-pour-pickleball-tournament/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "KTA Super Stores Kona Coffee Recipe Contest & Big Island Showcase — Outrigger Kona Resort and Spa",
+   "date": "2026-11-08",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kta-super-stores-kona-coffee-recipe-contest/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Protecting KAHOʻOLAWE: 50 Years Of Aloha ʻĀIna + Documentary Activism",
+   "date": "2026-11-08",
+   "time": "15:00",
+   "url": "https://kahilu.org/events/protecting-kaho%ca%bbolawe-50-years-of-aloha-%ca%bbaina-documentary-activism/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Little Miss Kona Coffee Scholarship Pageant — Outrigger Kona Resort & Spa",
+   "date": "2026-11-08",
+   "time": "16:30",
+   "url": "https://konacoffeefest.com/event/little-miss-kona-coffee-scholarship-competition/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Forgotten Island",
+   "date": "2026-11-08",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/forgotten-island-2026-11-08-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Pacific Showcase Shorts: Tracing Home",
+   "date": "2026-11-08",
+   "time": "17:30",
+   "url": "https://kahilu.org/events/pacific-showcase-shorts-tracing-home/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Making The Line",
+   "date": "2026-11-08",
+   "time": "19:30",
+   "url": "https://kahilu.org/events/making-the-line/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-09",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Greenwell Farms – Seed To Cup Farm Tour — Kealakekua",
+   "date": "2026-11-09",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/greenwell-farms-seed-to-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "UCC Hawaii Kona Coffee Picking & Farm Experience — Holualoa",
+   "date": "2026-11-09",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/ucc-hawaii-kona-coffee-picking-farm-experience/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Doutor Coffee “Mauka Meadows” Self-Guided Farm Tour & Coffee Tasting — Holualoa",
+   "date": "2026-11-09",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/maukameadows-coffee-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Buddha’s Cup: Tasting Coffee Like Fine Wine — Holualoa",
+   "date": "2026-11-09",
+   "time": "09:30",
+   "url": "https://konacoffeefest.com/event/buddhas-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Quilt & Fiber Arts Show — Kailua-Kona",
+   "date": "2026-11-09",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-quilt-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Noni: A Talk with Ranger Emily",
+   "date": "2026-11-09",
+   "time": "11:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146464",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Barista Training — Kona Coffee & Tea",
+   "date": "2026-11-09",
+   "time": "17:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-barista-training/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "5 Course Coffee-Flavored Supper Club — The Theatery",
+   "date": "2026-11-09",
+   "time": "17:30",
+   "url": "https://konacoffeefest.com/event/5-course-coffee-flavored-supper-club/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-10",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Greenwell Farms – Seed To Cup Farm Tour — Kealakekua",
+   "date": "2026-11-10",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/greenwell-farms-seed-to-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "UCC Hawaii Kona Coffee Picking & Farm Experience — Holualoa",
+   "date": "2026-11-10",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/ucc-hawaii-kona-coffee-picking-farm-experience/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Doutor Coffee “Mauka Meadows” Self-Guided Farm Tour & Coffee Tasting — Holualoa",
+   "date": "2026-11-10",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/maukameadows-coffee-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Buddha’s Cup: Tasting Coffee Like Fine Wine — Holualoa",
+   "date": "2026-11-10",
+   "time": "09:30",
+   "url": "https://konacoffeefest.com/event/buddhas-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Quilt & Fiber Arts Show — Kailua-Kona",
+   "date": "2026-11-10",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-quilt-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hilo Hula Tuesday",
+   "date": "2026-11-10",
+   "time": "12:00",
+   "url": "https://hilopalace.com/palace-event/hilo-hula-tuesdays/",
+   "type": "concert"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Alaska Nanooks",
+   "date": "2026-11-10",
+   "time": "16:30",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1717",
+   "type": "sports"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Old Time Kona Stories, Volume 1 — Aloha Theatre",
+   "date": "2026-11-10",
+   "time": "17:30",
+   "url": "https://konacoffeefest.com/event/kona-coffee-100-years-and-growing-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Greenwell Farms – Seed To Cup Farm Tour — Kealakekua",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/greenwell-farms-seed-to-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "UCC Hawaii Kona Coffee Picking & Farm Experience — Holualoa",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/ucc-hawaii-kona-coffee-picking-farm-experience/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Doutor Coffee “Mauka Meadows” Self-Guided Farm Tour & Coffee Tasting — Holualoa",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/maukameadows-coffee-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Buddha’s Cup: Tasting Coffee Like Fine Wine — Holualoa",
+   "date": "2026-11-11",
+   "time": "09:30",
+   "url": "https://konacoffeefest.com/event/buddhas-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-11-11",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Quilt & Fiber Arts Show — Kailua-Kona",
+   "date": "2026-11-11",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-quilt-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Exhibition: Revisiting Kealakekua Bay, Reworking the Captain Cook Monument — Donkey Mill Art Center",
+   "date": "2026-11-11",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/exhibition-mana-ka-moomoo-donkey-mill-art-center/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Forgotten Island",
+   "date": "2026-11-11",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/forgotten-island-2026-11-11-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Nani Keao Mele Mele Concert & Okonomiyaki — Kona Hongwanji Buddhist Temple Social Hall",
+   "date": "2026-11-11",
+   "time": "17:00",
+   "url": "https://konacoffeefest.com/event/nani-keao-mele-mele-concert-okonomiyaki/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Espresso Martini & Coffee Cocktail Competition — Hale Cocoa - 79-7378 Mamalahoa Hwy., Kealakekua, HI 96750",
+   "date": "2026-11-11",
+   "time": "17:00",
+   "url": "https://konacoffeefest.com/event/kona-expresso-martini-coffee-cocktail-competition/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Death Show",
+   "date": "2026-11-11",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-death-show/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Nahoa Entertainment Presents \"Fires of Polynesia\"",
+   "date": "2026-11-11",
+   "time": "20:00",
+   "url": "https://kingsshops.com/event/nahoa-entertainment-presents-fires-of-polynesia/"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "24th Annual ʻUkulele & Slack Ke...",
+   "date": "2026-11-12",
+   "time": "",
+   "url": "https://kahilu.org/events/24th-annual-%ca%bbukulele-slack-key-guitar-festival-2-day-pass/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "24th Annual ʻUkulele & Slack Key Guitar Festival 2-Day Pass",
+   "date": "2026-11-12",
+   "time": "",
+   "url": "https://kahilu.org/events/24th-annual-%ca%bbukulele-slack-key-guitar-festival-2-day-pass/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hawai’i International Film Festival – HIFF",
+   "date": "2026-11-12",
+   "time": "",
+   "url": "https://hilopalace.com/palace-event/hiff/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-12",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Greenwell Farms – Seed To Cup Farm Tour — Kealakekua",
+   "date": "2026-11-12",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/greenwell-farms-seed-to-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "UCC Hawaii Kona Coffee Picking & Farm Experience — Holualoa",
+   "date": "2026-11-12",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/ucc-hawaii-kona-coffee-picking-farm-experience/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Doutor Coffee “Mauka Meadows” Self-Guided Farm Tour & Coffee Tasting — Holualoa",
+   "date": "2026-11-12",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/maukameadows-coffee-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Buddha’s Cup: Tasting Coffee Like Fine Wine — Holualoa",
+   "date": "2026-11-12",
+   "time": "09:30",
+   "url": "https://konacoffeefest.com/event/buddhas-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Quilt & Fiber Arts Show — Kailua-Kona",
+   "date": "2026-11-12",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-quilt-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Exhibition: Revisiting Kealakekua Bay, Reworking the Captain Cook Monument — Donkey Mill Art Center",
+   "date": "2026-11-12",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/exhibition-mana-ka-moomoo-donkey-mill-art-center/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Forgotten Island",
+   "date": "2026-11-12",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/forgotten-island-2026-11-12-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Latte Art Throw Down — Kona Coffee & Tea",
+   "date": "2026-11-12",
+   "time": "18:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-latte-art-throw-down/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Navigator",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-navigator/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hawai’i International Film festival – HIFF",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://hilopalace.com/palace-event/hiff/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-13",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Greenwell Farms – Seed To Cup Farm Tour — Kealakekua",
+   "date": "2026-11-13",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/greenwell-farms-seed-to-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "UCC Hawaii Kona Coffee Picking & Farm Experience — Holualoa",
+   "date": "2026-11-13",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/ucc-hawaii-kona-coffee-picking-farm-experience/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Doutor Coffee “Mauka Meadows” Self-Guided Farm Tour & Coffee Tasting — Holualoa",
+   "date": "2026-11-13",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/maukameadows-coffee-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Buddha’s Cup: Tasting Coffee Like Fine Wine — Holualoa",
+   "date": "2026-11-13",
+   "time": "09:30",
+   "url": "https://konacoffeefest.com/event/buddhas-cup-farm-tour/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Quilt & Fiber Arts Show — Kailua-Kona",
+   "date": "2026-11-13",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-quilt-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Exhibition: Revisiting Kealakekua Bay, Reworking the Captain Cook Monument — Donkey Mill Art Center",
+   "date": "2026-11-13",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/exhibition-mana-ka-moomoo-donkey-mill-art-center/",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-11-13",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-15/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Keauhou Shopping Center Presents: Kona’s Got Talent Showcase",
+   "date": "2026-11-13",
+   "time": "17:30",
+   "url": "https://konacoffeefest.com/event/konas-got-talent-showcase/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "EA (Sovereign)",
+   "date": "2026-11-13",
+   "time": "18:00",
+   "url": "https://hilopalace.com/palace-event/ea-sovereign/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "24th Annual ʻUkulele & Slack Key Guitar Festival – Hoʻolauleʻa",
+   "date": "2026-11-13",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/24th-annual-%ca%bbukulele-slack-key-guitar-festival-ho%ca%bbolaule%ca%bba/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Everest: The Other Side",
+   "date": "2026-11-13",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/everest-the-other-side-2026-11-13-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "I Play Rocky",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://hilopalace.com/palace-event/i-play-rocky/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hawai’i International Film Festival – HIFF",
+   "date": "2026-11-14",
+   "time": "",
+   "url": "https://hilopalace.com/palace-event/hiff/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "100% Pure Kona Coffee Half Marathon — Coconut Grove Marketplace",
+   "date": "2026-11-14",
+   "time": "06:00",
+   "url": "https://konacoffeefest.com/event/100-pure-kona-coffee-half-marathon/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Island Sun Coffee: Farming Kona Coffee with Diversified Crops",
+   "date": "2026-11-14",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/island-sun-coffee-farming-kona-coffee-with-diversified-crops-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Cultural Festival Ho’olaule’a — Makae'o Pavilion",
+   "date": "2026-11-14",
+   "time": "09:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-cultural-festival-hoolaulea/",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "ʻUkulele Concert and Kanikapila",
+   "date": "2026-11-14",
+   "time": "09:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145170",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Jam Without a Plan with Brittni Paiva",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://kahilu.org/events/jam-without-a-plan-with-brittni-paiva/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Slack Key Essentials in G and C Tunings with Jeff Peterson",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://kahilu.org/events/slack-key-essentials-in-g-and-c-tunings-with-jeff-peterson/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Quilt & Fiber Arts Show — Kailua-Kona",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-quilt-show/",
+   "type": "community"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Exhibition: Revisiting Kealakekua Bay, Reworking the Captain Cook Monument — Donkey Mill Art Center",
+   "date": "2026-11-14",
+   "time": "10:00",
+   "url": "https://konacoffeefest.com/event/exhibition-mana-ka-moomoo-donkey-mill-art-center/",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Hula in the Park — Gallery",
+   "date": "2026-11-14",
+   "time": "10:30",
+   "url": "https://volcanoartcenter.org/ep-events/hula-in-the-park-3/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "14th Annual Kris Fuchigami ‘Ukulele Contest",
+   "date": "2026-11-14",
+   "time": "12:00",
+   "url": "https://www.queensmarketplace.com/event/14th-annual-kris-fuchigami-ukulele-contest/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "All Things Bb with Sonny Lim",
+   "date": "2026-11-14",
+   "time": "12:00",
+   "url": "https://kahilu.org/events/all-things-bb-with-sonny-lim/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Keiki Shorts",
+   "date": "2026-11-14",
+   "time": "13:15",
+   "url": "https://hilopalace.com/palace-event/keiki-shorts/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "24th Annual ʻUkulele & Slack Key Guitar Festival – Kanikapila",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://kahilu.org/events/24th-annual-%ca%bbukulele-slack-key-guitar-festival-kanikapila/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Made In Hawai’i Shorts",
+   "date": "2026-11-14",
+   "time": "15:15",
+   "url": "https://hilopalace.com/palace-event/made-in-hawaii-shorts/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Purehearted",
+   "date": "2026-11-14",
+   "time": "17:30",
+   "url": "https://hilopalace.com/palace-event/purehearted/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Jazz, Blues & R&B with Jeannine Guillory-Kane",
+   "date": "2026-11-14",
+   "time": "17:30",
+   "url": "https://volcanoartcenter.org/ep-events/jazz-blues-rb-with-jeannine-guillory-kane/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "The Grand Finale — The Theatery",
+   "date": "2026-11-14",
+   "time": "18:00",
+   "url": "https://konacoffeefest.com/event/grand-finale-a-taste-of-kona/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "24th Annual ʻUkulele & Slack Key Guitar Festival – Hana Hou",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/24th-annual-%ca%bbukulele-slack-key-guitar-festival-hana-hou/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Everest: The Other Side",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/everest-the-other-side-2026-11-14-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Making the Line",
+   "date": "2026-11-14",
+   "time": "20:00",
+   "url": "https://hilopalace.com/palace-event/making-the-line/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hawai’i International Film Festival – HIFF",
+   "date": "2026-11-15",
+   "time": "",
+   "url": "https://hilopalace.com/palace-event/hiff/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Protecting Kaho’olawe",
+   "date": "2026-11-15",
+   "time": "12:00",
+   "url": "https://hilopalace.com/palace-event/protecting-kahoolawe/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Kona Coffee Cultural Festival Cupping Competition Awards Ceremony — Buddhas Cup Sanctuary Event Space",
+   "date": "2026-11-15",
+   "time": "13:00",
+   "url": "https://konacoffeefest.com/event/kona-coffee-cultural-festival-cupping-competition-awards-ceremony/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Chura Vita",
+   "date": "2026-11-15",
+   "time": "14:00",
+   "url": "https://hilopalace.com/palace-event/chura-vita/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Everest: The Other Side",
+   "date": "2026-11-15",
+   "time": "14:00",
+   "url": "https://www.honokaapeople.com/event-details/everest-the-other-side-2026-11-15-14-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kona Coffee Cultural Festival",
+   "title": "Dvorak & Tchaikovsky with the Chamber Orchestra of Kona — Kona Elks Lodge",
+   "date": "2026-11-15",
+   "time": "14:00",
+   "url": "https://konacoffeefest.com/event/cook-orchestra-concert/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Dear You",
+   "date": "2026-11-15",
+   "time": "16:30",
+   "url": "https://hilopalace.com/palace-event/dear-you/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Drifter",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/drifter/",
+   "type": "arts"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Alaska Anchorage Seawolves",
+   "date": "2026-11-17",
+   "time": "15:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1718",
+   "type": "sports"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs Grace U Talons",
+   "date": "2026-11-17",
+   "time": "18:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1719",
+   "type": "sports"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Noʻeau Hoʻoniho (Skillful Setting of Stones) with Benson Chong",
+   "date": "2026-11-18",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=129838",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-11-18",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Everest: The Other Side",
+   "date": "2026-11-18",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/everest-the-other-side-2026-11-18-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Hula & Cultural Demonstrations 2026",
+   "date": "2026-11-18",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/hula-and-cultural-demonstrations-2026/"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Roy's 30th Anniversary",
+   "date": "2026-11-19",
+   "time": "17:00",
+   "url": "https://kingsshops.com/event/roys-30th-anniversary/"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Island Science Lecture Series: On-Set Geologist 🎬",
+   "date": "2026-11-19",
+   "time": "17:00",
+   "url": "https://kingsshops.com/event/island-science-lecture-series-on-set-geologist-%F0%9F%8E%AC/"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Thursday Night at the Center: Your Life Is Art",
+   "date": "2026-11-19",
+   "time": "18:00",
+   "url": "https://volcanoartcenter.org/ep-events/thursday-night-at-the-center-your-life-is-art/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Everest: The Other Side",
+   "date": "2026-11-19",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/everest-the-other-side-2026-11-19-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-11-20",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-16/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Sip and Shop",
+   "date": "2026-11-20",
+   "time": "15:00",
+   "url": "https://kingsshops.com/event/sip-and-shop-e7b015424d8d-7513f6d7489d/"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs CSU Monterey Bay Otters - Faculty + Staff Appreciation (Pepsi Hawai‘i)",
+   "date": "2026-11-20",
+   "time": "17:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1720",
+   "type": "sports"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine – Launch Ceremony",
+   "date": "2026-11-20",
+   "time": "17:00",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machines-launch-ceremony/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Mariah and the Great Dragon",
+   "date": "2026-11-20",
+   "time": "18:30",
+   "url": "https://hilopalace.com/palace-event/mariah-and-the-great-dragon/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Celebration of Laughs Tour",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/celebration-of-laughs-tour/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "You Can See Everything",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/you-can-see-everything-2026-11-20-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs Fort Lewis vs San Francisco State",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1720",
+   "type": "sports"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17472",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "Chegamos: We Arrived",
+   "date": "2026-11-21",
+   "time": "11:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=145171",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs Fort Lewis vs CSU Monterey Bay",
+   "date": "2026-11-21",
+   "time": "16:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1721",
+   "type": "sports"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Kanikapila Monthly Concert Series",
+   "date": "2026-11-21",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/kanikapila-monthly-concert-series-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs San Francisco State Gators - Tony Chevrolet Hilo",
+   "date": "2026-11-21",
+   "time": "18:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1721",
+   "type": "sports"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Mariah and the Great Dragon",
+   "date": "2026-11-21",
+   "time": "18:30",
+   "url": "https://hilopalace.com/palace-event/mariah-and-the-great-dragon/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "You Can See Everything",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/you-can-see-everything-2026-11-21-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17473",
+   "type": "arts"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-22",
+   "time": "14:00",
+   "url": "https://hilo.hawaii.edu/news/view/17476",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "You Can See Everything",
+   "date": "2026-11-22",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/you-can-see-everything/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "You Can See Everything",
+   "date": "2026-11-22",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/you-can-see-everything-2026-11-22-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "You Can See Everything",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/you-can-see-everything/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Noni: A Talk with Ranger Emily",
+   "date": "2026-11-23",
+   "time": "11:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146466",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Don’t miss our Black Friday Event!",
+   "date": "2026-11-24",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/dont-miss-our-black-friday-event/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "You Can See Everything",
+   "date": "2026-11-24",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/you-can-see-everything/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Don’t miss the perfect gift!",
+   "date": "2026-11-25",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/dont-miss-the-perfect-gift/",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-11-25",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "You Can See Everything",
+   "date": "2026-11-25",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/you-can-see-everything-2026-11-25-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "You Can See Everything",
+   "date": "2026-11-25",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/you-can-see-everything/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Nahoa Entertainment Presents \"Fires of Polynesia\"",
+   "date": "2026-11-25",
+   "time": "20:00",
+   "url": "https://kingsshops.com/event/nahoa-entertainment-presents-fires-of-polynesia/"
+  },
+  {
+   "venue": "ʻImiloa Astronomy Center",
+   "title": "Black Hole Friday",
+   "date": "2026-11-27",
+   "time": "09:00",
+   "url": "https://imiloahawaii.org/event-calendar/2026/11/27/black-hole-friday",
+   "type": "community"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Black Friday Fun at Hawaiʻi Keiki Museum! 🎄🌺",
+   "date": "2026-11-27",
+   "time": "09:00",
+   "url": "https://kingsshops.com/event/black-friday-fun-at-hawai%CA%BBi-keiki-museum-%F0%9F%8E%84-%F0%9F%8C%BA/"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Keiki Maker Fair",
+   "date": "2026-11-27",
+   "time": "10:00",
+   "url": "https://kingsshops.com/event/keiki-maker-fair/"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-11-27",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-17/",
+   "type": "arts"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs Chaminade Silverswords",
+   "date": "2026-11-27",
+   "time": "15:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1722",
+   "type": "sports"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Silent Movie Night: Gold Rush",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/silent-movie-night-gold-rush/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-11-27-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Experience the Magic of The Nutcracker! 🩰🎄✨",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://kingsshops.com/event/experience-the-magic-of-the-nutcracker-%F0%9F%A9%B0-%F0%9F%8E%84-%E2%9C%A8/"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://hilo.hawaii.edu/news/view/17477",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Free Holiday Matinee: Elf",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/free-holiday-matinee-elf/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "‘Ohana Movie Night Sponsored by Olukai",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/ohana-movie-night-sponsored-by-olukai/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-11-28-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17474",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Book Signing: Under the Ohia Tree Erzsi Palko — Gallery",
+   "date": "2026-11-29",
+   "time": "10:00",
+   "url": "https://volcanoartcenter.org/ep-events/book-signing-under-the-ohia-tree-erzsi-palko/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Waimea Community Chorus – Christmas Music in the Movies",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://kahilu.org/events/waimea-community-chorus-christmas-music-in-the-movies/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hilo Elks World of Magic 2026",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://hilopalace.com/palace-event/hilo-elks-world-of-magic-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://hilo.hawaii.edu/news/view/17478",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-11-29",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-11-29-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Fish and ʻŌpae Trap Making with Uncle Pomai",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146515",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-02",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-02",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-02-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Hula & Cultural Demonstrations 2026",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/hula-and-cultural-demonstrations-2026/"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "UH Hilo Music: Winter Concert",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17564",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-03",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-03/",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Biola Eagles - Lava Rock Black Out Shirts + Rally Towels",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1723",
+   "type": "sports"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Thursday Night at the Center: Motherlode with author Kimberly Dark",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "url": "https://volcanoartcenter.org/ep-events/thursday-night-at-the-center-with-kimberly-dark/",
+   "type": "arts"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs Biola Eagles - Lava Rock Black Out Shirts + Rally Towels",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1723",
+   "type": "sports"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Making The Line",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/making-the-line-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-04",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-04/",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-12-04",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-18/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Blind Boys of Alabama",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/blind-boys-of-alabama/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-04-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-05/",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "Holidays at Kahuku",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://www.fhvnp.org/blog/friends-of-hawaii-volcanoes-7th-annual-holidays-in-kahuku",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Hawaiian Nutcracker – CLARAʻS Homecoming",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://kahilu.org/events/hawaiian-nutcracker-clara%ca%bbs-homecoming/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Center Stage Dance Alliance",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/center-stage-dance-alliance/",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Special Performance ft. Kris Fuchigami",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/special-performance-ft-kris-fuchigami/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Center Stage Dance Alliance",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/center-stage-dance-alliance/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-05-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "KBXtreme",
+   "title": "Iration, kanaka fyah & twin fin",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.eventim.us/event/Iration-KONA/703586",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-06/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Center Stage Dance Alliance",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/center-stage-dance-alliance/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hamakua Youth Ohana Day!",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "url": "https://www.honokaapeople.com/event-details/hamakua-youth-ohana-day",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-06-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-07",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-07/",
+   "type": "community"
+  },
+  {
+   "venue": "ʻImiloa Astronomy Center",
+   "title": "Ka Pi'‘ina o Hōkūlei: A Merry Member Holiday",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "url": "https://imiloahawaii.org/event-calendar/2026/127/ka-piina-o-hokulei-merry-member-holiday",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Vanguard Lions",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1724",
+   "type": "sports"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Community Astronomy Talk – As the Domes Turn: Exploring the People, Place, & Purpose of W. M. Keck Observatory",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/community-astronomy-talk-as-the-domes-turn-exploring-the-people-place-purpose-of-w-m-keck-observatory/",
+   "type": "arts"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Men's Basketball vs Vanguard Lions",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1724",
+   "type": "sports"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Fish and ʻŌpae Trap Making with Uncle Pomai",
+   "date": "2026-12-08",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146515",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-08",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-08/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Hilo Hula Tuesday",
+   "date": "2026-12-08",
+   "time": "12:00",
+   "url": "https://hilopalace.com/palace-event/hilo-hula-tuesdays/",
+   "type": "concert"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Blind Boys of Alabama",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-blind-boys-of-alabama/",
+   "type": "concert"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-09",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Soaring on Winter Winds",
+   "date": "2026-12-09",
+   "time": "12:15",
+   "url": "https://hilopalace.com/palace-event/soaring-on-winter-winds/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-09-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Mālama ‘Aimakapā Community Workday",
+   "date": "2026-12-10",
+   "time": "08:30",
+   "url": "https://www.nps.gov/kaho/getinvolved/volunteer.htm",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Whose Live Anyway?",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/whose-live-anyway/",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-19/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet 2026",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-11-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "ʻAlalā Recovery Talk at Kahuku",
+   "date": "2026-12-12",
+   "time": "09:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146952",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-12-10-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Hula Kahiko in the Park — Gallery",
+   "date": "2026-12-12",
+   "time": "10:30",
+   "url": "https://volcanoartcenter.org/ep-events/hula-kahiko-in-the-park-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "HOME",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://kahilu.org/events/home/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "The DEATH Show",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/the-death-show",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Jazz in the Forest with JP Thoma & the Jazztones",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://volcanoartcenter.org/ep-events/jazz-in-the-forest-with-jp-thoma-the-jazztones/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Special Performance ft. Hawaii Irish Dance",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/special-performance-ft-hawaii-irish-dance-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet 2026",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Kalani Peʻa – Hawaiian Christmas Show",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://kahilu.org/events/kalani-pe%ca%bba-hawaiian-christmas-show/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-13-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Out of State - Free Film & Guest Speakers!",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://www.honokaapeople.com/event-details/out-of-state-free-film-guest-speakers",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-15/",
+   "type": "community"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Fish and ʻŌpae Trap Making with Uncle Pomai",
+   "date": "2026-12-15",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146515",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-15-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-16/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Script & Sip",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://kahilu.org/events/script-sip/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Noʻeau Hoʻoniho (Skillful Setting of Stones) with Benson Chong",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=129838",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-16-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Hula & Cultural Demonstrations 2026",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/hula-and-cultural-demonstrations-2026/"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-17/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Orchid Isle Orchestra String Quartet Concert",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/orchid-isle-orchestra-string-quartet-concert/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Honokaa High Ensembles Talent Show",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/honokaa-high-ensembles-talent-show-5",
+   "type": "concert"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "An Evening of Claude Bolling",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17562",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-18/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Elf The Musical JR.",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://kahilu.org/events/elf-the-musical-jr/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Manaola Grand Opening",
+   "date": "2026-12-18",
+   "time": "10:00",
+   "url": "https://kingsshops.com/event/manaola-grand-opening/"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Minnesota Crookston vs Rockhurst",
+   "date": "2026-12-18",
+   "time": "11:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1725",
+   "type": "sports"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-12-18",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-20/",
+   "type": "arts"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Evangel Valor",
+   "date": "2026-12-18",
+   "time": "13:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1725",
+   "type": "sports"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-18-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-19/",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "Ranger Guided Hike: Realms and Divisions at Kahuku",
+   "date": "2026-12-19",
+   "time": "09:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146733",
+   "type": "community"
+  },
+  {
+   "venue": "ʻImiloa Astronomy Center",
+   "title": "Winter Enchancements",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "url": "https://imiloahawaii.org/event-calendar/2026/12/19/winter-enchancements",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Minnesota Crookston Golden Eagles",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1726",
+   "type": "sports"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Rockhurst vs Evangel",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1726",
+   "type": "sports"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Kanikapila Monthly Concert Series",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/kanikapila-monthly-concert-series-29/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "TEASE the Season",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/tease-the-season/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-19-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-20/",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Rockhurst Hawks",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1727",
+   "type": "sports"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Jake Shimabukuro",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/jake-shimabukuro/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-20-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "‘Ohana Movie Night",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/holiday-movie-night/",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-21/",
+   "type": "community"
+  }
+ ]
+}
