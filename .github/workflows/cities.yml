@@ -90,7 +90,21 @@ jobs:
           set -e
           branch="archive/$CITY"
           dir=$(mktemp -d)
-          if ! git clone -q --depth 1 --branch "$branch" "$REMOTE" "$dir" 2>/dev/null; then
+          found=""
+          for i in 1 2 3 4 5; do
+            if git ls-remote --exit-code --heads "$REMOTE" "$branch" >/dev/null 2>&1; then found=yes; break; else rc=$?; fi
+            if [ "$rc" = 2 ]; then found=no; break; fi
+            sleep $((i * 10))
+          done
+          if [ -z "$found" ]; then echo "could not reach the archive branch"; exit 1; fi
+          if [ "$found" = yes ]; then
+            for i in 1 2 3 4 5; do
+              rm -rf "$dir" && mkdir "$dir"
+              if git clone -q --depth 1 --branch "$branch" "$REMOTE" "$dir" 2>/dev/null; then break; fi
+              if [ "$i" = 5 ]; then echo "could not clone $branch"; exit 1; fi
+              sleep $((i * 10))
+            done
+          else
             echo "no $branch branch yet — creating it"
             git init -q -b "$branch" "$dir"
             git -C "$dir" remote add origin "$REMOTE"
@@ -103,7 +117,11 @@ jobs:
           n=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("events-archive.json")).events.length)')
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
             commit -q -m "Archive record: $n past events"
-          git push -q origin "$branch"
+          for i in 1 2 3 4 5; do
+            if git push -q origin "$branch"; then break; fi
+            if [ "$i" = 5 ]; then exit 1; fi
+            sleep $((i * 10))
+          done
           echo "$branch updated: $n past events"
       - name: Stamp asset versions (cache busting)
         working-directory: ${{ env.DIR }}
