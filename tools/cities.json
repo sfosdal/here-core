@@ -1,9 +1,21 @@
 {
+  "anchorage": {
+    "live": false
+  },
+  "atlanta": {
+    "live": false
+  },
   "austin": {
     "live": false
   },
   "bend": {
     "live": true
+  },
+  "bigisland": {
+    "live": false
+  },
+  "cancun": {
+    "live": false
   },
   "chicago": {
     "live": false
@@ -20,6 +32,12 @@
   "greenbay": {
     "live": false
   },
+  "hawaii": {
+    "live": false
+  },
+  "honolulu": {
+    "live": false
+  },
   "lacrosse": {
     "live": false
   },
@@ -33,6 +51,12 @@
     "live": false
   },
   "madison": {
+    "live": false
+  },
+  "maui": {
+    "live": false
+  },
+  "miami": {
     "live": false
   },
   "milwaukee": {
@@ -56,10 +80,16 @@
   "sandiego": {
     "live": true
   },
+  "sanjuan": {
+    "live": false
+  },
   "spokane": {
     "live": true
   },
   "stlouis": {
+    "live": false
+  },
+  "tango": {
     "live": false
   }
 }

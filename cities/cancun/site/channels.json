@@ -1,0 +1,196 @@
+{
+  "_": "How to watch a network from Cancún, for the live game block (app.js renderTeamLive). Keys are regexes matched against the broadcast names a game carries (ESPN's, or channels.json clubs), case-insensitive; first match wins. The US template rows were replaced 2026-10-31. ota = the Cancún over-the-air station and its virtual channel (Mexico's virtual numbers are national; call signs from Wikipedia's list of Quintana Roo stations, which cites the IFT); stream = the services that carry it in Mexico (ViX for TUDN, Disney+ for ESPN). paytv = the channel number on each pay-TV provider (app.js prints \"Izzi 890\" etc. after the over-the-air line), from Selectra's provider pages checked 2026-09-08/10 plus GatoTV and InternetEnCasa for Izzi (read 2026-11-01); the providers' own guides answered bot walls, so these are third-party figures. Izzi's numbering is national (only locals vary by city) and its sports numbers conflict between sources (ESPN 508 or 896, ESPN 3 510 or 897), so Izzi has no ESPN numbers; Sky's numbers are its single 1xxx HD numbers; Totalplay's locals are the Cancún feeds (1xx is the national one) and it has carried no TUDN since 2024-12. Megacable also serves Cancún but was not asked for. Neither ESPN's mex.2 feed nor the LMB's statsapi schedule names broadcasters (checked 2026-10-31), so these rows only fire through clubs or future listings. A streaming-only service lists just its name.",
+  "channels": [
+    {
+      "match": "^Azteca 7$|^XHAQR",
+      "ota": "XHAQR 7",
+      "stream": [],
+      "paytv": {
+        "Izzi": "7",
+        "Sky": "1107",
+        "Totalplay": "7"
+      }
+    },
+    {
+      "match": "^Azteca Uno$|^Azteca 1$|^XHCCQ",
+      "ota": "XHCCQ 1",
+      "stream": [],
+      "paytv": {
+        "Izzi": "1",
+        "Sky": "1101",
+        "Totalplay": "1"
+      }
+    },
+    {
+      "match": "^Las Estrellas$|^XHCCN",
+      "ota": "XHCCN 2",
+      "stream": [],
+      "paytv": {
+        "Izzi": "102",
+        "Sky": "1102",
+        "Totalplay": "2"
+      }
+    },
+    {
+      "match": "^Canal 5$|^XHQRO",
+      "ota": "XHQRO 5",
+      "stream": [],
+      "paytv": {
+        "Izzi": "105",
+        "Sky": "1105",
+        "Totalplay": "5"
+      }
+    },
+    {
+      "match": "^Imagen( TV| Televisi[oó]n)?$|^XHCTCN",
+      "ota": "XHCTCN 3",
+      "stream": [],
+      "note": "the LMB's free-to-air partner from June 2026 (three seasons, Excélsior 2026-06-06)",
+      "paytv": {
+        "Sky": "1103",
+        "Totalplay": "3"
+      }
+    },
+    {
+      "match": "^TUDN$",
+      "stream": [
+        "ViX"
+      ],
+      "paytv": {
+        "Izzi": "890",
+        "Sky": "1547"
+      }
+    },
+    {
+      "match": "^ViX( Premium)?$",
+      "stream": []
+    },
+    {
+      "match": "^ESPN$|^ESPN/Disney\\+$",
+      "paytv": {
+        "Sky": "1553",
+        "Totalplay": "513"
+      },
+      "stream": [
+        "Disney+"
+      ]
+    },
+    {
+      "match": "^ESPN ?2$",
+      "paytv": {
+        "Sky": "1550",
+        "Totalplay": "514"
+      },
+      "stream": [
+        "Disney+"
+      ]
+    },
+    {
+      "match": "^ESPN ?3$",
+      "paytv": {
+        "Sky": "1559",
+        "Totalplay": "515"
+      },
+      "stream": [
+        "Disney+"
+      ]
+    },
+    {
+      "match": "^ESPN ?4$",
+      "stream": [
+        "Disney+"
+      ]
+    },
+    {
+      "match": "^FOX$",
+      "paytv": {
+        "Izzi": "1551",
+        "Sky": "1551",
+        "Totalplay": "526"
+      },
+      "stream": [],
+      "note": "the pay channel that replaced Fox Sports México on Izzi and Sky 2026-08-30 (Récord 2026-08-29, Señal News 2026-08-31); Fox Sports left Totalplay 2026-10-23 (Por Esto)"
+    },
+    {
+      "match": "^AYM( Sports)?$",
+      "paytv": {
+        "Totalplay": "576"
+      },
+      "stream": [],
+      "note": "Cancún FC's Liga de Expansión games; Sky's 1565 clashes with FOX+ between sources, Izzi lists it without a number"
+    },
+    {
+      "match": "^Claro Sports$",
+      "stream": [
+        "free at clarosports.com"
+      ],
+      "paytv": {
+        "Totalplay": "521"
+      }
+    },
+    {
+      "match": "Disney\\+",
+      "stream": [
+        "Disney+"
+      ]
+    },
+    {
+      "match": "^Prime Video$|Amazon",
+      "stream": [
+        "Prime Video"
+      ]
+    },
+    {
+      "match": "Apple TV|MLS Season Pass",
+      "stream": [
+        "Apple TV"
+      ]
+    },
+    {
+      "match": "Paramount\\+",
+      "stream": [
+        "Paramount+"
+      ]
+    },
+    {
+      "match": "^HBO MAX$|^Max$",
+      "stream": [
+        "HBO Max"
+      ]
+    },
+    {
+      "match": "Netflix",
+      "stream": [
+        "Netflix"
+      ]
+    },
+    {
+      "match": "MLB\\.TV",
+      "stream": []
+    },
+    {
+      "match": "^SN$|^SN\\+$|^SNW$|^TVAS$|^TVA Sports$|KFAA|^Vegas 34$|^Vegas",
+      "hide": true
+    }
+  ],
+  "links": {
+    "_": "Where each name in the strip goes (app.js buildWatchList links an entry to the longest name it contains).",
+    "MLB.TV": "https://www.mlb.com/tv",
+    "Paramount+": "https://www.paramountplus.com/mx/",
+    "Prime Video": "https://www.amazon.com/gp/video/storefront",
+    "Apple TV": "https://tv.apple.com/",
+    "Netflix": "https://www.netflix.com/",
+    "Disney+": "https://www.disneyplus.com/es-mx",
+    "HBO Max": "https://www.hbomax.com/mx/es",
+    "ViX": "https://vix.com/",
+    "TUDN": "https://www.tudn.com/",
+    "Claro Sports": "https://www.clarosports.com/",
+    "clarosports.com": "https://www.clarosports.com/",
+    "Azteca": "https://www.tvazteca.com/",
+    "Imagen": "https://www.imagentv.com/"
+  },
+  "_hide": "An entry with hide: true is a feed no Cancún viewer can use (Canadian regional and national feeds from the template): the strip leaves it out.",
+  "clubs": {
+    "_": "What every game of a club carries beyond the league's listing (app.js buildWatchStrip adds them when the game's own list lacks them). Empty for Cancún: in the Apertura 2026 Cancún FC's Liga de Expansión games air mostly on AYM Sports (a pay-TV channel; Mediotiempo's jornada 7 list, 2026-09-02), some Expansión games on ESPN; the LMB is on ESPN / Disney+, Fox Sports and from June 2026 Imagen TV — none confirmed per Tigres game, so nothing is added to every game yet."
+  }
+}
