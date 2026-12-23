@@ -1,0 +1,2569 @@
+{
+ "events": [
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Athletic Club Boise",
+   "date": "2026-03-22",
+   "time": "16:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Corpus Christi FC",
+   "date": "2026-03-28",
+   "time": "16:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Buffalo Bisons",
+   "date": "2026-03-31",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Buffalo Bisons",
+   "date": "2026-04-01",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Buffalo Bisons",
+   "date": "2026-04-02",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Buffalo Bisons",
+   "date": "2026-04-04",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Buffalo Bisons",
+   "date": "2026-04-05",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Forward Madison FC",
+   "date": "2026-04-11",
+   "time": "16:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-04-14",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-04-15",
+   "time": "11:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-04-16",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-04-17",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-04-18",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-04-19",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Louisville Bats",
+   "date": "2026-04-28",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Louisville Bats",
+   "date": "2026-04-29",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Louisville Bats",
+   "date": "2026-04-30",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Louisville Bats",
+   "date": "2026-05-01",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Louisville Bats",
+   "date": "2026-05-02",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Greenville Triumph",
+   "date": "2026-05-02",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Louisville Bats",
+   "date": "2026-05-03",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Portland Hearts of Pine",
+   "date": "2026-05-09",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Toledo Mud Hens",
+   "date": "2026-05-12",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Toledo Mud Hens",
+   "date": "2026-05-13",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Toledo Mud Hens",
+   "date": "2026-05-14",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Toledo Mud Hens",
+   "date": "2026-05-15",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Toledo Mud Hens",
+   "date": "2026-05-16",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Toledo Mud Hens",
+   "date": "2026-05-17",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Chattanooga Red Wolves",
+   "date": "2026-05-23",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Memphis Redbirds",
+   "date": "2026-05-26",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Memphis Redbirds",
+   "date": "2026-05-27",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Memphis Redbirds",
+   "date": "2026-05-28",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Memphis Redbirds",
+   "date": "2026-05-29",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Memphis Redbirds",
+   "date": "2026-05-30",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs FC Naples",
+   "date": "2026-05-30",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Memphis Redbirds",
+   "date": "2026-05-31",
+   "time": "17:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Las Vegas Aviators",
+   "date": "2026-06-09",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Las Vegas Aviators",
+   "date": "2026-06-10",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Las Vegas Aviators",
+   "date": "2026-06-11",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Las Vegas Aviators",
+   "date": "2026-06-12",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Las Vegas Aviators",
+   "date": "2026-06-13",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Las Vegas Aviators",
+   "date": "2026-06-14",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Columbus Clippers",
+   "date": "2026-06-23",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Columbus Clippers",
+   "date": "2026-06-24",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Columbus Clippers",
+   "date": "2026-06-25",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Columbus Clippers",
+   "date": "2026-06-26",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Columbus Clippers",
+   "date": "2026-06-27",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Columbus Clippers",
+   "date": "2026-06-28",
+   "time": "17:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-06-30",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-07-01",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs AV Alta FC",
+   "date": "2026-07-01",
+   "time": "21:30:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-07-02",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-07-03",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-07-04",
+   "time": "19:25:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Indianapolis Indians",
+   "date": "2026-07-05",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Lehigh Valley IronPigs",
+   "date": "2026-07-17",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Westchester SC",
+   "date": "2026-07-18",
+   "time": "18:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Lehigh Valley IronPigs",
+   "date": "2026-07-18",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Lehigh Valley IronPigs",
+   "date": "2026-07-19",
+   "time": "17:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-07-28",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-07-29",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-07-30",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-07-31",
+   "time": "19:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-08-01",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-08-02",
+   "time": "17:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Richmond Kickers",
+   "date": "2026-08-16",
+   "time": "18:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Rochester Red Wings",
+   "date": "2026-08-18",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Rochester Red Wings",
+   "date": "2026-08-19",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Rochester Red Wings",
+   "date": "2026-08-20",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Rochester Red Wings",
+   "date": "2026-08-21",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Sarasota Paradise",
+   "date": "2026-08-22",
+   "time": "18:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Rochester Red Wings",
+   "date": "2026-08-22",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Rochester Red Wings",
+   "date": "2026-08-23",
+   "time": "17:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs New York Cosmos",
+   "date": "2026-08-29",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-09-01",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-09-02",
+   "time": "12:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-09-03",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-09-04",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-09-05",
+   "time": "18:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Charlotte Independence",
+   "date": "2026-09-05",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs St. Paul Saints",
+   "date": "2026-09-06",
+   "time": "14:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Spokane Velocity FC",
+   "date": "2026-09-16",
+   "time": "12:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Iowa Cubs",
+   "date": "2026-09-16",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Iowa Cubs",
+   "date": "2026-09-17",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Iowa Cubs",
+   "date": "2026-09-18",
+   "time": "18:35:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Iowa Cubs",
+   "date": "2026-09-19",
+   "time": "13:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs One Knoxville",
+   "date": "2026-09-19",
+   "time": "19:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Werner Park",
+   "title": "Omaha Storm Chasers vs Iowa Cubs",
+   "date": "2026-09-20",
+   "time": "13:05:00",
+   "url": "https://www.milb.com/omaha/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Bally Sports Live",
+     "MiLB.TV"
+    ]
+   }
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Fort Wayne",
+   "date": "2026-10-10",
+   "time": "16:00:00",
+   "url": "https://www.unionomaha.com/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Sonic - Live in Concert",
+   "date": "2026-10-15",
+   "time": "19:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Movements - Happier Now USA Tour",
+   "date": "2026-10-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/movements-happier-now-usa-tour-omaha-nebraska-10-15-2026/event/200064A5E2D95BF5",
+   "type": "concert"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "In Her Own Words w/ Every Avenue",
+   "date": "2026-10-15",
+   "time": "20:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "The Black Jacket Symphony Presents Bon Jovi's 'Slippery When Wet'",
+   "date": "2026-10-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-black-jacket-symphony-presents-bon-omaha-nebraska-10-16-2026/event/200064529E56321B",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey vs Augustana",
+   "date": "2026-10-17",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-vs-augustana-omaha-nebraska-10-17-2026/event/0600651AE324CA3E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   }
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Tri-City Storm",
+   "date": "2026-10-17",
+   "time": "18:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "Brad Williams",
+   "date": "2026-10-17",
+   "time": "19:00:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland",
+   "type": "concert"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Nurse John: Against Medical Advice Tour",
+   "date": "2026-10-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-tour-omaha-nebraska-10-17-2026/event/200064A797D137F1",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Beat",
+   "date": "2026-10-17",
+   "time": "20:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "concert"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Undertale - The Determination Symphony World Tour",
+   "date": "2026-10-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/undertale-the-determination-symphony-world-tour-la-vista-nebraska-10-17-2026/event/20006479ABB840C2",
+   "type": "concert"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Slow Pulp",
+   "date": "2026-10-17",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Nurse John: Against Medical Advice Tour - 9:30PM Show",
+   "date": "2026-10-17",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-tour-omaha-nebraska-10-17-2026/event/20006504D7E73618",
+   "type": "arts"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Skillet: Comatose 20 Years, Still Screaming Tour",
+   "date": "2026-10-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/skillet-comatose-20-years-still-screaming-omaha-nebraska-10-18-2026/event/200064CCB60F2CBC",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Volleyball vs. NDSU",
+   "date": "2026-10-22",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-volleyball-vs-ndsu-omaha-nebraska-10-22-2026/event/0600650AA88E7A66",
+   "type": "sports"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Mexican Slum Rats",
+   "date": "2026-10-22",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Exhibition: Creighton Bluejays vs Minnesota Golden Gophers",
+   "date": "2026-10-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/exhibition-creighton-bluejays-vs-minnesota-golden-omaha-nebraska-10-23-2026/event/06006549D5EEF016",
+   "type": "sports"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Volleyball vs. North Dakota",
+   "date": "2026-10-24",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/omaha-volleyball-vs-north-dakota-omaha-nebraska-10-24-2026/event/0600650AAC09821A",
+   "type": "sports"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Ryan Bingham and The Texas Gentlemen - Still Gettin' Away With It Tour",
+   "date": "2026-10-25",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/ryan-bingham-and-the-texas-gentlemen-omaha-nebraska-10-25-2026/event/200064F0D88F4356",
+   "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-10-27",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Sweeping Promises",
+   "date": "2026-10-27",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Northern State",
+   "date": "2026-10-28",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-northern-state-omaha-nebraska-10-28-2026/event/06006536D8EC29A4",
+   "type": "sports"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-10-28",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Prince Daddy and The Hyena",
+   "date": "2026-10-28",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Akeem Ali",
+   "date": "2026-10-28",
+   "time": "20:00:00",
+   "url": "https://www.deccalive.com/"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-10-29",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Morrison Stadium",
+   "title": "Union Omaha vs Chattanooga Red Wolves",
+   "date": "2026-10-30",
+   "time": "18:00:00",
+   "url": "https://www.unionomaha.com/events/",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-10-30",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Gasolina Party - 18+",
+   "date": "2026-10-30",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/gasolina-party-18-omaha-nebraska-10-30-2026/event/20006515D3CC3E3C",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-10-31",
+   "time": "14:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-10-31",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Lincoln Stars",
+   "date": "2026-10-31",
+   "time": "19:30:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Daughtry - 20 Years Unplugged Tour",
+   "date": "2026-10-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-la-vista-nebraska-10-31-2026/event/200064CA896016AD",
+   "type": "concert"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Donny Benet w/ OTNES",
+   "date": "2026-10-31",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "It's A 2000's (Halloween) Party - 21+",
+   "date": "2026-10-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/its-a-2000s-halloween-party-21-omaha-nebraska-10-31-2026/event/20006513A1162BA3",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Emo Nite (18 and Over)",
+   "date": "2026-10-31",
+   "time": "21:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-11-01",
+   "time": "13:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-11-01",
+   "time": "18:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Rehash",
+   "date": "2026-11-01",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Kansas City Roos",
+   "date": "2026-11-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-kansas-city-roos-omaha-nebraska-11-02-2026/event/06006549D5F2F01D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Mid-America Christian",
+   "date": "2026-11-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-midamerica-christian-omaha-nebraska-11-02-2026/event/06006542A10DAB31",
+   "type": "sports"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "At Ease 2026",
+   "date": "2026-11-04",
+   "time": "11:30",
+   "url": "https://www.ateaseusa.org/annual-luncheon",
+   "type": "sports"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Le Moyne Dolphins",
+   "date": "2026-11-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-le-moyne-dolphins-omaha-nebraska-11-05-2026/event/06006549D5F7F022",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Authority Zero w/ The Raging Nathans",
+   "date": "2026-11-05",
+   "time": "20:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v St. Cloud State",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-st-cloud-state-omaha-nebraska-11-06-2026/event/0600651AEAC3D5D3",
+   "type": "sports"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "The Pork Tornadoes",
+   "date": "2026-11-06",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v St. Cloud State",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-st-cloud-state-omaha-nebraska-11-07-2026/event/0600651AEB98D6C1",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Everclear - Lucky 7 Tour",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/everclear-lucky-7-tour-la-vista-nebraska-11-07-2026/event/200064AC89D3247E",
+   "type": "concert"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Kat Hasty",
+   "date": "2026-11-07",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Leanna Firestone w/ Sydney Sprague",
+   "date": "2026-11-08",
+   "time": "19:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Western Illinois",
+   "date": "2026-11-09",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-western-illinois-omaha-nebraska-11-09-2026/event/0600653794CF88A9",
+   "type": "sports"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. York (Neb.)",
+   "date": "2026-11-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-york-neb-omaha-nebraska-11-10-2026/event/06006542A1CDAD0F",
+   "type": "sports"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Agriculture",
+   "date": "2026-11-10",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Motionless in White: The Sweat and Blood Tour",
+   "date": "2026-11-11",
+   "time": "18:30",
+   "url": "https://chihealthcenteromaha.com/event/motionless-in-white-the-sweat-and-blood-tour/",
+   "type": "sports"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Halocene",
+   "date": "2026-11-11",
+   "time": "19:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Volleyball vs. Kansas City",
+   "date": "2026-11-12",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-volleyball-vs-kansas-city-omaha-nebraska-11-12-2026/event/0600650AACB48322",
+   "type": "sports"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Omaha Holiday Boutique Qualifiers Comps",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.ticketmaster.com/omaha-holiday-boutique-qualifiers-comps-omaha-nebraska-11-13-2026/event/0600652A8FEB5957"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Omaha Holiday Boutique",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.ticketmaster.com/omaha-holiday-boutique-omaha-nebraska-11-13-2026/event/0600648FCE0FD428"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Drake",
+   "date": "2026-11-13",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-drake-omaha-nebraska-11-13-2026/event/0600653795548A6B",
+   "type": "sports"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Sioux Falls Stampede",
+   "date": "2026-11-13",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "An Evening with Kathy Tyree and Friends",
+   "date": "2026-11-13",
+   "time": "19:30:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Lindenwood",
+   "date": "2026-11-13",
+   "time": "19:45:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-lindenwood-omaha-nebraska-11-13-2026/event/06006542A317AFF1",
+   "type": "sports"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Thundercat: Distracted AF Tour",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/thundercat-distracted-af-tour-omaha-nebraska-11-13-2026/event/200064E1DB3B331F",
+   "type": "concert"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Omaha Holiday Boutique 2026",
+   "date": "2026-11-14",
+   "time": "09:00",
+   "url": "https://www.omahaholidayboutique.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Volleyball vs. Oral Roberts",
+   "date": "2026-11-14",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/omaha-volleyball-vs-oral-roberts-omaha-nebraska-11-14-2026/event/0600650AACF4837B",
+   "type": "sports"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Children’s Nebraska Foundation Gala 2026",
+   "date": "2026-11-14",
+   "time": "18:00",
+   "url": "https://www.childrensnebraska.org/health-hub/childrens-gala-2026",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
+   "date": "2026-11-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-la-vista-nebraska-11-14-2026/event/2000649CA4154548",
+   "type": "concert"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Violenteer",
+   "date": "2026-11-14",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Zepparella w/ Bad Bad Men",
+   "date": "2026-11-14",
+   "time": "20:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "Black Violin",
+   "date": "2026-11-15",
+   "time": "16:00:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland",
+   "type": "concert"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Cheap Trick: All Washed Up Tour",
+   "date": "2026-11-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/cheap-trick-all-washed-up-tour-la-vista-nebraska-11-15-2026/event/200064E9915719F8",
+   "type": "concert"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Bahamas w/ Sister Ray",
+   "date": "2026-11-15",
+   "time": "20:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Lamar",
+   "date": "2026-11-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-lamar-omaha-nebraska-11-17-2026/event/06006542A433B2FB",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:25:15.409Z",
+    "from": 28.83
+   }
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "The Living Tombstone",
+   "date": "2026-11-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-living-tombstone-la-vista-nebraska-11-17-2026/event/2000645889539D92",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:25:35.517Z",
+    "from": 57.6
+   }
+  },
+  {
+   "venue": "Slowdown",
+   "title": "GHOSTWOMAN",
+   "date": "2026-11-17",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Bethune-Cookman Wildcats",
+   "date": "2026-11-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-bethunecookman-wildcats-omaha-nebraska-11-18-2026/event/06006549D5FDF034",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "truTV"
+    ]
+   }
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Black Stone Cherry???s Bonfire Nights: An Acoustic Evening",
+   "date": "2026-11-18",
+   "time": "20:00:00",
+   "url": "http://waitingroomlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v Western Michigan",
+   "date": "2026-11-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-western-michigan-omaha-nebraska-11-20-2026/event/0600651AEC55D7A8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T00:37:19.814Z",
+    "from": 40.23
+   }
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Sabaton: Legends on Tour",
+   "date": "2026-11-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sabaton-legends-on-tour-omaha-nebraska-11-20-2026/event/20006328BBAC19A8",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T00:37:39.912Z",
+    "from": 40.25
+   }
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Fargo Force",
+   "date": "2026-11-20",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Beetlejuice (Touring)",
+   "date": "2026-11-20",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Russian Circles",
+   "date": "2026-11-20",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Waiting Room",
+   "title": "Blade Rave - Ages 18+",
+   "date": "2026-11-20",
+   "time": "21:00:00",
+   "url": "http://waitingroomlounge.com/"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Beetlejuice (Touring)",
+   "date": "2026-11-21",
+   "time": "14:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Fargo Force",
+   "date": "2026-11-21",
+   "time": "18:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v Western Michigan",
+   "date": "2026-11-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-western-michigan-omaha-nebraska-11-21-2026/event/0600651AECFCD83C",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:50:55.098Z",
+    "from": 40.23
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Beetlejuice (Touring)",
+   "date": "2026-11-21",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Deorro - 18+",
+   "date": "2026-11-21",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/deorro-18-omaha-nebraska-11-21-2026/event/20006521D5BD460B",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:51:15.338Z",
+    "from": 46.25
+   }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Air Force",
+   "date": "2026-11-22",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-air-force-omaha-nebraska-11-22-2026/event/0600653795F48C1F",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T01:24:43.456Z",
+    "from": 19.13
+   }
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Beartooth: Pure Ecstasy World Tour",
+   "date": "2026-11-22",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-omaha-nebraska-11-22-2026/event/200064ACDD1C59CE",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T01:25:03.473Z",
+    "from": 34.58
+   }
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Anchondo",
+   "date": "2026-11-25",
+   "time": "20:00:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v Yale",
+   "date": "2026-11-27",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-yale-omaha-nebraska-11-27-2026/event/0600651AEDEDD983",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:54:19.338Z",
+    "from": 35.23
+   }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Monster Jam",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/monster-jam-omaha-nebraska-11-28-2026/event/060064D9922B6DC3",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:10.991Z",
+    "from": 33.65
+   }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v Yale",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-yale-omaha-nebraska-11-28-2026/event/0600651AEEB3DA9F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:31.029Z",
+    "from": 35.23
+   }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Monster Jam",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/monster-jam-omaha-nebraska-11-29-2026/event/060064D992D17030",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:30:56.035Z",
+    "from": 32.1
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "A Drag Queen Christmas",
+   "date": "2026-11-29",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Oral Roberts Golden Eagles",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-oral-roberts-golden-omaha-nebraska-12-01-2026/event/06006549D602F039",
+   "type": "sports",
+   "status": "cancelled",
+   "statusSince": "2026-11-29T18:53:40.006Z",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-19T21:53:49.045Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Mount Marty (S.D.)",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-mount-marty-omaha-nebraska-12-01-2026/event/06006542B9DFEDFB",
+   "type": "sports",
+   "tickets": {
+    "box": 2026,
+    "resale": 0,
+    "checked": "2026-12-02T00:31:42.888Z",
+    "from": 21.6
+   }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Scouting America Leadership Luncheon",
+   "date": "2026-12-02",
+   "time": "11:30",
+   "url": "https://icc-luncheon.causevox.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Dusty Slay: The Neighborhood Guy",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dusty-slay-the-neighborhood-guy-la-vista-nebraska-12-03-2026/event/20006478AC2D3226",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Stephen F. Austin",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-stephen-f-omaha-nebraska-12-04-2026/event/06006537A7BFB8ED",
+   "type": "sports"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Sioux City Musketeers",
+   "date": "2026-12-04",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "#IMOMSOHARD",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/imomsohard-la-vista-nebraska-12-04-2026/event/20006506C0442F84",
+   "type": "arts"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Nebraska Cornhuskers",
+   "date": "2026-12-05",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-nebraska-cornhuskers-omaha-nebraska-12-05-2026/event/06006549D607F03D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TNT"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:13:20.464Z",
+    "from": 67.83
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Sioux Falls Stampede",
+   "date": "2026-12-05",
+   "time": "18:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "River City Mixed Chorus",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland",
+   "type": "concert"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Imminence - Axis Mundi Tour: North America 2026",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/imminence-axis-mundi-tour-north-america-omaha-nebraska-12-05-2026/event/200064CA906A19BD",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:13:40.550Z",
+    "from": 34.58
+   }
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Blue October",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/blue-october-la-vista-nebraska-12-05-2026/event/2000646CC4254AB9",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "2026 UNO Dance Competition",
+   "date": "2026-12-06",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/2026-uno-dance-competition-omaha-nebraska-12-06-2026/event/0600655DB55C9264",
+   "type": "arts",
+   "tickets": {
+    "box": 9845,
+    "resale": 0,
+    "checked": "2026-12-04T23:22:43.805Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Trippie Redd - The Non-disclosure Agreement Tour",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-omaha-nebraska-12-06-2026/event/2000653193E33466",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T20:40:04.801Z",
+    "from": 120.78
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Coach Kirsten Bernthal Booth Press Conference",
+   "date": "2026-12-09",
+   "time": "14:00",
+   "url": "https://omahamavs.com/news/2026/12/2/kirsten-bernthal-booth-named-head-volleyball-coach",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bendelacreme-presents-the-jinkx-dela-holiday-la-vista-nebraska-12-09-2026/event/200064D0CB9B378F",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:45:54.998Z",
+    "from": 70.25
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "2026 Blue Collar Boxing",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/2026-blue-collar-boxing-omaha-nebraska-12-11-2026/event/0600651FF379ED27",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:34:24.906Z",
+    "from": 33.1
+   }
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Lincoln Stars",
+   "date": "2026-12-11",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Gonzaga Bulldogs",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-gonzaga-bulldogs-omaha-nebraska-12-12-2026/event/06006549D60BF040",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:56:28.479Z",
+    "from": 23
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-13",
+   "time": "18:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Love Actually Live in Concert",
+   "date": "2026-12-14",
+   "time": "19:30:00",
+   "url": "https://www.ticketomaha.com/events/love-actually-in-concert-r9f7",
+   "type": "movie"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball v Northern Colorado",
+   "date": "2026-12-15",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-v-northern-colorado-omaha-nebraska-12-15-2026/event/06006537999A97B9",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:12:13.411Z",
+    "from": 19.13
+   }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Mount St. Mary's Mountaineers",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-mount-st-marys-omaha-nebraska-12-15-2026/event/06006549D610F04A",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:12:33.615Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Sam Houston",
+   "date": "2026-12-15",
+   "time": "19:45:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-sam-houston-omaha-nebraska-12-15-2026/event/06006542BCD9F4BF",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:12:53.812Z",
+    "from": 28.83
+   }
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Trivium: Crown In The Grave World Tour",
+   "date": "2026-12-16",
+   "time": "18:35:00",
+   "url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-omaha-nebraska-12-16-2026/event/200064EFBE5A30EF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:19:28.286Z",
+    "from": 71.65
+   }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "UNO Commencement – 9 A.M.",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "url": "https://www.baxterarena.com/event/uno-commencement-9-a-m-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "UNO Commencement – 3 P.M.",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "url": "https://www.baxterarena.com/event/uno-commencement-3-p-m-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "UNMC Commencement",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.baxterarena.com/event/unmc-commencement-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Madison Capitols",
+   "date": "2026-12-18",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Pet Rock",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Madison Capitols",
+   "date": "2026-12-19",
+   "time": "18:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Villanova Wildcats",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-villanova-wildcats-omaha-nebraska-12-19-2026/event/06006549D614F04E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:33:15.072Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Pet Rock",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "Home Free",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland",
+   "type": "concert"
+  }
+ ]
+}
