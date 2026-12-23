@@ -1,0 +1,23 @@
+{
+ "links": {
+  "http://www.kingcenter.com/": "2026-12-20",
+  "https://ho-chunkgaming.com/": "2026-12-22",
+  "https://www.lacrossecenter.com/": "2026-12-20",
+  "https://www.mayociviccenter.com/events": "2026-12-20",
+  "https://www.pablocenter.org/events/": "2026-12-20",
+  "https://www.ticasino.com/events": "2026-12-20"
+ },
+ "guard": {
+  "http://www.kingcenter.com/": "2026-12-21",
+  "https://ho-chunkgaming.com/": "2026-12-21",
+  "https://uwlathletics.com/sports/football/schedule": "2026-12-21",
+  "https://www.cavaliertheater.com/": "2026-12-21",
+  "https://www.lacrossecenter.com/": "2026-12-21",
+  "https://www.mayociviccenter.com/events": "2026-12-22",
+  "https://www.nba.com/bucks/schedule": "2026-12-21",
+  "https://www.pablocenter.org/events/": "2026-12-21",
+  "https://www.packers.com/schedule/": "2026-12-21",
+  "https://www.ticasino.com/events": "2026-12-21",
+  "https://www.vikings.com/schedule/": "2026-12-21"
+ }
+}

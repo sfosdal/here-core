@@ -1,0 +1,2206 @@
+{
+ "events": [
+  {
+   "venue": "Veterans Memorial Stadium",
+   "title": "UW–La Crosse Eagles vs Hardin-Simmons Cowboys",
+   "date": "2026-09-12",
+   "time": "13:00:00",
+   "url": "https://uwlathletics.com/sports/football/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Veterans Memorial Stadium",
+   "title": "UW–La Crosse Eagles vs Wisconsin-Whitewater Warhawks",
+   "date": "2026-10-10",
+   "time": "13:00:00",
+   "url": "https://uwlathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "WIAC Network"
+    ]
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Spirit of the Water",
+   "date": "2026-10-11",
+   "time": "16:30:00",
+   "url": "https://www.universe.com/events/spirit-of-the-water-tickets-BML5KJ?ref=ticketmaster"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "World Ballet Company: Swan Lake",
+   "date": "2026-10-13",
+   "time": "19:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "World Ballet Company: Swan Lake With A LIVE Orchestra",
+   "date": "2026-10-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/world-ballet-company-swan-lake-with-rochester-minnesota-10-14-2026/event/0600644674C53EC7",
+   "type": "arts"
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "gymclassheroes. & Lupe Fiasco: Back To Basics Tour",
+   "date": "2026-10-15",
+   "time": "19:15:00",
+   "url": "https://www.ticketmaster.com/gymclassheroes-lupe-fiasco-back-to-basics-la-crosse-wisconsin-10-15-2026/event/070064EE95DB2714",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:46:27.998Z"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Spirit of the Water",
+   "date": "2026-10-16",
+   "time": "17:00:00",
+   "url": "https://www.universe.com/events/spirit-of-the-water-tickets-BML5KJ?ref=ticketmaster"
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Godsmack: The Rise Of Rock World Tour 2026 ",
+   "date": "2026-10-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/godsmack-the-rise-of-rock-world-la-crosse-wisconsin-10-16-2026/event/070064F8BAEB651F",
+   "type": "concert"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Hairball Live! presented by Rpba",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/hairball-live-presented-by-rpba-rochester-minnesota-10-16-2026/event/060064D8C648E1AF",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Stadium",
+   "title": "UW–La Crosse Eagles vs Wisconsin-Stevens Pt Pointers",
+   "date": "2026-10-17",
+   "time": "13:00:00",
+   "url": "https://uwlathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "WIAC Network"
+    ]
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Ron White",
+   "date": "2026-10-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/ron-white-welch-minnesota-10-17-2026/event/060064C3E3DBFA8A",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "David Sedaris",
+   "date": "2026-10-18",
+   "time": "16:00:00",
+   "url": "https://www.pablocenter.org/events/"
+  },
+  {
+   "venue": "Cavalier Theater",
+   "title": "Drowning Pool & Saliva: 25 Years of Sinner & Every Six Seconds in La Crosse",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/drowning-pool-saliva-25-cavalier-theater-tickets/15006123",
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Hmong New Year Concert",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/hmong-new-year-concert-welch-minnesota-10-24-2026/event/060065144FB95DFD",
+   "type": "concert"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Chippewa Valley Symphony Orchestra: Joys and Heartbreak: The Wayfarer???s Journey",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Fool House - Ultimate 90's Party - WOW! That's What I Call 90's Tour",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/fool-house-ultimate-90s-party-wow-la-crosse-wisconsin-10-24-2026/event/070064FBD7CF5AA2",
+   "type": "concert"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Outlander in Concert",
+   "date": "2026-10-26",
+   "time": "19:00:00",
+   "url": "https://www.pablocenter.org/events/"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "MSHSL 2026 Section 1A Girls Volleyball Quarterfinals",
+   "date": "2026-10-29",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/mshsl-2026-section-1a-girls-volleyball-rochester-minnesota-10-29-2026/event/0600655B92C4491D",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Mshsl 2026 Section 1AA Girls Volleyball Quarterfinals",
+   "date": "2026-10-30",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/mshsl-2026-section-1aa-girls-volleyball-rochester-minnesota-10-30-2026/event/0600655B93BE4B3F",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Dinosaur Adventure - Rochester, MN Oct 2026",
+   "date": "2026-10-31",
+   "time": "09:00:00",
+   "url": "https://www.universe.com/events/dinosaur-adventure-rochester-mn-oct-2026-tickets-K7RZ25?ref=ticketmaster"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Dinosaur Adventure - Rochester, MN Oct 2026",
+   "date": "2026-11-01",
+   "time": "09:00:00",
+   "url": "https://www.universe.com/events/dinosaur-adventure-rochester-mn-oct-2026-tickets-K7RZ25?ref=ticketmaster"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Mshsl 2026 Section 1A & 1AA Girls Volleyball Semifinals",
+   "date": "2026-11-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/mshsl-2026-section-1a-1aa-girls-rochester-minnesota-11-05-2026/event/0600655D944756CC",
+   "type": "sports"
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Professional Championship Bull Riding",
+   "date": "2026-11-06",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/professional-championship-bull-riding-la-crosse-wisconsin-11-06-2026/event/070064EFCCD65D09",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "An Evening of Alton Brown",
+   "date": "2026-11-06",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/an-evening-of-alton-brown-rochester-minnesota-11-06-2026/event/060064AFA694E558",
+   "type": "arts"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Styx",
+   "date": "2026-11-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/styx-welch-minnesota-11-06-2026/event/060064F71A9DDDC8",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Mshsl 2026 Section 1A & 1AA Girls Volleyball Finals",
+   "date": "2026-11-07",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/mshsl-2026-section-1a-1aa-girls-rochester-minnesota-11-07-2026/event/0600655D97A65BC2",
+   "type": "sports"
+  },
+  {
+   "venue": "Veterans Memorial Stadium",
+   "title": "UW–La Crosse Eagles vs Wisconsin River Falls Falcons",
+   "date": "2026-11-07",
+   "time": "13:00:00",
+   "url": "https://uwlathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "WIAC Network"
+    ]
+   }
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Mshsl 2026 Section 1Aaa Girls Volleyball Finals",
+   "date": "2026-11-07",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/mshsl-2026-section-1aaa-girls-volleyball-rochester-minnesota-11-07-2026/event/0600655D97B35BCF",
+   "type": "sports"
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Professional Championship Bull Riding",
+   "date": "2026-11-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/professional-championship-bull-riding-la-crosse-wisconsin-11-07-2026/event/070064EFCC945CC0",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Sawyer Brown \"The Boys And Me Live\" Tour",
+   "date": "2026-11-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/sawyer-brown-the-boys-and-me-welch-minnesota-11-07-2026/event/060064F005D0C350",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Golden Girls: The Laughs Continue",
+   "date": "2026-11-08",
+   "time": "14:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Nurse Blake: But Did You Die? Tour",
+   "date": "2026-11-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nurse-blake-but-did-you-die-rochester-minnesota-11-12-2026/event/0600648AC9B9AEA1",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Crowder",
+   "date": "2026-11-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/crowder-rochester-minnesota-11-13-2026/event/0600652EC41FB3F1",
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Peter Antoniou",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/peter-antoniou-welch-minnesota-11-13-2026/event/06006506ECC05D68",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Ho-Chunk Gaming Black River Falls",
+   "title": "Neal McCoy",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/neal-mccoy-black-river-falls-wisconsin-11-13-2026/event/070064EED701590A",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Stadium",
+   "title": "UW–La Crosse Eagles vs Wisconsin Platteville Pioneers",
+   "date": "2026-11-14",
+   "time": "12:00:00",
+   "url": "https://uwlathletics.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "WIAC Network"
+    ]
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Cirque Musica Holiday Wonderland",
+   "date": "2026-11-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/cirque-musica-holiday-wonderland-rochester-minnesota-11-18-2026/event/06006517751A3491",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T00:13:36.888Z",
+    "from": 44.65
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Nurse John: Against Medical Advice Tour",
+   "date": "2026-11-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-tour-rochester-minnesota-11-19-2026/event/060064A79DB7C7C8",
+   "type": "arts"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "The Wood Brothers",
+   "date": "2026-11-20",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-wood-brothers-rochester-minnesota-11-20-2026/event/060064FCA1DDAF5D",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T00:40:52.617Z",
+    "from": 57.2
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Roots and Boots - 90's Electric Throwdown",
+   "date": "2026-11-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/roots-and-boots-90s-electric-throwdown-welch-minnesota-11-20-2026/event/0600650DEF2B22EC",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-21",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-21",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-21",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-21",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-21",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-21",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-21",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-21",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Six (Touring)",
+   "date": "2026-11-21",
+   "time": "13:30:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-21",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-21",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-21",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-21",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Six (Touring)",
+   "date": "2026-11-21",
+   "time": "19:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-22",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-22",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-22",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-22",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-22",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-22",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-22",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-22",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-22",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-22",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Reserved Luxury Seating",
+   "date": "2026-11-22",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-22",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Six (Touring)",
+   "date": "2026-11-22",
+   "time": "18:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-25",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-25",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-25",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-25",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-26",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-26",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-26",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-26",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-26",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-26",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-26",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-26",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-27",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-27",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-27",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-27",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-27",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-27",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-27",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-27",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-27",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-27",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-27",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-27",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Them Coulee Boys",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-28",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-28",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-28",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-28",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-28",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-28",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-28",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-28",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-28",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-28",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-28",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-28",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-29",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-29",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-29",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-29",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-29",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-29",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-29",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-29",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Wizards of Winter",
+   "date": "2026-11-29",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/wizards-of-winter-rochester-minnesota-11-29-2026/event/0600654E81103EF9",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:32:44.088Z",
+    "from": 37.7
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-11-29",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-11-29",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-11-29",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-11-29",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-02",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-02",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-02",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-02",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-03",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-03",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-03",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-03",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-04",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-04",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-04",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-04",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Tyler Henry - The Hollywood Medium: An Evening of Hope and Healing",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tyler-henry-the-hollywood-medium-an-welch-minnesota-12-04-2026/event/06006531F7FDFDDE",
+   "age21": true
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Rochester Dance Company presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/rochester-dance-company-presents-the-nutcracker-rochester-minnesota-12-05-2026/event/06006546A09A981D",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T01:48:49.981Z",
+    "from": 25.15
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Rochester Dance Company presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/rochester-dance-company-presents-the-nutcracker-rochester-minnesota-12-05-2026/event/06006546A0A09827",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T01:49:10.219Z",
+    "from": 25.15
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-06",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-06",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-06",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-06",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Rochester Dance Company presents The Nutcracker",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/rochester-dance-company-presents-the-nutcracker-rochester-minnesota-12-06-2026/event/06006546A0A39834",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:35:05.499Z",
+    "from": 25.15
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-09",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-09",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-09",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-09",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-10",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-10",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-10",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-10",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bert Kreischer: Permission To Party",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bert-kreischer-permission-to-party-la-crosse-wisconsin-12-11-2026/event/0700647EDC4461DF",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:38:37.565Z",
+    "from": 46.15
+   }
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Love Actually Live in Concert",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/love-actually-live-in-concert-rochester-minnesota-12-11-2026/event/060064F17FA25C6E",
+   "type": "movie",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:38:57.729Z",
+    "from": 56.55
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Aaron Lewis And The Stateliners: 2026 American Tour",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/aaron-lewis-and-the-stateliners-2026-welch-minnesota-12-11-2026/event/060064E8FE5448D4",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-12",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-12",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-12",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-12",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-12",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-12",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-12",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-12",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Chippewa Valley Symphony Orchestra: A Classical Christmas",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-12",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-12",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-12",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-12",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "World Ballet Company: The Nutcracker with a Live Orchestra ",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-with-rochester-minnesota-12-12-2026/event/06006488ADC3D9F1",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:02:48.177Z",
+    "from": 105.9
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-13",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-13",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-13",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-13",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-13",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-13",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-13",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-13",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-13",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-13",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-13",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-13",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "The Oak Ridge Boys: Christmas 2026",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-oak-ridge-boys-christmas-2026-rochester-minnesota-12-13-2026/event/06006523E005FC01",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:29:41.278Z",
+    "from": 50.25
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-16",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-16",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-16",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-16",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-17",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-17",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-17",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-17",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Home Free: Coming Home For The Holidays",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/home-free-coming-home-for-the-welch-minnesota-12-18-2026/event/060064FE44976DAB",
+   "type": "concert"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-19",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-19",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-19",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-19",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-20",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-20",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Lazy River Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/lazy-river-reserved-luxury-seating-tickets-4YFKJN?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Slide Pool Reserved Luxury Seating",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/slide-pool-reserved-luxury-seating-tickets-SVDK8N?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Blue Violin's Retro Rock & Roll Christmas: An 80's Holiday Spectacular",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-christmas-rochester-minnesota-12-21-2026/event/0600652BDC211C91",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:57:15.766Z",
+    "from": 47.8
+   }
+  }
+ ]
+}
