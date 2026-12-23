@@ -1,0 +1,583 @@
+{
+ "events": [
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Minnesota Wilderness",
+   "date": "2026-10-09",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Minnesota Wilderness",
+   "date": "2026-10-10",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Minnesota Wilderness",
+   "date": "2026-10-11",
+   "time": "16:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Parlor In The Round",
+   "date": "2026-10-15",
+   "time": "18:30",
+   "url": "https://www.eventbrite.com/e/parlor-in-the-round-tickets-1994714434570",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Volleyball vs Northwest Nazarene - Pink Night, presented by Aurora Integrated Oncology Foundation",
+   "date": "2026-10-15",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8000&sport_id=12",
+   "type": "sports"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. Lake Superior State Lakers Hockey",
+   "date": "2026-10-16",
+   "time": "18:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "Harlem Globetrotters",
+   "date": "2026-10-16",
+   "time": "19:00:00",
+   "url": "https://thealaskaairlinescenter.com/events-tickets/calendar/",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "Harlem Globetrotters",
+   "date": "2026-10-17",
+   "time": "14:00:00",
+   "url": "https://thealaskaairlinescenter.com/events-tickets/calendar/",
+   "type": "sports"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. Lake Superior State Lakers Hockey",
+   "date": "2026-10-17",
+   "time": "15:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Volleyball vs Central Washington - Pack The House - Green Out - presented by Premera",
+   "date": "2026-10-17",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8001&sport_id=12",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Wisconsin Windigo",
+   "date": "2026-10-17",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Jams For Fams Halloween",
+   "date": "2026-10-18",
+   "time": "10:00",
+   "url": "https://www.eventbrite.com/e/jams-for-fams-halloween-tickets-1999619936057",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Jams For Fams Halloween",
+   "date": "2026-10-18",
+   "time": "13:00",
+   "url": "https://www.eventbrite.com/e/jams-for-fams-halloween-tickets-2000322296837",
+   "type": "concert"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-10-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-10-22-2026/event/0F006523B41EAE5B",
+   "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Vitamin Come(D)y: Beth Stelling",
+   "date": "2026-10-23",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/vitamin-comedy-beth-stelling-tickets-1998453361802",
+   "type": "concert"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "APOA presents, Ricochet",
+   "date": "2026-10-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/apoa-presents-ricochet-anchorage-alaska-10-23-2026/event/0F006542BEA5B8BA",
+   "type": "concert"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Kenai River Brown Bears",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-10-29",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-10-29-2026/event/0F006523B420AE63",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Volleyball vs Alaska Fairbanks - Trick-or-Treat with the Seawolves, presented by Gci",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8004&sport_id=12",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Kenai River Brown Bears",
+   "date": "2026-10-30",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Season Of The Witch Dance Party",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://www.eventbrite.com/e/season-of-the-witch-dance-party-tickets-2002091311006",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Volleyball vs Saint Martin's - Kids (12 & under) Free Admission, courtesy Anthc",
+   "date": "2026-11-05",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8005&sport_id=12",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Men's Basketball vs Evergreen State - Slam Dunk Into Higher Education, presented by Premera",
+   "date": "2026-11-06",
+   "time": "11:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8092&sport_id=2",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs College of Idaho",
+   "date": "2026-11-06",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8047&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Minnesota Mallards",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs College of Idaho",
+   "date": "2026-11-07",
+   "time": "14:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8048&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Men's Basketball vs Evergreen State",
+   "date": "2026-11-07",
+   "time": "16:15",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8093&sport_id=2",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Minnesota Mallards",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Volleyball vs Western Oregon - Senior Night",
+   "date": "2026-11-07",
+   "time": "19:15",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8006&sport_id=12",
+   "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Legacy: A Drag Experience featuring Jaida Essence Hall",
+   "date": "2026-11-07",
+   "time": "20:00",
+   "url": "https://www.eventbrite.com/e/legacy-a-drag-experience-featuring-jaida-essence-hall-tickets-2001079428438",
+   "type": "concert"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "1st Tap: Blackwater Railroad Company",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://www.eventbrite.com/e/1st-tap-blackwater-railroad-company-tickets-2001090294940",
+   "type": "concert"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Parlor In The Round",
+   "date": "2026-11-19",
+   "time": "18:30",
+   "url": "https://www.eventbrite.com/e/parlor-in-the-round-tickets-1994716201856",
+   "type": "concert"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Springfield Jr. Blues",
+   "date": "2026-11-19",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-11-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-11-19-2026/event/0F006523B423AE69",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-17T00:14:19.484Z",
+    "from": 25.25
+   }
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Vitamin Come(D)y: Sam Miller",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/vitamin-comedy-sam-miller-tickets-1999061680299",
+   "type": "concert"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Springfield Jr. Blues",
+   "date": "2026-11-20",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Seattle vs Chicago State",
+   "date": "2026-11-21",
+   "time": "17:15",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8052&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Springfield Jr. Blues",
+   "date": "2026-11-21",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Louisville",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8053&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Seattle vs #3 Louisville (title game)",
+   "date": "2026-11-22",
+   "time": "14:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8054&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Chicago State (3rd-place game)",
+   "date": "2026-11-22",
+   "time": "16:30",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8055&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "Anchorage Wolverines vs Kenai River Brown Bears",
+   "date": "2026-11-25",
+   "time": "19:00:00",
+   "url": "https://tickets.anchoragewolverines.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "7th Annual Holiday Market",
+   "date": "2026-11-27",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Benedictine Mesa",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8056&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "7th Annual Holiday Market",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Benedictine Mesa",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8057&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "7th Annual Holiday Market",
+   "date": "2026-11-29",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-12-03-2026/event/0F006523B426AE71",
+   "type": "sports"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. Alaska-Fairbanks Nanooks Hockey",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. Alaska-Fairbanks Nanooks Hockey",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Jams For Fams Pajama Jam",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://www.eventbrite.com/e/jams-for-fams-pajama-jam-tickets-2002095027121",
+   "type": "concert"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "Gingerbread House Party 2026",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-12-10-2026/event/0F006523B429AE75",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:48:39.702Z",
+    "from": 25.25
+   }
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Vitamin Come(D)y: Shane Torres",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/vitamin-comedy-shane-torres-tickets-1999063506762",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Men's Basketball vs Sul Ross State",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8100&sport_id=2",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "Alaska Anchorage Seawolves Mens Basketball vs. Sul Ross State Lobos Mens Basketball",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://thealaskaairlinescenter.com/events-tickets/calendar/"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. LIU Sharks Mens Ice Hockey",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Atwood Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.alaskapac.org",
+   "type": "concert"
+  },
+  {
+   "venue": "Atwood Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.alaskapac.org",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Men's Basketball vs Sul Ross State",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8101&sport_id=2",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "Alaska Anchorage Seawolves Mens Basketball vs. Sul Ross State Lobos Mens Basketball",
+   "date": "2026-12-12",
+   "time": "15:00:00",
+   "url": "https://thealaskaairlinescenter.com/events-tickets/calendar/"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. LIU Sharks Mens Ice Hockey",
+   "date": "2026-12-12",
+   "time": "17:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Atwood Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.alaskapac.org",
+   "type": "concert"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "Dickens Brunch at 49th State Brewing",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Embry-Riddle (Ariz.) - Kids (12 & under) Free Admission, courtesy Anthc",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8060&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Gymnastics vs Green & Gold Meet (ex.) - Free Admission",
+   "date": "2026-12-15",
+   "time": "15:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8126&sport_id=9",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Embry-Riddle (Ariz.) - Kids (12 & under) Free Admission, courtesy Anthc",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8061&sport_id=7",
+   "type": "sports"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-12-17-2026/event/0F006523B42BAE7B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:22:15.217Z",
+    "from": 25.25
+   }
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Missouri S&T",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8062&sport_id=7",
+   "type": "sports"
+  }
+ ]
+}
