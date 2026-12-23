@@ -8153,6 +8153,123 @@
     "checked": "2026-12-20T08:25:49.126Z",
     "from": 18.8
    }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Never Die Young - A James Taylor Show",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://bellyup.com/calendar/14300534/never-die-young-the-james-taylor-and-carole-king-holiday-show",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Buckethead",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14265074/buckethead/",
+   "type": "concert"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-22",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-22-2026/event/0A0064B6BEC2A3E2",
+   "type": "arts"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "San Diego State Aztecs Mens Basketball vs. LIU Brooklyn Men's Basketball",
+   "date": "2026-12-22",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/san-diego-state-aztecs-mens-basketball-san-diego-california-12-22-2026/event/0A00654CC50A7BEF",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:57:55.946Z",
+    "from": 11
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-22",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-22-2026/event/0A006529A3147C04",
+   "tickets": {
+    "box": 12346,
+    "resale": 0,
+    "checked": "2026-12-20T20:57:58.343Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-22",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-22",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-22",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-22-2026/event/0A0064B6BEBDA3DE",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Never Die Young - The James Taylor and Carole King Holiday Show",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/never-die-young-belly-up-tickets/14300534",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:18:35.937Z",
+    "from": 34.3
+   }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Buckethead",
+   "date": "2026-12-22",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/buckethead-music-box-tickets/14265074",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:18:37.688Z",
+    "from": 63.55
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "The Hemogoblins, The Saint Nicks, Seatherny",
+   "date": "2026-12-22",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/the-hemogoblins-the-saint-nicks-seatherny/711244?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
