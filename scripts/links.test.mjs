@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanUrl, fixLinks, formerLinks, repointMoved, venueLinks, guardLinks, hijackVerdict, siteOf, HIJACK } from './links.mjs';
+import { cleanUrl, fixLinks, cityHistory, formerLinks, repointMoved, venueLinks, guardLinks, hijackVerdict, siteOf, HIJACK } from './links.mjs';
 
 test('cleanUrl gives a bare host a scheme, unwraps urldefense and drops what is not a web link', () => {
   assert.equal(cleanUrl('purchase.chautauqua.com/EventAvailability?WebEventId=CCH102426'), 'https://purchase.chautauqua.com/EventAvailability?WebEventId=CCH102426');
@@ -174,4 +174,16 @@ test('guardLinks blanks a hijacked venue link and every row on that domain, past
   calls.length = 0;
   await guardLinks({ city: { venues: { Hall: { url: 'https://hall.example/events' } } }, rows: [], fetchImpl, today: '2026-11-09', record: out.record, log: () => {} });
   assert.deepEqual(calls, []);
+});
+
+test('cityHistory reads the city file of the shared repo when the build names it, and the folder itself otherwise', () => {
+  assert.deepEqual(cityHistory('/build/omaha', { HISTORY_REPO: '/repo', CITY: 'omaha' }), { cwd: '/repo', file: 'cities/omaha/site/city.js' });
+  assert.deepEqual(cityHistory('/build/omaha', { CITY: 'omaha' }), { cwd: '/build/omaha' });
+  assert.deepEqual(cityHistory('/build/omaha', {}), { cwd: '/build/omaha' });
+});
+
+test('the porn pattern passes the band Porno for Pyros and still catches the real words', () => {
+  const porn = new RegExp(HIJACK.porn, 'i');
+  assert.equal(porn.test('I would work bass for porno for pyros and the stooges'), false);
+  for (const s of ['free porno videos', 'porn', 'pornhub', 'Porno for Pyros and porn']) assert.equal(porn.test(s), true, s);
 });

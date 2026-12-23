@@ -76,6 +76,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           ALLOW_NO_ARCHIVE: ${{ inputs.first_build && '1' || '' }}
+          HISTORY_REPO: ${{ github.workspace }}
         run: node scripts/fetch-events.mjs
       - name: The rest of the city for a neighbourhood's Map view
         working-directory: ${{ env.DIR }}

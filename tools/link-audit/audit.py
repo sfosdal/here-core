@@ -59,7 +59,7 @@ def check(url):
                 final = urljoin(final, m.group(1))
             if r.status_code in (404, 410):
                 return {"read": True, "status": r.status_code, "final": final, "flags": ["dead"]}
-            if r.status_code >= 400:
+            if r.status_code >= 400 or r.status_code == 202:
                 last = {"read": False, "status": r.status_code, "final": final}
                 time.sleep(3)
                 continue

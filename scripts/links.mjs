@@ -77,6 +77,8 @@ export function venueLinks(city) {
   return out;
 }
 
+export const cityHistory = (cwd, env = process.env) => (env.HISTORY_REPO && env.CITY ? { cwd: env.HISTORY_REPO, file: `cities/${env.CITY}/site/city.js` } : { cwd });
+
 export function formerLinks({ cwd = '.', file = 'site/city.js', git = (args) => execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 256e6 }), log = console.log } = {}) {
   const out = new Map();
   let shas = [];
@@ -115,7 +117,7 @@ export function repointMoved(rows, former, city) {
 }
 
 export const HIJACK = {
-  porn: String.raw`\b(porn\w*|hentai|xvideos|xhamster|sex (videos?|cams?|chat)|cam ?girls|adult videos?)\b|порн|порево`,
+  porn: String.raw`\b(porn(?!o for pyros)\w*|hentai|xvideos|xhamster|sex (videos?|cams?|chat)|cam ?girls|adult videos?)\b|порн|порево`,
   gambling: String.raw`\b(slot ?gacor|gacor|togel|judi (online|bola|slot)|situs (slot|judi|toto)|maxwin|rtp (live|slot)|sbobet|bandar (togel|judi)|slot ?(online|88|777)|casino online|1xbet|mostbet)\b`,
   parked: String.raw`(this domain (is|may be) for sale|buy this domain|domain is for sale|hugedomains|afternic|sedoparking|parkingcrew|bodis\.com|is parked free)`,
 };

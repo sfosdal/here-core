@@ -2,7 +2,7 @@ import { writeFileSync, readFileSync } from 'node:fs';
 import { buildIcs } from './ics.mjs';
 import * as citySources from './sources.mjs';
 import { mergeWithArchive, unionArchives, eventKey, dropClashes, keepQuietVenues, capUpcoming } from './merge.mjs';
-import { fixLinks, formerLinks, repointMoved, guardLinks } from './links.mjs';
+import { fixLinks, cityHistory, formerLinks, repointMoved, guardLinks } from './links.mjs';
 import { fileURLToPath } from 'node:url';
 import { calmTitle, isNotice, dropAddOns } from './titles.mjs';
 import { applySchedules } from './schedules.mjs';
@@ -212,7 +212,7 @@ export async function build(cfg = {}) {
   if (liveArchive === null) console.error('Live feed unreadable — building on the archive branch copy');
   if (branchArchive === null) console.error('Archive branch unreadable — building on the live feed alone');
   const archived = unionArchives(liveArchive || [], branchArchive || []);
-  const former = formerLinks({ cwd: fileURLToPath(new URL('..', import.meta.url)) });
+  const former = formerLinks(cityHistory(fileURLToPath(new URL('..', import.meta.url))));
   const movedPast = repointMoved(archived, former, CITY);
   if (movedPast) console.log(`Moved links: ${movedPast} archived rows carried a link their venue no longer has`);
   console.log(`Archive: ${(liveArchive || []).length} events in the live feed, ${(branchArchive || []).length} on the archive branch, ${archived.length} in the union`);
