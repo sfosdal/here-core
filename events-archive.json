@@ -7361,6 +7361,33 @@
      "SCRIPPS"
     ]
    }
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "UNLV Rebels Mens Basketball vs. Cal Poly Mustangs Mens Basketball",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Terry Fator: A Very Terry Christmas",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/terry-fator-a-very-terry-christmas-las-vegas-nevada-12-22-2026/event/17006529A803A022",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T01:13:33.151Z",
+    "from": 52.87
+   }
   }
  ]
 }
