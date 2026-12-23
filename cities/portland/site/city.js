@@ -16,7 +16,7 @@
       club: 'Portland Thorns FC', opens: 'March', wiki: { title: 'Portland Thorns FC' } },
     { slug: 'winterhawks', label: 'Winterhawks', name: 'Portland Winterhawks', abbr: 'POR', re: /winterhawks/i, sport: 'hockey', venue: 'Veterans Memorial Coliseum', colors: ['#000000', '#c8102e'],
       season: { kind: 'hockeytech', league: 'whl', key: '41b145a848f4bd67', id: 208, leagueName: 'WHL' }, form: { kind: 'hockeytech', league: 'whl', key: '41b145a848f4bd67', id: 208 },
-      logo: 'https://assets.leaguestat.com/whl/logos/208.png', schedule: 'https://winterhawks.com/schedule',
+      logo: 'https://assets.leaguestat.com/whl/logos/208.png', schedule: 'https://chl.ca/whl-winterhawks/schedule/',
       club: 'Portland Winterhawks', opens: 'late September', wiki: { title: 'Portland Winterhawks', club: true } },
     { slug: 'hops', label: 'Hops', name: 'Hillsboro Hops', abbr: 'HIL', re: /hillsboro hops|\bhops\b/i, sport: 'baseball', venue: 'Hops Ballpark', colors: ['#1b365d', '#6cc24a'],
       season: { kind: 'mlb', id: 419, sportId: 13 }, form: { kind: 'milb', id: 419, league: 126, leagueName: 'Northwest League' },

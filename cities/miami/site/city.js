@@ -131,8 +131,8 @@
       type: 'concert',
       cssVar: '--v-fillmore',
       color: '#9fea86',
-      url: 'https://www.fillmoremb.com/',
-      tm: { id: 'KovZpZAEkedA', match: 'fillmore', fallbackUrl: 'https://www.fillmoremb.com/', exclude: /parking|vip (add-on|upgrade|package)/i },
+      url: 'https://www.fillmore-miami.com/shows',
+      tm: { id: 'KovZpZAEkedA', match: 'fillmore', fallbackUrl: 'https://www.fillmore-miami.com/shows', exclude: /parking|vip (add-on|upgrade|package)/i },
       alias: /fillmore miami beach|jackie gleason theater/i,
     },
     'Watsco Center': {

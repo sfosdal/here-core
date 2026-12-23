@@ -36,9 +36,9 @@
       type: 'concert',
       cssVar: '--v-resch',
       color: '#86eaa7',
-      url: 'https://www.reschcenter.com/events',
+      url: 'https://www.reschcomplex.com/events/venue/resch-center-green-bay-wi',
       icon: 'marks/venues/reschcenter.com.png',
-      tm: { id: 'KovZpZAal6lA', match: 'resch center', fallbackUrl: 'https://www.reschcenter.com/events', exclude: /parking/i },
+      tm: { id: 'KovZpZAal6lA', match: 'resch center', fallbackUrl: 'https://www.reschcomplex.com/events/venue/resch-center-green-bay-wi', exclude: /parking/i },
       alias: /resch center/i,
     },
     'Lambeau Field': {
@@ -58,9 +58,9 @@
       type: 'community',
       cssVar: '--v-expo',
       color: '#eae186',
-      url: 'https://www.reschexpo.com/events',
+      url: 'https://www.reschcomplex.com/events/venue/resch-expo',
       icon: 'marks/venues/reschexpo.com.png',
-      tm: { id: 'KovZ917AY1x', match: 'resch expo', fallbackUrl: 'https://www.reschexpo.com/events', exclude: /parking/i },
+      tm: { id: 'KovZ917AY1x', match: 'resch expo', fallbackUrl: 'https://www.reschcomplex.com/events/venue/resch-expo', exclude: /parking/i },
       alias: /resch expo/i,
     },
     'Meyer Theatre': {

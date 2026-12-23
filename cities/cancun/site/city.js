@@ -15,7 +15,7 @@
     { slug: 'elcalor', label: 'El Calor', name: 'El Calor de Cancún', abbr: 'CAL', re: /\bel calor\b/i, sport: 'basketball', venue: 'Poliforum Benito Juárez', colors: ['#f7941d', '#b5121b'],
       season: { kind: 'lnbp', id: 47 }, form: { kind: 'lnbp', id: 47 },
       inject: { url: 'https://www.facebook.com/profile.php?id=61557431365955' },
-      logo: 'https://lnbpback.truewisdom.co/uploads/team/logo/e90600851abba86ac6fd7f6ecfa065b5.png', schedule: 'https://lnbp.mx/calendar.html',
+      logo: 'https://lnbpback.truewisdom.co/uploads/team/logo/e90600851abba86ac6fd7f6ecfa065b5.png', schedule: 'https://www.lnbp.mx/calendario',
       club: 'El Calor de Cancún', opens: 'August', wiki: { title: 'El Calor de Cancún', club: true } },
   ];
 

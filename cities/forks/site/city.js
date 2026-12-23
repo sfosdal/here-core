@@ -118,9 +118,9 @@
       type: 'concert',
       cssVar: '--v-littlecreek',
       color: '#ea8686',
-      url: 'https://littlecreek.com/event-center-2/',
+      url: 'https://littlecreek.com/entertainment/shows',
       icon: 'marks/venues/littlecreek.com.png',
-      tm: { id: 'KovZpaG_ee', match: 'skookum creek', fallbackUrl: 'https://littlecreek.com/event-center-2/' },
+      tm: { id: 'KovZpaG_ee', match: 'skookum creek', fallbackUrl: 'https://littlecreek.com/entertainment/shows' },
       alias: /little creek|skookum creek event/i,
     },
   };

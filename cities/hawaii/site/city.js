@@ -183,7 +183,7 @@
       type: 'concert',
       cssVar: '--v-bluenote',
       color: '#eaa786',
-      url: 'https://www.bluenotehawaii.com/',
+      url: 'https://www.bluenotejazz.com/hawaii/shows/',
       icon: 'marks/venues/bluenotehawaii.com.png',
     },
     "Hula's Bar & Lei Stand": {
