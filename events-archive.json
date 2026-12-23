@@ -1,0 +1,4776 @@
+{
+ "events": [
+  {
+   "venue": "Cactus Club",
+   "title": "Gyedu-Blay Ambolley",
+   "date": "2026-10-01",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/gyedu-blay-ambolley-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "American Family Field",
+   "title": "Los Angeles Dodgers at Milwaukee Brewers: NLCS (Home Game 2)",
+   "date": "2026-10-12",
+   "time": "16:00:00",
+   "url": "https://www.mlb.com/brewers/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FOX / FOX ONE"
+    ],
+    "radio": [
+     "ESPN Radio",
+     "WTMJ 620"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Earl Sweatshirt w/ MIKE",
+   "date": "2026-10-12",
+   "time": "19:00:00",
+   "url": "http://www.thecomplexslc.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Robin Trower",
+   "date": "2026-10-13",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "DERAPS",
+   "date": "2026-10-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/deraps-shank-hall-tickets/14255374",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Chicago Bulls",
+   "date": "2026-10-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-chicago-bulls-milwaukee-wisconsin-10-14-2026/event/07006507EAFDDBB7",
+   "type": "sports"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Jazz At Lincoln Center Orchestra",
+   "date": "2026-10-14",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jazz-at-lincoln-center-orchestra-milwaukee-wisconsin-10-14-2026/event/0700651F9CA120EE",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Stanley Simmons",
+   "date": "2026-10-14",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Hey, Nothing ??? The Hound Tour",
+   "date": "2026-10-14",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Jazz At Lincoln Center Orchestra",
+   "date": "2026-10-15",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jazz-at-lincoln-center-orchestra-milwaukee-wisconsin-10-15-2026/event/0700651F9C9D20EA",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Undertale Symphony",
+   "date": "2026-10-15",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Joe Stamm",
+   "date": "2026-10-15",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/joe-stamm-shank-hall-tickets/14217154",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Colorado Eagles",
+   "date": "2026-10-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-colorado-eagles-milwaukee-wisconsin-10-16-2026/event/07006515F86BE0D8",
+   "type": "sports"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Florentine Opera: La Traviata",
+   "date": "2026-10-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/florentine-opera-la-traviata-milwaukee-wisconsin-10-16-2026/event/07006457A8365CC8",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Ben Schwartz",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "W.A.S.P.",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Dadi Freyr",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "AFI",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Will Dempsey",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/will-dempsey-shank-hall-tickets/14272624",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "The Toxhards",
+   "date": "2026-10-16",
+   "time": "20:00:00",
+   "url": "https://xrayarcade.com/"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Slayground Mke Presents: Blood Ball - Ages 18+",
+   "date": "2026-10-16",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Leanne Morgan",
+   "date": "2026-10-17",
+   "time": "16:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Josh Johnson",
+   "date": "2026-10-17",
+   "time": "17:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Edgar Sandoval",
+   "date": "2026-10-17",
+   "time": "17:00:00",
+   "url": "https://www.ticketweb.com/event/edgar-sandoval-shank-hall-tickets/15023723"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Colorado Eagles",
+   "date": "2026-10-17",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-colorado-eagles-milwaukee-wisconsin-10-17-2026/event/07006515F870E0DB",
+   "type": "sports"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Leanne Morgan",
+   "date": "2026-10-17",
+   "time": "19:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "WeTouchGrass presents: Anime Rave (18 and Over)",
+   "date": "2026-10-17",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Josh Johnson",
+   "date": "2026-10-17",
+   "time": "20:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Edgar Sandoval",
+   "date": "2026-10-17",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/edgar-sandoval-shank-hall-tickets/15023743"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "The Sponges",
+   "date": "2026-10-17",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Florentine Opera: La Traviata",
+   "date": "2026-10-18",
+   "time": "14:30:00",
+   "url": "https://www.ticketmaster.com/florentine-opera-la-traviata-milwaukee-wisconsin-10-18-2026/event/07006459A588BC8A",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Roger Clyne and The Peacemakers",
+   "date": "2026-10-18",
+   "time": "15:00:00",
+   "url": "https://www.ticketweb.com/event/roger-clyne-and-the-peacemakers-shank-hall-tickets/14166944",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Big Head Todd & the Monsters",
+   "date": "2026-10-18",
+   "time": "19:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Christone Ingram",
+   "date": "2026-10-18",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Indigo Girls w/ Linda Perry",
+   "date": "2026-10-19",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Beat",
+   "date": "2026-10-19",
+   "time": "19:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Lords of Acid",
+   "date": "2026-10-19",
+   "time": "19:30:00",
+   "url": "https://www.pabsttheatergroup.com/events/detail/lords-of-acid-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Duane Betts & Palmetto Motel",
+   "date": "2026-10-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/duane-betts-palmetto-motel-shank-hall-tickets/14849103",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "My Hero Academia in Concert",
+   "date": "2026-10-20",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "movie"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-10-20",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-10-20-2026/event/0700652FBE0043B6"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-20",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-20-2026/event/070064D7D01169AB",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Dogstar",
+   "date": "2026-10-20",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Seth Walker",
+   "date": "2026-10-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/seth-walker-shank-hall-tickets/14273334",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-10-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-10-21-2026/event/0700652FBE0543BB"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-21-2026/event/070064D7D01769B1",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Sylvan Esso",
+   "date": "2026-10-21",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Ryan Bingham w/ The Texas Gentlemen",
+   "date": "2026-10-21",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Windborne",
+   "date": "2026-10-21",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/windborne-shank-hall-tickets/14196254",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-10-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-10-22-2026/event/0700652FBE0C43BF"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-22-2026/event/070064D7D01C69BD",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Marshall Charloff & The Purple Xperience",
+   "date": "2026-10-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/marshall-charloff-the-purple-xperience-milwaukee-wisconsin-10-22-2026/event/070060CABD2F2289",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:47:08.582Z"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Randy Feltface",
+   "date": "2026-10-22",
+   "time": "21:30:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "arts"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Chicago Bulls",
+   "date": "2026-10-23",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-chicago-bulls-milwaukee-wisconsin-10-23-2026/event/07006507EB08DBD1",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "American Family Field",
+   "title": "Tampa Bay Rays at Milwaukee Brewers: World Series (Home Game 1)",
+   "date": "2026-10-23",
+   "time": "19:00:00",
+   "url": "https://www.mlb.com/brewers/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FOX / FOX ONE"
+    ],
+    "radio": [
+     "ESPN Radio",
+     "WTMJ 620"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "The Wrecks - Finally : OUTSIDE Tour",
+   "date": "2026-10-23",
+   "time": "19:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "The WURKestra",
+   "date": "2026-10-23",
+   "time": "19:00:00",
+   "url": "https://www.themiramartheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-23-2026/event/070064D7D02269C1",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Widespread Panic",
+   "date": "2026-10-23",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Prince Daddy and The Hyena",
+   "date": "2026-10-23",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Rod Tuffcurls and The Bench Press",
+   "date": "2026-10-23",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Zacarias Ferreira",
+   "date": "2026-10-23",
+   "time": "20:30:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-24",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-24-2026/event/070064D7D02E69C8",
+   "type": "arts"
+  },
+  {
+   "venue": "American Family Field",
+   "title": "Tampa Bay Rays at Milwaukee Brewers: World Series (Home Game 2)",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://www.mlb.com/brewers/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FOX / FOX ONE"
+    ],
+    "radio": [
+     "ESPN Radio",
+     "WTMJ 620"
+    ]
+   }
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Milo Rossi - Ages 13+",
+   "date": "2026-10-24",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-10-24",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-10-24-2026/event/0700652FBDF543AC"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-24",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-24-2026/event/070064D7D02869C4",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Widespread Panic",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Zoso The Ultimate Led Zeppelin Experience",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Dylan Scott",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "In Her Own Words x Every Avenue",
+   "date": "2026-10-24",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/in-her-own-words-x-shank-hall-tickets/14919153",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Control Room Vol. 4 [Halloween Edition]",
+   "date": "2026-10-24",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Michigan State University Men's Basketball",
+   "date": "2026-10-25",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-10-25-2026/event/07006534354D9316",
+   "type": "sports"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Chicago Wolves",
+   "date": "2026-10-25",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-chicago-wolves-milwaukee-wisconsin-10-25-2026/event/07006515F875E0E7",
+   "type": "sports"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-25",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-25-2026/event/070064D7D03A69CE",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-10-25",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/jersey-boys-touring-milwaukee-wisconsin-10-25-2026/event/070064D7D03469CC",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Widespread Panic",
+   "date": "2026-10-25",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Twiztid",
+   "date": "2026-10-25",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "She Wants Revenge",
+   "date": "2026-10-25",
+   "time": "20:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Indiana Pacers",
+   "date": "2026-10-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-indiana-pacers-milwaukee-wisconsin-10-26-2026/event/07006507EB0EDBDC",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Spite w/ Stick To Your Guns",
+   "date": "2026-10-26",
+   "time": "19:00:00",
+   "url": "https://www.therave.com/main.asp",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Wolfman Jack",
+   "date": "2026-10-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/wolfman-jack-shank-hall-tickets/14979333",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:47:08.582Z"
+  },
+  {
+   "venue": "American Family Field",
+   "title": "Brewers World Series Watch Party: Game 4",
+   "date": "2026-10-27",
+   "time": "17:00:00",
+   "url": "https://www.mlb.com/brewers/schedule"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": " Nosferatu Undead",
+   "date": "2026-10-27",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/-nosferatu-undead-shank-hall-tickets/14253924",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "The Parables Tour with Father Mike Schmitz",
+   "date": "2026-10-27",
+   "time": "19:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Old Crow Medicine Show",
+   "date": "2026-10-27",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-10-27",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Blue October",
+   "date": "2026-10-28",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/blue-october-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Videovomit Presents: A Nightmare On Elm Street",
+   "date": "2026-10-28",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/10/28/anightmareonelmstreet",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Trash Kickers • Home Going • Eric Blowtorch",
+   "date": "2026-10-28",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/trash-kickers-home-going-eric-blowtorch/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Houston Rockets",
+   "date": "2026-10-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-houston-rockets-milwaukee-wisconsin-10-28-2026/event/07006507EB13DBE8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Manitoba Moose",
+   "date": "2026-10-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-manitoba-moose-milwaukee-wisconsin-10-28-2026/event/07006515F87CE100",
+   "type": "sports"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Blue October",
+   "date": "2026-10-28",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Angel",
+   "date": "2026-10-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/angel-shank-hall-tickets/14255864",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:47:08.582Z"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Hot Ghouls Halloween",
+   "date": "2026-10-28",
+   "time": "20:30",
+   "url": "https://themiramartheatre.com/event/hot-ghouls-halloween/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "RØZ Presents: SE Está Haciendo Tarde",
+   "date": "2026-10-29",
+   "time": "",
+   "url": "https://www.therave.com/concert_details.asp?id=8373",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Rehash",
+   "date": "2026-10-29",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/rehash-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Stacked Like Pancakes / Space Monkey Mafia / Something to Do / Courtesy of Tim",
+   "date": "2026-10-29",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/10/29/skalloween",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Sweeping Promises • Youth Energy • Brief Candles",
+   "date": "2026-10-29",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/sweeping-promises/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "New Constellations",
+   "date": "2026-10-29",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8390",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Shakey Graves w/ Wild Pink",
+   "date": "2026-10-29",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Delicate Steve",
+   "date": "2026-10-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/delicate-steve-shank-hall-tickets/14966633",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Fright Night",
+   "date": "2026-10-29",
+   "time": "21:30",
+   "url": "https://themiramartheatre.com/event/fright-night/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Daniel Donato's Cosmic Country: Donato's Inferno",
+   "date": "2026-10-30",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/ddcc-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "American Family Insurance Amphitheater",
+   "title": "Milwaukee Brewers Championship Celebration",
+   "date": "2026-10-30",
+   "time": "09:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-brewers-championship-celebration-milwaukee-wisconsin-10-30-2026/event/0700655BD7306983"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Bullshit Nonsense / Siniu / Kittens??Kittens!! / Chaos Breeds Chaos",
+   "date": "2026-10-30",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/10/30/bullshitnonsense",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Stomach Book • Blind Equation • Vialice • i h8 it here • BussyKweenPowerTrip",
+   "date": "2026-10-30",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/stomach_book/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Sugar Skull",
+   "date": "2026-10-30",
+   "time": "19:00",
+   "url": "https://www.marcuscenter.org/event/sugar-skull/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Galantis",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8436",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Akeem Ali",
+   "date": "2026-10-30",
+   "time": "20:00:00",
+   "url": "https://www.deccalive.com/"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Emo Nite",
+   "date": "2026-10-30",
+   "time": "21:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8433",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "TVBOO [Night 1] w/ Twopercent, Ozztin",
+   "date": "2026-10-30",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/tvboo-twopercent-ozztin/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "TVBOO",
+   "date": "2026-10-30",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "It’s A 2000’s Party",
+   "date": "2026-10-30",
+   "time": "21:30",
+   "url": "https://www.therave.com/concert_details.asp?id=8438",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Project X",
+   "date": "2026-10-30",
+   "time": "22:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8475",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Daniel Donato's Cosmic Country: Donato's Inferno",
+   "date": "2026-10-31",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/ddcc-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Club Slayyy: Slayyyter + Hyperpop Halloween Party 🎃",
+   "date": "2026-10-31",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/club-slayyy-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Riso Basics with BearBear",
+   "date": "2026-10-31",
+   "time": "09:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/riso-basics-with-bearbear-2-2-2-2-2-2-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Trapper Schoepp's tribute to Tom Petty",
+   "date": "2026-10-31",
+   "time": "15:00:00",
+   "url": "https://www.ticketweb.com/event/trapper-schoepps-tribute-to-tom-shank-hall-tickets/14301774",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:47:08.582Z"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Cleveland Cavaliers",
+   "date": "2026-10-31",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-cleveland-cavaliers-milwaukee-wisconsin-10-31-2026/event/07006507EB19DBF3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "The Paradox",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8380",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Screamoween",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://shankhall.com/shows/738/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Outlander in Concert",
+   "date": "2026-10-31",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Perreo-ween Reggaeton Halloween Party",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8311",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "2026 Halloween Spooktacular",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://xrayarcade.com/calendar/2026/10/31/halloweenspooktacular",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "TVBOO [Night 2] w/ Mport, Twopercent b2b Ozztin",
+   "date": "2026-10-31",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/tvboo-mport/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "TVBOO",
+   "date": "2026-10-31",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Gabberland – Nonirar • r3algrl • Sero • DJ Maya",
+   "date": "2026-10-31",
+   "time": "23:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/gabberland-nonirar-r3algrl-sero-dj-maya/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Rocky Horror Picture Show: Original Cast Spooktacular!",
+   "date": "2026-11-01",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/rhps-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Chris Webby: Webby's Arcade Tour",
+   "date": "2026-11-01",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/chris-webby-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Warren Miller's Days Off",
+   "date": "2026-11-01",
+   "time": "17:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "movie"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sold Out! Big Ass Truck I.E. / Chamber / Mugshot / Surfaced / Backstabber",
+   "date": "2026-11-01",
+   "time": "17:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/01/bigasstruck",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Archer Oh • Integra Pink • Mala Mala",
+   "date": "2026-11-01",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/archer-oh-integra-pink/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Jonas Brothers: The Burning Up Tour All Over Again",
+   "date": "2026-11-01",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-milwaukee-wisconsin-11-01-2026/event/0700650DFC2127EB",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Sophie Hunter",
+   "date": "2026-11-01",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/events/detail/sophie-hunter-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Radiator Hospital / Noun / Bad Crime",
+   "date": "2026-11-02",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/02/radiatorhospital",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Mercyhurst Lakers Mens Basketball",
+   "date": "2026-11-02",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-11-02-2026/event/0700653435529318",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Claudio Simonetti's Goblin",
+   "date": "2026-11-02",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8431",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Free Throw & Microwave",
+   "date": "2026-11-02",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8391",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Billy Prine presents Songs and Stories of John Prine",
+   "date": "2026-11-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/billy-prine-presents-songs-and-shank-hall-tickets/14216114",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-12T01:47:08.582Z"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "SOMBR",
+   "date": "2026-11-03",
+   "time": "",
+   "url": "https://www.fiservforum.com/events/detail/sombr",
+   "type": "sports"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Ho99o9 / N8NOFACE / Slay Squad",
+   "date": "2026-11-03",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/03/ho99o9",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "SOMBR - You Are The Reason Tour",
+   "date": "2026-11-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sombr-you-are-the-reason-tour-milwaukee-wisconsin-11-03-2026/event/07006488DF476E7D",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Oldtimer • Rightwards • Oh Well, Okay • Rainbow Cobra",
+   "date": "2026-11-03",
+   "time": "19:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/oldtimer-rightwards-oh-well-okay-rainbow-cobra/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Adam Ezra Group",
+   "date": "2026-11-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/adam-ezra-group-shank-hall-tickets/14854403",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-11-03",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Charlie Parr: Rooming House Fall Tour 2026",
+   "date": "2026-11-04",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/charlie-parr-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Blitzkid / The Grovelers / Ratbatspider",
+   "date": "2026-11-04",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/04/blitzkid",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Waterparks (night 1)",
+   "date": "2026-11-04",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8425",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Steve Forbert",
+   "date": "2026-11-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/steve-forbert-shank-hall-tickets/14351454",
+   "type": "concert"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "Pick ‘n Save, Metro Market, and Mariano’s: Caring for our Communities",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://www.eventbrite.com/e/pick-n-save-metro-market-and-marianos-caring-for-our-communities-tickets-1999265450782?aff=oddtdtcreator&amp;keep_tld=true",
+   "type": "community"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Sleep: North America 2026",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/sleep-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Taste of Ireland",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/taste-of-ireland-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Brigitte Calls Me Baby – Irreversible Tour",
+   "date": "2026-11-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/brigitte-calls-me-baby-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Dent May • Moonglow",
+   "date": "2026-11-05",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/dent-may/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Weatherday/ Hey, ILY! / Anita Velveeta",
+   "date": "2026-11-05",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/05/weatherday",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Waterparks (night 2)",
+   "date": "2026-11-05",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8426",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Sleep",
+   "date": "2026-11-05",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "The Great Junk Hunt",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://www.thegreatjunkhunt.com/markets/milwaukee-wi-vintage-market",
+   "type": "community"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Napoleon Dynamite LIVE! 20th Anniversary Celebration",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/napoleon-dynamite-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Ax and the Hatchetmen: The Late Checkout Tour 2026",
+   "date": "2026-11-06",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/ax-and-the-hatchetmen-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Devil's Teeth / The Leg Hounds / Fret Rattles / Cone Earth",
+   "date": "2026-11-06",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/06/devilsteeth",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Tsuchi • Keylime • *Aya • Ripley",
+   "date": "2026-11-06",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/tsuchi-keylime-aya-ripley/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Toronto Raptors",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-toronto-raptors-milwaukee-wisconsin-11-06-2026/event/07006507EB1FDC01",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Mojo Brookzz",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Napoleon Dynamite w/ Jon Heder",
+   "date": "2026-11-06",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Goose",
+   "date": "2026-11-06",
+   "time": "19:30:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: Mirror Mirror",
+   "date": "2026-11-06",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-mirror-mirror-milwaukee-wisconsin-11-06-2026/event/070064D7BEF05C44",
+   "type": "arts"
+  },
+  {
+   "venue": "Bradley Symphony Center",
+   "title": "Dolly Parton???s Threads: My Songs in Symphony w/ Milwaukee Symphony Orchestra",
+   "date": "2026-11-06",
+   "time": "19:30:00",
+   "url": "https://www.mso.org/concerts/calendar/"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Trippie Redd",
+   "date": "2026-11-06",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8457",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Colby Acuff",
+   "date": "2026-11-06",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8394",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Waterparks (night 3)",
+   "date": "2026-11-06",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8428",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Davy Knowles",
+   "date": "2026-11-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/davy-knowles-shank-hall-tickets/14308164",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Brigitte Calls Me Baby",
+   "date": "2026-11-06",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Double Drop 🔊🔊",
+   "date": "2026-11-06",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/double-drop-5/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Choke Chain • Anteeter • RX Cowboy + Normal Writing • Speedy Muffler",
+   "date": "2026-11-06",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/choke-chain-anteeter-rx-cowboy-normal-writing-speedy-muffler/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Joey Diaz: 62 & Still Slinging",
+   "date": "2026-11-07",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/joey-diaz-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Better Than Ezra presents Legends of the Fall: Closer to the Edge Tour",
+   "date": "2026-11-07",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/better-than-ezra-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "La Mariposa Vegan Comfort Food Pop-Up",
+   "date": "2026-11-07",
+   "time": "11:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/07/vegan",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: Mirror Mirror",
+   "date": "2026-11-07",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-mirror-mirror-milwaukee-wisconsin-11-07-2026/event/070064D7BEFA5C53",
+   "type": "arts"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Iowa Wild",
+   "date": "2026-11-07",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-iowa-wild-milwaukee-wisconsin-11-07-2026/event/07006515F882E10A",
+   "type": "sports"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Axis: Sova • Brindled • Royal Jelly",
+   "date": "2026-11-07",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/axis-sova-royal-jelly/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Passengers / Psithurism / Sacrament",
+   "date": "2026-11-07",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/07/passengers",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Joey Diaz - Ages 21+",
+   "date": "2026-11-07",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "The Maine",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://www.therave.com/concert_details.asp?id=8336",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Goose",
+   "date": "2026-11-07",
+   "time": "19:30:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: Mirror Mirror",
+   "date": "2026-11-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-mirror-mirror-milwaukee-wisconsin-11-07-2026/event/070064D7BEF55C4A",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Wish You Were Floyd",
+   "date": "2026-11-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/wish-you-were-floyd-milwaukee-wisconsin-11-07-2026/event/07006505D2477D27",
+   "type": "arts"
+  },
+  {
+   "venue": "Bradley Symphony Center",
+   "title": "Dolly Parton???s Threads: My Songs in Symphony w/ Milwaukee Symphony Orchestra",
+   "date": "2026-11-07",
+   "time": "19:30:00",
+   "url": "https://www.mso.org/concerts/calendar/"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Matt Rife: Stay Golden World Tour",
+   "date": "2026-11-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-milwaukee-wisconsin-11-07-2026/event/0700635EA2AB6237",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Teddy Thompson",
+   "date": "2026-11-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/teddy-thompson-shank-hall-tickets/14930243",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Elevate ft. Insison",
+   "date": "2026-11-07",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/elevate/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Swan Lake: Symphony of Lights",
+   "date": "2026-11-08",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/swan-lake-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Kurt Vile and The Violators",
+   "date": "2026-11-08",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/kurt-vile-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: Mirror Mirror",
+   "date": "2026-11-08",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-mirror-mirror-milwaukee-wisconsin-11-08-2026/event/070064D7BEFF5C5F",
+   "type": "arts"
+  },
+  {
+   "venue": "Bradley Symphony Center",
+   "title": "Dolly Parton???s Threads: My Songs in Symphony w/ Milwaukee Symphony Orchestra",
+   "date": "2026-11-08",
+   "time": "14:30:00",
+   "url": "https://www.mso.org/concerts/calendar/"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Nothing of Consequence / Farewell Moonlight / Wooden Ducks",
+   "date": "2026-11-08",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/08/nothingofconsequence",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Totally Cashed • Dyslexicon • Socially Suspect",
+   "date": "2026-11-08",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/totally-cashed-dyslexicon-socially-suspect/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Boston Celtics",
+   "date": "2026-11-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-boston-celtics-milwaukee-wisconsin-11-08-2026/event/07006507EB25DC0C",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Goose",
+   "date": "2026-11-08",
+   "time": "19:30:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "The Music of Hey Arnold! Live! Feat. Jim Lang and The PS 118 AllStars",
+   "date": "2026-11-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/music-of-hey-arnold-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "The Animeros • Los Mitoteros",
+   "date": "2026-11-09",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/the-animeros/",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Iowa Wild",
+   "date": "2026-11-10",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-iowa-wild-milwaukee-wisconsin-11-10-2026/event/07006515F887E118",
+   "type": "sports"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Casual Sex • Mazoku • Ef Ay • Candlewax • Imperfect Picture • Babytino",
+   "date": "2026-11-10",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/casual-sex-mazuko-ef-ay-hallowbari-imperfect-picture-babytino/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Daniel Sloss: BITTER  (Brand New Tour!)",
+   "date": "2026-11-10",
+   "time": "19:00:00",
+   "url": "https://www.pabsttheatergroup.com/events/detail/daniel-sloss-2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Andrew Bird w/ Milwaukee Symphony Orchestra",
+   "date": "2026-11-10",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Amythyst Kiah with Buffalo Nichols",
+   "date": "2026-11-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/amythyst-kiah-with-buffalo-nichols-shank-hall-tickets/15043373",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-11-10",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Micky Dolenz - 60 Years Of The Monkees",
+   "date": "2026-11-11",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/micky-dolenz-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Tyler Ballgame - For The First Time Again, On Tour",
+   "date": "2026-11-11",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/tyler-ballgame-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Ste Martaen \"No Clucks\" Vegan Pop-Up",
+   "date": "2026-11-11",
+   "time": "17:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/11/ste-martaen",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Los Angeles Lakers",
+   "date": "2026-11-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-los-angeles-lakers-milwaukee-wisconsin-11-11-2026/event/07006507EB2ADC22",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Allison Brown Quintet",
+   "date": "2026-11-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/allison-brown-quintet-shank-hall-tickets/14251154",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Peyton Parrish",
+   "date": "2026-11-12",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/peyton-parrish-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Alter Bridge",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8366",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Dead Gowns • Sleeper’s Bell",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/dead-gowns-sleepers-bell/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Patrick Wolf / Friend of a Friend",
+   "date": "2026-11-12",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/12/patrickwolf",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Rachel Maddow",
+   "date": "2026-11-12",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Michelle Branch",
+   "date": "2026-11-12",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "Swim Spa, Hot Tub & Sauna Show",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://800spasale.com/",
+   "type": "community"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Charles Wesley Godwin - The Christian Name Tour",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/charles-wesley-godwin-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Nova Linea Presents: Clarity and Connection",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.marcuscenter.org/event/nova-linea-clarity-and-connection/",
+   "type": "arts"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Bingo Loco presents Name That Song",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/bingo-loco-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Hovvdy",
+   "date": "2026-11-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/hovvdy-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Psycroptic / Inferi / Cognitive / Summoning the Lich",
+   "date": "2026-11-13",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/13/pyscroptic",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Allison Mahal (EP Release Show) • Leah Jean • Whitney Fenimore",
+   "date": "2026-11-13",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/allison-mahal-ep-release-show-leah-jean-whitney-fenimore/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Motionless In White: The Sweat and Blood Tour",
+   "date": "2026-11-13",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/motionless-in-white-the-sweat-and-milwaukee-wisconsin-11-13-2026/event/070064BBB9735249",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Gravity & Other Myths",
+   "date": "2026-11-13",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/gravity-other-myths-milwaukee-wisconsin-11-13-2026/event/070064B4B4344E9A",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Nova Linea Contemporary Dance - Clarity And Connection",
+   "date": "2026-11-13",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/nova-linea-contemporary-dance-clarity-and-milwaukee-wisconsin-11-13-2026/event/07006530A9F14E5D",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "3BallMTY",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8437",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Black Stone Cherry",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8460",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Bryan Andrews",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8402",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "The Best of Steve Martin and Martin Short",
+   "date": "2026-11-13",
+   "time": "20:00",
+   "url": "https://millerhighlifetheatre.com/event/the-best-of-steve-martin-and-martin-short/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Charles Wesley Godwin w/ Tyler Nance",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "The Mavericks",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Welshly Arms",
+   "date": "2026-11-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/welshly-arms-shank-hall-tickets/15036363",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "PHRVA",
+   "date": "2026-11-13",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/phrva/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Phrva",
+   "date": "2026-11-13",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "An Evening of RADIOHEAD performed by Android Paranoid",
+   "date": "2026-11-14",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/android-paranoid-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Chicago Wolves",
+   "date": "2026-11-14",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-chicago-wolves-milwaukee-wisconsin-11-14-2026/event/07006515F88CE122",
+   "type": "sports"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Arise and Fall of a Dilapidated Home • Frontega • Yolk • Mala Mala",
+   "date": "2026-11-14",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/arise-and-fall-of-a-dilapidated-home-frontega-yolk-mala-mala/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Mustard Plug / Devon Kay & The Solutions / Meskales",
+   "date": "2026-11-14",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/15/mustard-plug",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Pentatonix: Christmas in the City Tour ",
+   "date": "2026-11-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-milwaukee-wisconsin-11-14-2026/event/070064F5C7DE504C",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Jason Bonham's Led Zeppelin Evening",
+   "date": "2026-11-14",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Nova Linea Contemporary Dance - Clarity And Connection",
+   "date": "2026-11-14",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/nova-linea-contemporary-dance-clarity-and-milwaukee-wisconsin-11-14-2026/event/07006530A9F54E61",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Rival Sons",
+   "date": "2026-11-14",
+   "time": "19:50",
+   "url": "https://www.therave.com/concert_details.asp?id=8392",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Kelsey Hart",
+   "date": "2026-11-14",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8447",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Brandi Carlile",
+   "date": "2026-11-14",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Damaged Justice with Hellbilly Deluxe",
+   "date": "2026-11-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/damaged-justice-with-hellbilly-deluxe-shank-hall-tickets/14985523",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Slayground Mke Presents: Apocalypse",
+   "date": "2026-11-14",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/apocalypse/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "House Party.",
+   "date": "2026-11-14",
+   "time": "21:30",
+   "url": "https://www.therave.com/concert_details.asp?id=8462",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "93FEETOFSMOKE • Fats’e • Polearm • Selwyn",
+   "date": "2026-11-14",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/93feetofsmoke-fatse-polearm/",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "The Wood Brothers",
+   "date": "2026-11-15",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/the-wood-brothers-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Wild Kratts Live! 2.0",
+   "date": "2026-11-15",
+   "time": "13:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Lightris / Sero / ¡un1c0rnz1nth3grayv! & mycatatetfoutayobrainz Split Set / Foenem / Bullshit Nonsense / Left For Dead / Mochi Voodoo",
+   "date": "2026-11-15",
+   "time": "17:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/15/grays-mama",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "The Wild Kratts Live!",
+   "date": "2026-11-15",
+   "time": "17:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "LUCY (Cooper B. Handy) • Gods Wisdom • Creature Weather",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/lucy-cooper-b-handy/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OMB Peezy",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "url": "https://themiramartheatre.com/event/omb-peezy/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Atlanta Hawks",
+   "date": "2026-11-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-atlanta-hawks-milwaukee-wisconsin-11-15-2026/event/07006507EAC4DB45",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OMB Peezy - Ages 18+",
+   "date": "2026-11-15",
+   "time": "19:00:00",
+   "url": "https://www.themiramartheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "Brandi Carlile",
+   "date": "2026-11-15",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "Tree Ripe Fruit Co. 2026 Fall Citrus Shop",
+   "date": "2026-11-16",
+   "time": "",
+   "url": "https://www.tree-ripe.com",
+   "type": "community"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sold Out! Spanish Love Songs / Kali Masi / Barely Civil",
+   "date": "2026-11-16",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/16/spanishlovesongs",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Porcelain • Zastava • Depression Nap",
+   "date": "2026-11-16",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/porcelain-zastava/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sap / Sludge Mother / Awannabe",
+   "date": "2026-11-17",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/17/sap",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Saosin",
+   "date": "2026-11-17",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8343",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "The Montvales • Creekbed Carter • Moldy Tates",
+   "date": "2026-11-17",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/the-montvales-creekbed-carter/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-11-17",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Careful Gaze / Siniu / Newlywed / Nettlekiss",
+   "date": "2026-11-18",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/18/careful-gaze",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Northern Illinois Huskies Mens Basketball",
+   "date": "2026-11-18",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-11-18-2026/event/070065343557931D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-17T00:13:59.279Z",
+    "from": 10
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Nicole Atkins",
+   "date": "2026-11-18",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Ghostwoman / Croaker",
+   "date": "2026-11-19",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/19/ghostwoman",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Portland Trail Blazers",
+   "date": "2026-11-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-portland-trail-blazers-milwaukee-wisconsin-11-19-2026/event/07006507EACADB51",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-17T00:24:39.711Z",
+    "from": 26
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Squirrel Flower • Sour Widows",
+   "date": "2026-11-19",
+   "time": "19:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/squirrel-flower-sour-widows/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Craig Finn",
+   "date": "2026-11-19",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "Holiday Folk Fair International",
+   "date": "2026-11-20",
+   "time": "",
+   "url": "https://folkfair.org/",
+   "type": "community"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Houses In Motion – perform the music of Talking Heads",
+   "date": "2026-11-20",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/houses-in-motion-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Packaging • Discus • Thyone",
+   "date": "2026-11-20",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/packaging/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Geordie Kieffer/ Colin Bracewell",
+   "date": "2026-11-20",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/20/geordiekieffer",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Slaughter To Prevail",
+   "date": "2026-11-20",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8341",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Dax",
+   "date": "2026-11-20",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8356",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Lil Ed and the Blues Imperials",
+   "date": "2026-11-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/lil-ed-and-the-blues-shank-hall-tickets/14273574",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-16T23:14:02.888Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Gimme Gimme Disco",
+   "date": "2026-11-20",
+   "time": "20:30",
+   "url": "https://www.therave.com/concert_details.asp?id=8435",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "BOMMER w/ Vesum",
+   "date": "2026-11-20",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/bommer-vesum/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-21",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Panthers Men's Basketball vs. St. Thomas University Men's Basketball",
+   "date": "2026-11-21",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-panthers-mens-basketball-vs-st-milwaukee-wisconsin-11-21-2026/event/07006537C5865A76",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-21",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "30+ Rave",
+   "date": "2026-11-21",
+   "time": "18:00",
+   "url": "https://themiramartheatre.com/event/30-rave-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Humbird • Bad Posture Club • Chris Rosenau",
+   "date": "2026-11-21",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/humbird/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Home Free: Coming Home For The Holidays",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://shankhall.com/shows/821/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Jackson Dean",
+   "date": "2026-11-21",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8441",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Zingara",
+   "date": "2026-11-21",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8400",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Chan",
+   "date": "2026-11-21",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8434",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Rave Jesus – Rave Revival Fall Tour",
+   "date": "2026-11-21",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/rave-jesus-rave-revival-shank-hall-tickets/14291224",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:23:48.100Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Dead Bolts",
+   "date": "2026-11-21",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sad Boy Saturday #104",
+   "date": "2026-11-21",
+   "time": "21:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/21/sadboy",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Chicago State Cougars Men's Basketball",
+   "date": "2026-11-22",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-11-22-2026/event/07006534355D931F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-17T01:29:02.548Z",
+    "from": 11
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-22",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Winter Street Angels Benefit Show",
+   "date": "2026-11-22",
+   "time": "14:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/22/streetangels",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Deadelijk",
+   "date": "2026-11-22",
+   "time": "15:00:00",
+   "url": "https://www.ticketweb.com/event/deadelijk-shank-hall-tickets/14297644",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:24:07.775Z",
+    "from": 19.3
+   }
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-22",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "JADY • Stephen Stanley • Hot Mess",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/jady/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Jady",
+   "date": "2026-11-22",
+   "time": "19:30:00",
+   "url": "https://www.cactusclubmilwaukee.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "The Mainliners / The Nu-Viles / Jinksie",
+   "date": "2026-11-23",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/23/themainliners",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Sushi Cowboy • Crook & Company • The Precipitators",
+   "date": "2026-11-24",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/sushi-cowboy-crook-company-the-precipitators/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-24",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-24-2026/event/0700651522622187",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:35:22.594Z",
+    "from": 209.88
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-24",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-24-2026/event/0700652FBB434181",
+   "tickets": {
+    "box": 49,
+    "resale": 0,
+    "checked": "2026-11-23T00:35:25.298Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Ike Reilly",
+   "date": "2026-11-24",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/ike-reilly-shank-hall-tickets/14329514",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:24:30.409Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-11-24",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Brooklyn Nets",
+   "date": "2026-11-25",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-brooklyn-nets-milwaukee-wisconsin-11-25-2026/event/07006507EAD0DB5B",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:44:40.123Z",
+    "from": 16
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-25",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-25-2026/event/0700651522672193",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:45:00.222Z",
+    "from": 88.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-25",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-25-2026/event/0700652FBB47418C",
+   "tickets": {
+    "box": 47,
+    "resale": 0,
+    "checked": "2026-11-23T00:45:03.946Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "VonOff1700",
+   "date": "2026-11-25",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8494",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Punchis Punchis Banda Rave Experience",
+   "date": "2026-11-25",
+   "time": "21:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8448",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-27-2026/event/070065152270219D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-19T21:18:26.049Z",
+    "from": 113.29
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-27",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-27-2026/event/07006515226C2198",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:58:26.853Z",
+    "from": 78.71
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-27-2026/event/0700652FBB4F419B",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:58:31.839Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Rave",
+   "title": "Durango Fest",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8360",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The R&B Cadets",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-rb-cadets-shank-hall-tickets/14273584",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:28.820Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Love In The Club",
+   "date": "2026-11-27",
+   "time": "20:30",
+   "url": "https://www.therave.com/concert_details.asp?id=8467",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "All Your Friends - The Indie Party",
+   "date": "2026-11-27",
+   "time": "20:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/27/allyourfriends",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "NBA Youngboy Night",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8501",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Seth David",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/seth-david-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Venus Two Year Anniversary Party: r3algrl • mya • khali melon",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/venus-two-year-anniversary-party-r3algrl-mya-khali-melon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "A Celebration of Tom Petty Featuring: The Driveway Thriftdwellers",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Sixteen Candles",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/sixteen-candles-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The R&B Cadets",
+   "date": "2026-11-28",
+   "time": "12:00:00",
+   "url": "https://www.ticketweb.com/event/the-rb-cadets-shank-hall-tickets/14273594",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:47.049Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-28-2026/event/07006515227A21B0",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:15.324Z",
+    "from": 118.06
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-28-2026/event/0700652FBB53419F",
+   "tickets": {
+    "box": 61,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:17.573Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Chase Petra / Jer / Leisure Hour / Trophy Wife",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/28/chasepetra",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Rockford IceHogs",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-rockford-icehogs-milwaukee-wisconsin-11-28-2026/event/07006515F891E129",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:37.616Z",
+    "from": 23.3
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "AJ (Ep Release) • Jaff Graffner • pspsps • DJ Rooney",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/aj-ep-release-jaff-graffner-pspsps-dj-rooney/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Oklahoma City Thunder",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-oklahoma-city-thunder-milwaukee-wisconsin-11-28-2026/event/07006507EAD5DB69",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:57.808Z",
+    "from": 21
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-28-2026/event/0700652FBB5641A2",
+   "tickets": {
+    "box": 36,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:59.937Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-28-2026/event/07006515227521A7",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "bleood",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8432",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The Last Waltz: 50th Anniversary Tribute",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-last-waltz-50th-anniversary-shank-hall-tickets/15044173",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:48.780Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Vivarium",
+   "title": "A Celebration of Tom Petty",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Gauri B: Years In The Breaking",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/gauri-b-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-29-2026/event/07006515228621BE",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:33:04.207Z",
+    "from": 65.59
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "3rd Annual Milk-Waukee Film Festival",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/3rd-annual-milk-waukee-film-festival/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-29",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Milk-Waukee Film Festival Encore Screening",
+   "date": "2026-11-29",
+   "time": "17:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/milk-waukee-film-festival-encore-screening/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-29",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-29-2026/event/07006515228021B6",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:33:24.240Z",
+    "from": 101.36
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Canceled! Modele / System Sect / Genau",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/29/modele",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. San Antonio Spurs",
+   "date": "2026-11-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-san-antonio-spurs-milwaukee-wisconsin-11-30-2026/event/07006507EADBDB7B",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-30T01:02:13.557Z",
+    "from": 16
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Ayesha Voodoo Presents: Five Nights at Freddy's Drag Show",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/30/ayeshavoodoofivenightsatfreddys",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Wagner Seahawks Men's Basketball",
+   "date": "2026-12-01",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-01-2026/event/0700653435659327",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 806,
+    "resale": 1475,
+    "checked": "2026-12-02T00:32:16.742Z",
+    "from": 26
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Texas Stars",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-texas-stars-milwaukee-wisconsin-12-01-2026/event/07006515F896E131",
+   "type": "sports",
+   "tickets": {
+    "box": 4277,
+    "resale": 32,
+    "checked": "2026-12-02T00:32:19.717Z",
+    "from": 21
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Wisconsin Herd vs. Cleveland Charge",
+   "date": "2026-12-02",
+   "time": "11:30:00",
+   "url": "https://www.ticketmaster.com/wisconsin-herd-vs-cleveland-charge-milwaukee-wisconsin-12-02-2026/event/07006530EFFA8B0B",
+   "type": "sports"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. New York Knicks",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-new-york-knicks-milwaukee-wisconsin-12-02-2026/event/07006507EAE1DB84",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T00:40:20.069Z",
+    "from": 16
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Jared James Nichols",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/jared-james-nichols-shank-hall-tickets/15043863",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-06T01:14:21.577Z"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Lessons / The Feat / Long Square / Denude",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/03/lessons",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "GWAR",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8317",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Arlen • Abby Webster ∙ April Dejon",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/arlen-abby-webster/",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Panthers Men's Basketball vs. Wright State Raiders Mens Basketball",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-panthers-mens-basketball-vs-wright-milwaukee-wisconsin-12-03-2026/event/07006537C58B5A7A",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Matisyahu",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8439",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Wildwoods",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OnWhat?! [Thursdays]",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "url": "https://themiramartheatre.com/event/onwhat-thursdays-8/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Excision",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.therave.com/concert_details.asp?id=8423",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Big Wu & Modern Joey",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/the-big-wu-modern-joey-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Surefire / Torment / Dead7 / How it Ends / Moral Grey",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/04/surefire",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Colin Bracewell • Floryence • Tsuchi",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/colin-bracewell-floryence/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Bryce Alakai",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8456",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Davina and the Vagabonds",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/davina-and-the-vagabonds-shank-hall-tickets/15043703",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Kyle Watson",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/kyle-watson/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Kyle Watson - Ages 18+",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Excision",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.therave.com/concert_details.asp?id=8424",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Willy Porter & The Humans In A Room Quartet",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/willy-porter-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Punk Rock Saves X-Mas",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/05/punkrocksavesxmas",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. University of Wisconsin Badgers Mens Basketball",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-05-2026/event/07006534DDA35413",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:20:56.138Z",
+    "from": 44.46
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Sisters Christmas Catechism",
+   "date": "2026-12-05",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/sisters-christmas-catechism-milwaukee-wisconsin-12-05-2026/event/070064F6CDBF6EB1",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-11-10T18:43:12.659Z"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sold Out! Trsh / Adjust the Sails / Dear Maryanne / Dear Cincinnati",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/05/trsh",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Manitoba Moose",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-manitoba-moose-milwaukee-wisconsin-12-05-2026/event/07006515F89BE13B",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:21:36.298Z",
+    "from": 26.8
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Mike Cooley (of Drive-By Truckers)",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/mike-cooley-of-drive-by-truckers/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "TRSH",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://xrayarcade.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-05-2026/event/070064D7DB1D7160",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Harry Potter and the Chamber Of Secrets in Concert w/ Milwaukee Symphony Orchestra",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Anthony Gomes",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/anthony-gomes-shank-hall-tickets/14254464",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:18.253Z",
+    "from": 40.93
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Slayground MKE Presents: APRÈS-SKI",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/apres-ski/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "WMSE 12th Annual Big Band Grandstand Gala and Silent Auction",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/wmse-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Namaste at the X-Ray: Metal Yoga",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/06/yoga",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-06-2026/event/070064D7DB227169",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Harry Potter and the Chamber Of Secrets in Concert w/ Milwaukee Symphony Orchestra",
+   "date": "2026-12-06",
+   "time": "14:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Mannheim Steamroller",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "I am the Avalanche / Matt Embree / Bad Luck",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/06/iamtheavalance",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Genre is Death • The Art Gray Noizz Quintet • Primitive Broadcast Service • Exitstatements",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/genre-is-death-the-art-gray-noize-quintet-primitive-broadcast-system-exitstatements/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "aurorawave",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8463",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Reflection of Flesh / Scroll / Armored Laceration / Mazoku",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/07/reflectionofflesh",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "JEFF the Brotherhood • Sex Scenes • No Motel",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/jeff-the-brotherhood/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Silverstein & Story Of The Year: Camp Screamo Tour",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8418",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Rap J & Friends: Rap J • Riz • DJ Dscribe • Darrin Alston • Mystik Musik • Bryanna Hatch",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/rap-j-friends-rap-j-riz-dj-dscribe-darrin-alston/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Brett Eldredge",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "WEDMKE",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/wedmke-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Laura Jane Grace",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/laura-jane-grace-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Boy Hero / Socially Suspect / Adult Book Club / Othertones",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/09/boyhero",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Cozy Winter Psych Fest: Shadeseeker • Milou Moon • SSAANN • Speedy Muffler",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/cozy-winter-psych-fest-shadeseeker-milou-moon-ssaann-speedy-muffler/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. University of New Hampshire Wildcats Men's Basketball",
+   "date": "2026-12-09",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-09-2026/event/070065343571932C",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:48:19.625Z",
+    "from": 10
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Love Actually in Concert",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Scott H. Biram / Jayke Orvis / Dead Dead Swans / The Piss Poor Players",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/10/scotthbiram",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Bitch Creek Benefit Show with Ladybird & Forktail",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/bitch-creek-benefit-show-with-ladybird-forktail/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Toronto Raptors",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-toronto-raptors-milwaukee-wisconsin-12-10-2026/event/07006507EAE6DB8C",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:03.936Z",
+    "from": 15
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-10-2026/event/0700653CB99963DB",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "65 North Pickers",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/65-north-pickers-shank-hall-tickets/14355734",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:57.887Z",
+    "from": 19.3
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OnWhat?! [Thursdays]",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://themiramartheatre.com/event/onwhat-thursdays-9/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Earlybirds Club - 90s Night",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/earlybirds-club-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Smoking Popes / Alligator Gun / Chapped Lips",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/11/smoking-popes",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Rockford IceHogs",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-rockford-icehogs-milwaukee-wisconsin-12-11-2026/event/07006515F8A0E142",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:40:24.304Z",
+    "from": 29.13
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-11-2026/event/0700657EC52958E9",
+   "tickets": {
+    "box": 50,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:06.028Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-11-2026/event/070064D7DB277170",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-11-2026/event/0700653CB99D63F7",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Perreoland",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8487",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Rush Tribute Project",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The Reverend Peyton's Big Damn Band",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-reverend-peytons-big-damn-shank-hall-tickets/14997523",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:21.707Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Mo Mami ∙ Mya ∙ Jayxz ∙ Madre Rosa",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/mo-mami-%e2%88%99-mya-%e2%88%99-jayx-%e2%88%99-madre-rosa/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Lumasi w/ Ferrofluid",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/lumasi-ferrofluid/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Lumasi: Nebula Tour",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "Milwaukee Hmong New Year",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.facebook.com/Mkehmoobnewyear/",
+   "type": "community"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Sam Jay",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/sam-jay-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 12",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8480",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Panthers Men's Basketball vs. UIC Flames Men's Basketball",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-panthers-mens-basketball-vs-uic-milwaukee-wisconsin-12-12-2026/event/07006537C5905A80",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-12-2026/event/0700657EC52F58F1",
+   "tickets": {
+    "box": 45,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:09.546Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-12-2026/event/070064D7DB31717C",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-12-2026/event/0700653CB9A56404",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Ben Rector",
+   "date": "2026-12-12",
+   "time": "15:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-12",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Mississippi State University Bulldogs Men's Basketball",
+   "date": "2026-12-12",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-12-2026/event/0700653432219236",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:04:31.826Z",
+    "from": 13
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Alligator Gun / Smoking Popes / The Mighty Deerlick",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/12/alligator-gun",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sold Out! @ Cactus Club: Endswell / Garden Home / In Shining Armour / Frantic Repair",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/12/endswell",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-12",
+   "time": "19:01:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Ben Rector Christmas Tour",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-12-2026/event/0700657EC53458F4",
+   "tickets": {
+    "box": 48,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:11.738Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-12-2026/event/070064D7DB2C7178",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-12-2026/event/0700653CB9A063FD",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Think Floyd USA",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/think-floyd-usa-shank-hall-tickets/14902793",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:03.860Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Sad Boy Saturday 105: Sad Holidaze",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/sad-boy-saturday-105-sad-holidaze/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "NOVAPALOOZA: Wor$t Birthday In America",
+   "date": "2026-12-12",
+   "time": "22:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/novapalooza-wort-birthday-in-america/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "The Moth in Milwaukee GrandSLAM Championship",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/the-moth-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Rock and Roll Playhouse plays Music of Grateful Dead + More for Kids",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/rock-and-roll-playhouse-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 13",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8481",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-13-2026/event/070064D7DB35718E",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-13-2026/event/0700653CB9A8640B",
+   "type": "arts"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Wave vs. Baltimore Blast",
+   "date": "2026-12-13",
+   "time": "15:05:00",
+   "url": "https://www.ticketmaster.com/milwaukee-wave-vs-baltimore-blast-milwaukee-wisconsin-12-13-2026/event/07006555990A697B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:30:41.747Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Koffin Kats / Voodoo Glow Skulls / 5 O'clock Charlie",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/13/koffinkats",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Filth / Narcotic Wasteland / Killcrown / Knifeback",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/14/filth",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Meateater Live: The Christmas Tour",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/meateater-podcast-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Hosts / Already in Jail / Robbie Sender",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/15/hosts",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Ripley • Mystical Zenith • The Jesse Garwood Club",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/ripley-mystical-zenith-the-jesse-garwood-club/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-12-15",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Yowk & Friends: 5pm to Nowhere • Andreas • Hans",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/yowk-friends-5pm-to-nowhere-andreas-hans/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Chris Isaak",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Ayesha Voodoo Presents: The Hunger Games - Lip Sync Lollapalooza",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/16/hunger-games",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Delvon Lamarr Organ Trio",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/delvon-lamarr-organ-trio-shank-hall-tickets/14303954",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:33.066Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "MJI Holiday Big Band Concert",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.marcuscenter.org/event/mji-holiday-big-band-concert/",
+   "type": "arts"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "A Jazz Tribute to Sting",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/jazz-tribute-to-sting-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Milwaukee Jazz Institute Big Band Holiday Concert",
+   "date": "2026-12-17",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-jazz-institute-big-band-holiday-milwaukee-wisconsin-12-17-2026/event/07006563A35E40A3",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Blood Orchid / Panic Priest / Club Drugs / Blood / Memory Spector",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/17/blood-orchid",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Christmas with Chris Tomlin",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Milwaukee Jazz Institute Big Band Holiday Concert",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-jazz-institute-big-band-holiday-milwaukee-wisconsin-12-17-2026/event/07006563A3594091",
+   "type": "arts"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Gregg Allman: The Music of My Soul (Film)",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "On The Lash - A Celtic Christmas",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/on-the-lash-shank-hall-tickets/14305314",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:15.798Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OnWhat?! [Thursdays]",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "url": "https://themiramartheatre.com/event/onwhat-thursdays-10/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 18",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8482",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Still Stayer / Quietkind / By The Thousands / These Fading Visions / Dead/Awake / Mubus",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/18/stillstayer",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "The Holiday Show – Lake Drive • Rematch • Hot Mess",
+   "date": "2026-12-18",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/the-holiday-show-lake-drive-rematch-hot-mess/",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Wave vs. St. Louis Ambush",
+   "date": "2026-12-18",
+   "time": "18:35:00",
+   "url": "https://www.ticketmaster.com/milwaukee-wave-vs-st-louis-ambush-milwaukee-wisconsin-12-18-2026/event/070065559910698D",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-13T00:30:07.962Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Phoenix Suns",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-phoenix-suns-milwaukee-wisconsin-12-18-2026/event/07006507EAECDB99",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T08:08:37.498Z",
+    "from": 21.35
+   }
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Jerry Seinfeld",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Rene Vaca & That Mexican OT - Ages 18+",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-18-2026/event/0700657EC53A58F6",
+   "tickets": {
+    "box": 46,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:20.243Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-18-2026/event/070064D7DB3A7190",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Pat McCurdy",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://shankhall.com/shows/673/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Bad Plus",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Communion ft. Drezo & One True God",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/drezo-one-true-god/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Bingo Loco presents Name That Song",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/bingo-loco-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Punk Rock Rummage Sale - Vintage, Vinyl and More!",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/19/punkrockrummage",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 19",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8483",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-19-2026/event/0700657EC5405904",
+   "tickets": {
+    "box": 39,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:22.425Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-19-2026/event/070064D7DB437196",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Sean Heely's Celtic Christmas",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/sean-heelys-celtic-christmas-milwaukee-wisconsin-12-19-2026/event/070064E1C7A052F0",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-19",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Xavier Musketeers Men's Basketball",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-19-2026/event/0700653432279239",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:44:43.970Z",
+    "from": 16
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Edging / Sex Scenes / Star Jelly",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/19/edging",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-19-2026/event/0700657EC5465906",
+   "tickets": {
+    "box": 43,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:25.324Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-19-2026/event/070064D7DB3E7193",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Sean Heely's Celtic Christmas",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/sean-heelys-celtic-christmas-milwaukee-wisconsin-12-19-2026/event/070064E1C7A452FC",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Southbound - Allman Bros tribute",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/southbound-allman-bros-shank-hall-tickets/14305304",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:30.654Z",
+    "from": 19.3
+   }
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Lil Mo Mozzarella",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Cyberglow: r3algrl ∙ Mya ∙ Gatorgirl ∙ Ricki",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/cyberglow-r3algrl-%e2%88%99-mya-%e2%88%99-gatorgirl-%e2%88%99-ricki/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 20",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8484",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-20-2026/event/0700657EC54C590C",
+   "tickets": {
+    "box": 40,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:27.887Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-20-2026/event/070064D7DB4C719F",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Mystical Zenith / Shadeseeker / Stone Theory / Ssaann",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/20/mysticalzenith",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-20-2026/event/0700657EC5525912",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:18:36.657Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-20-2026/event/070064D7DB48719C",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:54:04.289Z",
+    "from": 119.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "The Local Honeys ∙ Hemma",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/the-local-honeys/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Golden State Warriors",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-golden-state-warriors-milwaukee-wisconsin-12-20-2026/event/07006507EAF1DBA3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:54:24.499Z",
+    "from": 28
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Bree Alexandra / Solid Ground / Renee Bilsborough / Lylajean",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/21/breealexandra",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The Sleighriders",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/the-sleighriders-shank-hall-tickets/14215624",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T08:25:57.319Z",
+    "from": 30.37
+   }
+  }
+ ]
+}
