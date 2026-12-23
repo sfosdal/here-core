@@ -1,6 +1,15 @@
 {
+  "austin": {
+    "live": false
+  },
   "bend": {
     "live": true
+  },
+  "chicago": {
+    "live": false
+  },
+  "denver": {
+    "live": false
   },
   "eugene": {
     "live": true
@@ -8,11 +17,29 @@
   "forks": {
     "live": true
   },
+  "greenbay": {
+    "live": false
+  },
+  "lacrosse": {
+    "live": false
+  },
   "lasvegas": {
     "live": true
   },
   "leavenworth": {
     "live": true
+  },
+  "lincoln": {
+    "live": false
+  },
+  "madison": {
+    "live": false
+  },
+  "milwaukee": {
+    "live": false
+  },
+  "omaha": {
+    "live": false
   },
   "portangeles": {
     "live": true
@@ -31,5 +58,8 @@
   },
   "spokane": {
     "live": true
+  },
+  "stlouis": {
+    "live": false
   }
 }
