@@ -1,0 +1,1585 @@
+{
+ "events": [
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Conciertos Clásicos",
+   "date": "2026-09-05",
+   "time": "",
+   "url": "https://www.ticketera.com/events/detail/conciertos-clasicos-2026-2027",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Conciertos Clásicos",
+   "date": "2026-09-05",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/conciertos-clasicos-2026-2027",
+   "type": "concert"
+  },
+  {
+   "venue": "Puerto Rico Convention Center",
+   "title": "Puerto Rico Fragrance Expo",
+   "date": "2026-10-16",
+   "time": "12:00",
+   "url": "https://www.ticketera.com/events/detail/puerto-rico-fragrance-expo",
+   "type": "community"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Open Mic En Comedy Lab",
+   "date": "2026-10-16",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/open-mic-en-comedy-lab",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Drácula",
+   "date": "2026-10-16",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/dracula",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "The Noise - La Última Noche",
+   "date": "2026-10-16",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/the-noise-la-ultima-noche",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Rusowsky",
+   "date": "2026-10-16",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/rusowsky",
+   "type": "concert"
+  },
+  {
+   "venue": "Puerto Rico Convention Center",
+   "title": "Puerto Rico Fragrance Expo",
+   "date": "2026-10-17",
+   "time": "12:00",
+   "url": "https://www.ticketera.com/events/detail/puerto-rico-fragrance-expo",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Tres Noches Tropicales y Una Vida de Infierno",
+   "date": "2026-10-17",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/tres-noches-tropicales",
+   "type": "arts"
+  },
+  {
+   "venue": "Vivo Beach Club",
+   "title": "El Bailao: Wilfrido Vargas y El Gran Combo",
+   "date": "2026-10-17",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/el-bailao-wilfredo-vargas-y-el-gran-combo",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Amanda Miguel",
+   "date": "2026-10-17",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/amanda-miguel",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Drácula",
+   "date": "2026-10-17",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/dracula",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Manny Manuel: Rey de Corazones",
+   "date": "2026-10-17",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/manny-manuel-rey-de-corazones",
+   "type": "concert"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "LUVA: \"Vivir Mi Vida\"",
+   "date": "2026-10-17",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/luva-vivir-mi-vida",
+   "type": "concert"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Una Cristiana Rookie",
+   "date": "2026-10-17",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/una-cristiana-rookie",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Tres Noches Tropicales y Una Vida de Infierno",
+   "date": "2026-10-18",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/tres-noches-tropicales",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Drácula",
+   "date": "2026-10-18",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/dracula",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Una Cristiana Rookie",
+   "date": "2026-10-18",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/una-cristiana-rookie",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "The Phil Collins Experience",
+   "date": "2026-10-18",
+   "time": "17:00",
+   "url": "https://www.ticketera.com/events/detail/the-phil-collins-experience",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Alex Zurdo: Zona Zero",
+   "date": "2026-10-18",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/alex-zurdo-zona-cero",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Clarent",
+   "date": "2026-10-22",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/clarent-cpr",
+   "type": "concert"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Detalles y Emociones Tributo a Roberto Carlos",
+   "date": "2026-10-23",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/detalles-y-emociones-tributo-a-roberto-carlos",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "type": "arts"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Comedy Lab Showcase",
+   "date": "2026-10-23",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/comedy-lab-showcase-1",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Ecos de Libertad",
+   "date": "2026-10-23",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/ecos-de-libertad",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Quíntuples",
+   "date": "2026-10-23",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/quintuples",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Clarent",
+   "date": "2026-10-23",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/clarent-cpr",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-10-24",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "type": "arts"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Pablo Alborán",
+   "date": "2026-10-24",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/pablo-alboran",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Ecos de Libertad",
+   "date": "2026-10-24",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/ecos-de-libertad",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Quíntuples",
+   "date": "2026-10-24",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/quintuples",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Fiel a la Vega - 30 Años",
+   "date": "2026-10-24",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/fiel-a-la-vega",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-10-25",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Ecos de Libertad",
+   "date": "2026-10-25",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/ecos-de-libertad",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Quíntuples",
+   "date": "2026-10-25",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/quintuples",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Monster Jam 2026",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/monster-jam-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Bad Gyal Más Cara World Tour",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/bad-gyal-mas-cara-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Por Mis Muertos",
+   "date": "2026-10-30",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/por-mis-muertos",
+   "type": "arts"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Comedy Lab Showcase",
+   "date": "2026-10-30",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/comedy-lab-showcase-2",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Monster Jam 2026",
+   "date": "2026-10-31",
+   "time": "13:00",
+   "url": "https://www.ticketera.com/events/detail/monster-jam-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-10-31",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Familiar 1",
+   "date": "2026-10-31",
+   "time": "18:30",
+   "url": "https://www.ticketera.com/events/detail/concierto-familiar-1",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Monster Jam 2026",
+   "date": "2026-10-31",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/monster-jam-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Zacarías Ferreira",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/zacarias-ferreira",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Por Mis Muertos",
+   "date": "2026-10-31",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/por-mis-muertos",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Monster Jam 2026",
+   "date": "2026-11-01",
+   "time": "13:00",
+   "url": "https://www.ticketera.com/events/detail/monster-jam-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-11-01",
+   "time": "14:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Hillsong en Español: El Tributo Filarmónico",
+   "date": "2026-11-01",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/hillsong-en-espanol-el-tributo-filarmonico",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Por Mis Muertos",
+   "date": "2026-11-01",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/por-mis-muertos",
+   "type": "arts"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Lo Que La Gente Esconde",
+   "date": "2026-11-01",
+   "time": "16:30",
+   "url": "https://www.ticketera.com/events/detail/lo-que-la-gente-esconde",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Canciones de Tite Curet Alonso 100 Años de Catalino",
+   "date": "2026-11-01",
+   "time": "17:00",
+   "url": "https://www.ticketera.com/events/detail/canciones-de-tite-curet-alonso-100-anos-de-catalino",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Monster Jam 2026",
+   "date": "2026-11-01",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/monster-jam-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-11-01",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Leones de Ponce",
+   "date": "2026-11-04",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan LBPRC 2026-2027",
+   "date": "2026-11-05",
+   "time": "17:00",
+   "url": "https://www.ticketera.com/events/detail/senadores-de-san-juan-lbprc-2026-2027",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Criollos de Caguas",
+   "date": "2026-11-05",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Indios de Mayaguez",
+   "date": "2026-11-06",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Suzette Bacó \"Con Todas Ellas\"",
+   "date": "2026-11-06",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/suzette-baco-con-todas-ellas",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Suzette Bacó \"Con Todas Ellas\"",
+   "date": "2026-11-07",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/suzette-baco-con-todas-ellas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Clásico 4",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/concierto-clasico-4",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Indios de Mayaguez",
+   "date": "2026-11-07",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Suzette Bacó \"Con Todas Ellas\"",
+   "date": "2026-11-07",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/suzette-baco-con-todas-ellas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-11-07",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Vivo Beach Club",
+   "title": "MAU P",
+   "date": "2026-11-07",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/mau-p",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "HUMBE",
+   "date": "2026-11-07",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/humbe",
+   "type": "concert"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Puros Machos",
+   "date": "2026-11-07",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/puros-machos",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Suzette Bacó \"Con Todas Ellas\"",
+   "date": "2026-11-08",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/suzette-baco-con-todas-ellas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Buena Vista Social Club",
+   "date": "2026-11-08",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/buena-vista-social-club",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Abdiel • First Take | “La Misma Canción”",
+   "date": "2026-11-08",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/abdiel-first-take-la-misma-cancion",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Leones de Ponce",
+   "date": "2026-11-08",
+   "time": "16:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Puertorriqueñisima",
+   "date": "2026-11-08",
+   "time": "17:30",
+   "url": "https://www.ticketera.com/events/detail/puertorriquenisima",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Suzette Bacó \"Con Todas Ellas\"",
+   "date": "2026-11-08",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/suzette-baco-con-todas-ellas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "CA7RIEL & Paco Amoroso: Free Spirits World Tour",
+   "date": "2026-11-08",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/ca7riel-paco-amoroso-free-spirits-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "HUMBE",
+   "date": "2026-11-08",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/humbe",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Cangrejeros de Santurce",
+   "date": "2026-11-10",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Senadores de San Juan",
+   "date": "2026-11-11",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Alejandro Sanz ¿Y Ahora Qué? Gira 2026",
+   "date": "2026-11-11",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/alejandro-sanz-y-ahora-que-gira-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Nacho Redondo - Terapia De Grupo",
+   "date": "2026-11-12",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/nacho-redondo-terapia-de-grupo",
+   "type": "concert"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Marcos Llunas",
+   "date": "2026-11-13",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/marcos-llunas",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Gigantes de Carolina",
+   "date": "2026-11-13",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "WISIN",
+   "date": "2026-11-13",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/wisin",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Nacho Redondo - Terapia De Grupo",
+   "date": "2026-11-13",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/nacho-redondo-terapia-de-grupo",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Spelling Bee: Una Comedia Musical",
+   "date": "2026-11-13",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/spelling-bee",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Toc Toc",
+   "date": "2026-11-13",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/toc-toc",
+   "type": "arts"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Comedy Lab Open Mic",
+   "date": "2026-11-13",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/comedy-lab-open-mic",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Toc Toc",
+   "date": "2026-11-14",
+   "time": "14:00",
+   "url": "https://www.ticketera.com/events/detail/toc-toc",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Voces De América",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/voces-de-america",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Indios de Mayaguez",
+   "date": "2026-11-14",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "WISIN",
+   "date": "2026-11-14",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/wisin",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "David Bisbal",
+   "date": "2026-11-14",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/david-bisbal",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Toc Toc",
+   "date": "2026-11-14",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/toc-toc",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Spelling Bee: Una Comedia Musical",
+   "date": "2026-11-14",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/spelling-bee",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Thriller, Philarmonic Tribute to Michael Jackson",
+   "date": "2026-11-14",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/thriller-philarmonic-tribute-to-michael-jackson",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivo Beach Club",
+   "title": "Christmas Bazaar",
+   "date": "2026-11-15",
+   "time": "11:00",
+   "url": "https://www.ticketera.com/events/detail/christmas-bazaar-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Luis Perico Ortiz Te Llegó la Trulla",
+   "date": "2026-11-15",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/luis-perico-ortiz-te-llego-la-trulla",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Criollos de Caguas",
+   "date": "2026-11-15",
+   "time": "16:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Spelling Bee: Una Comedia Musical",
+   "date": "2026-11-15",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/spelling-bee",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Toc Toc",
+   "date": "2026-11-15",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/toc-toc",
+   "type": "arts"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Criollos de Caguas",
+   "date": "2026-11-16",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Leones de Ponce",
+   "date": "2026-11-17",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Vivo Beach Club",
+   "title": "Miss Universe Meet & Greet",
+   "date": "2026-11-18",
+   "time": "14:00",
+   "url": "https://www.ticketera.com/events/detail/miss-universe-meet-greet",
+   "type": "community"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Senadores de San Juan",
+   "date": "2026-11-18",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Indios de Mayaguez",
+   "date": "2026-11-19",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Gigantes de Carolina",
+   "date": "2026-11-20",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Conep",
+   "date": "2026-11-20",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/conep",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Héctor Méndez: \"Que se Jo.. Jo.. Joda el Show\"",
+   "date": "2026-11-20",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/hector-mendez-y-que-se-jojo",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Comedy Lab Showcase",
+   "date": "2026-11-20",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/comedy-lab-showcase-4",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Miss Universe",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/miss-universe",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Clásico 5",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/concierto-clasico-5",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Senadores de San Juan",
+   "date": "2026-11-21",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "El Penthouse de Guille",
+   "date": "2026-11-21",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/el-apartamento-de-guille",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "¡Qué Crical!",
+   "date": "2026-11-21",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/que-crical",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Alma de tango: de Gardel a Piazzolla",
+   "date": "2026-11-22",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/alma-de-tango-de-gardel-a-piazzolla",
+   "type": "concert"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Caribbean Tenors - Tributo a Juan Gabriel",
+   "date": "2026-11-22",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/caribbeantenors-tributoajuangabriel",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Indios de Mayaguez",
+   "date": "2026-11-22",
+   "time": "16:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Danny Rivera",
+   "date": "2026-11-22",
+   "time": "17:30",
+   "url": "https://www.ticketera.com/events/detail/danny-rivera",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Miss Universe",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/miss-universe",
+   "type": "community"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Elevation Rhythm",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/elevation-rhythm",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Criollos de Caguas",
+   "date": "2026-11-23",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Indios de Mayaguez",
+   "date": "2026-11-24",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Miss Universe",
+   "date": "2026-11-24",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/miss-universe",
+   "type": "community"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Leones de Ponce",
+   "date": "2026-11-25",
+   "time": null,
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports",
+   "dateTbd": true
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Toño Rosario - El Cuquito Galáctico",
+   "date": "2026-11-25",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/tono-rosario-el-cuquito-galactico",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Cangrejeros de Santurce",
+   "date": "2026-11-27",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Carlos Sánchez Stand-Up Comedy",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/carlos-sanchez-stand-up-comedy",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-27",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-28",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "\"The Hayley Williams Show\"",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/hayley-williams",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Pops 2: Deck the Halls: A Symphonic Christmas",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/pops-2-deck-the-hall-a-symphonic-christmas",
+   "type": "concert"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Gratitud",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/gratitud",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-11-28",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Rawayana",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/rawayana",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Maestra Vida: El Musical de Rubén Blades",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/maestra-vida-el-musical-de-ruben-blades",
+   "type": "arts"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Gigantes de Carolina",
+   "date": "2026-11-29",
+   "time": "16:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Rawayana",
+   "date": "2026-11-29",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/rawayana",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Leones de Ponce",
+   "date": "2026-11-30",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Criollos de Caguas",
+   "date": "2026-12-01",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Un Día Después",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/un-dia-despues",
+   "type": "community"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-12-03",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Una Cristiana Rookie",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/una-cristiana-rookie",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces 2026 45to Aniversario",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-2026-45to-aniversario",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Mario VI 10 Años Sin Reírme",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/mario-vi-10-anos-sin-reirme",
+   "soldOut": true,
+   "type": "community"
+  },
+  {
+   "venue": "Puerto Rico Convention Center",
+   "title": "Inflalandia - Christmas Park",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://www.ticketera.com/events/detail/inflalandia-christmas-park-1",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Familiar 2",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://www.ticketera.com/events/detail/concierto-familiar-2",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "El Duelo del Caribe: República Dominicana vs. Puerto Rico Béisbol",
+   "date": "2026-12-05",
+   "time": "19:21",
+   "url": "https://www.ticketera.com/events/detail/el-duelo-del-caribe-republica-dominicana-vs-puerto-rico",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces 2026 45to Aniversario",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-2026-45to-aniversario",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Stryper - Four Decades & Counting",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/stryper-four-decades-counting",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "La Fiesta Del Divorcio",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/la-fiesta-del-divorcio",
+   "type": "arts"
+  },
+  {
+   "venue": "Puerto Rico Convention Center",
+   "title": "International Puerto Rico Tattoo Convention 2026",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/international-puerto-rico-tattoo-convention-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Elsewhere in San Juan",
+   "title": "International Puerto Rico Tattoo Convention 2026",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/international-puerto-rico-tattoo-convention-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces 2026 45to Aniversario",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-2026-45to-aniversario",
+   "type": "arts"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Mario VI 10 Años Sin Reírme",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "url": "https://www.ticketera.com/events/detail/mario-vi-10-anos-sin-reirme",
+   "type": "community"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Criollos de Caguas",
+   "date": "2026-12-07",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Kany García – Puerta Abierta Tour",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/kany-garcia-puerta-abierta-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Leones de Ponce",
+   "date": "2026-12-08",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-12-09",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Cangrejeros de Santurce",
+   "date": "2026-12-10",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "No Digas Nombres",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/no-digas-nombres",
+   "type": "community"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces y el Rey de los Ratones",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-y-el-rey-de-los-ratones-2",
+   "type": "community"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Moneró Café Teatro",
+   "title": "Charlie Sepúlveda - Navi Jazz",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/charlie-sepulveda-navi-jazz-1",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Dr. Seuss's How The Grinch Stole Christmas!",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/dr-seuss-how-the-grinch-stole-christmas",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Menudo 50",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/menudo50",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces y el Rey de los Ratones",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-y-el-rey-de-los-ratones-2",
+   "type": "community"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "El Cascanueces y el Rey de los Ratones",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/el-cascanueces-y-el-rey-de-los-ratones-2",
+   "type": "community"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Natalia Jiménez",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://www.ticketera.com/events/detail/natalia-jimenez",
+   "type": "concert"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-13",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "Between Stars",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/between-stars",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "San Juan Bowl",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.ticketera.com/events/detail/san-juan-bowl",
+   "type": "sports"
+  },
+  {
+   "venue": "Bellas Artes de Caguas",
+   "title": "Mamma Mia!",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/mamma-mia",
+   "type": "community"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Keropi Sánchez: Sorpresa Navideña",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/keropi-sanchez-sorpresa-navidena",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Tradicional de Navidad",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/concierto-tradicional-de-navidad",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Gigantes de Carolina",
+   "date": "2026-12-18",
+   "time": "19:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/les-miserables",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Rumbao",
+   "title": "Comedy Lab Showcase",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://www.ticketera.com/events/detail/comedy-lab-showcase-4",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "url": "https://www.ticketera.com/events/detail/les-miserables",
+   "type": "arts"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Concierto Tradicional de Navidad",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.ticketera.com/events/detail/concierto-tradicional-de-navidad",
+   "type": "concert"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Cangrejeros de Santurce vs Gigantes de Carolina",
+   "date": "2026-12-19",
+   "time": "19:21:00",
+   "url": "https://www.ticketera.com/events/category/deportes",
+   "type": "sports"
+  },
+  {
+   "venue": "Coca-Cola Music Hall",
+   "title": "¡Qué Junte! - Los Duros de la Comedia",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/que-junte-los-duros-de-la-comedia",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.ticketera.com/events/detail/les-miserables",
+   "type": "arts"
+  },
+  {
+   "venue": "Coliseo de Puerto Rico",
+   "title": "Arcángel - La Última Parada: La 8va Maravilla World Tour",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/la-ultima-parada-la-8va-maravilla-world-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "George Michael Reborn",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "url": "https://www.ticketera.com/events/detail/george-michael-reborn",
+   "type": "concert"
+  }
+ ]
+}
