@@ -1,8 +1,11 @@
 {
- "links": {},
+ "links": {
+  "https://littlecreek.com/entertainment/shows": "2026-12-23"
+ },
  "guard": {
   "https://7cedars.com/specialevents/": "2026-12-21",
   "https://jeffcofairgrounds.org/events/": "2026-12-21",
+  "https://littlecreek.com/entertainment/shows": "2026-12-23",
   "https://storm.wnba.com/schedule/": "2026-12-21",
   "https://tourismoceanshores.com/convention-center/": "2026-12-23",
   "https://www.clallamcountywa.gov/399/Fairgrounds": "2026-12-21",
