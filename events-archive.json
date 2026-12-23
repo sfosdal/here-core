@@ -2446,6 +2446,19 @@
     "checked": "2026-12-19T01:08:06.527Z",
     "from": 20.7
    }
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Mens Basketball vs. Purdue Fort Wayne Mastodons Mens Basketball",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
   }
  ]
 }
