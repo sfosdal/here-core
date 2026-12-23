@@ -58,7 +58,8 @@ export async function stampCapacity(events, previous, { today, seed = {}, fetchI
 
 export async function chromeManifestFetch(url) {
   const { spawnSync } = await import('node:child_process');
-  const r = spawnSync('uv', ['run', '--quiet', new URL('./cffi-fetch.py', import.meta.url).pathname, url], { encoding: 'utf8', maxBuffer: 64 << 20 });
+  const { cffiArgs } = await import('./feeds.mjs');
+  const r = spawnSync('uv', cffiArgs(new URL('./cffi-fetch.py', import.meta.url).pathname, [url]), { encoding: 'utf8', maxBuffer: 64 << 20 });
   if (r.error || r.status !== 0) throw new Error(`cffi-fetch.py: ${r.error ? r.error.message : `exit ${r.status}`}`);
   const v = JSON.parse(r.stdout)[url];
   if (typeof v === 'string') return { ok: true, status: 200, json: async () => JSON.parse(v), text: async () => v };

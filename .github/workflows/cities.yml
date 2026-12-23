@@ -77,6 +77,9 @@ jobs:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           ALLOW_NO_ARCHIVE: ${{ inputs.first_build && '1' || '' }}
         run: node scripts/fetch-events.mjs
+      - name: The rest of the city for a neighbourhood's Map view
+        working-directory: ${{ env.DIR }}
+        run: if [ -f scripts/city-map.mjs ]; then node scripts/city-map.mjs; fi
       - name: Sitemap, robots.txt and event structured data
         working-directory: ${{ env.DIR }}
         run: |
@@ -143,6 +146,18 @@ jobs:
           cp tools/cloudflare/_headers "$DIR/site/"
           cd "$DIR"
           npx --yes wrangler@4.176.0 deploy
+      - name: ESPN canary
+        id: canary
+        if: matrix.city == 'seattle' || matrix.city == 'lqa'
+        continue-on-error: true
+        working-directory: ${{ env.DIR }}
+        run: node scripts/espn-canary.mjs
+      - name: Write a failed ESPN canary into failures.json
+        if: steps.canary.outcome == 'failure'
+        working-directory: ${{ env.DIR }}
+        run: |
+          node -e 'const fs=require("fs"); let d={at:new Date().toISOString(),failures:[]}; try{d=JSON.parse(fs.readFileSync("failures.json","utf8"))}catch{}
+          d.failures.push({key:"ESPN canary: the API the live game block reads changed (see the canary step in the run)",what:"ESPN canary",count:1}); fs.writeFileSync("failures.json",JSON.stringify(d,null,1)+"\n")'
       - name: IndexNow ping
         continue-on-error: true
         run: |

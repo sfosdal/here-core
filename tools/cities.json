@@ -26,6 +26,9 @@
   "eugene": {
     "live": true
   },
+  "everett": {
+    "live": false
+  },
   "forks": {
     "live": true
   },
@@ -50,6 +53,9 @@
   "lincoln": {
     "live": false
   },
+  "lqa": {
+    "live": false
+  },
   "madison": {
     "live": false
   },
@@ -63,6 +69,9 @@
     "live": false
   },
   "omaha": {
+    "live": false
+  },
+  "pioneersquare": {
     "live": false
   },
   "portangeles": {
@@ -79,6 +88,9 @@
   },
   "sandiego": {
     "live": true
+  },
+  "seattle": {
+    "live": false
   },
   "spokane": {
     "live": true
