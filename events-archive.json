@@ -8801,6 +8801,102 @@
    "time": "21:00",
    "url": "https://www.eddiesattic.com/event/joe-gransden-his-little-big-band-with-special-guest-lavahi-sing-me-a-song-for-christmas-2/",
    "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "A Christmas Carol Reimagined",
+   "date": "2026-12-23",
+   "time": "14:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/a-christmas-carol-reimagined-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-23-2026/event/0E006474CA4AE801",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:06:39.840Z",
+    "from": 75.25
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-23",
+   "time": "15:00",
+   "url": "https://www.foxtheatre.org/events/detail/nutcracker-magical-christmas-ballet-nut",
+   "type": "community"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Joe Gransden & His Little Big Band with Special Guest Lavahi – “Sing Me a Song for Christmas”",
+   "date": "2026-12-23",
+   "time": "18:30",
+   "url": "https://www.eddiesattic.com/event/joe-gransden-his-little-big-band-with-special-guest-lavahi-sing-me-a-song-for-christmas-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Detroit Pistons",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-detroit-pistons-atlanta-georgia-12-23-2026/event/0E006505926B5289",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:06:59.983Z",
+    "from": 45.65
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Sounds of the Season",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sounds-of-the-season-atlanta-georgia-12-23-2026/event/0E0064ADDC0CA156",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:07:19.999Z",
+    "from": 92.9
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-23-2026/event/0E006474CA4FE805",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:07:40.133Z",
+    "from": 83.95
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Joe Gransden & His Little Big Band with Special Guest Lavahi – “Sing Me a Song for Christmas”",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "url": "https://www.eddiesattic.com/event/joe-gransden-his-little-big-band-with-special-guest-lavahi-sing-me-a-song-for-christmas-4/",
+   "type": "concert"
   }
  ]
 }
