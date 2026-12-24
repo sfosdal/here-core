@@ -8831,6 +8831,94 @@
    "time": "21:00:00",
    "url": "https://www.ticketweb.com/event/chrisette-michele-blue-note-hawaii-tickets/14383134",
    "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-23/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "The Nutcracker Ballet",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://kahilu.org/events/the-nutcracker-ballet/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Winter Break At HKM",
+   "date": "2026-12-23",
+   "time": "09:00",
+   "url": "https://kingsshops.com/event/winter-break-at-hkm/",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-23",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-23/",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Holiday Jazz",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "url": "https://proartsmaui.org/event/holiday-jazz-dec-23-2026-5pm/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-23-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Magical Mystery Show!",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/the-magical-mystery-show-blue-note-hawaii-tickets/14345674",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Holiday Jazz",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/holiday-jazz-dec-23-2026-730pm/",
+   "type": "concert"
   }
  ]
 }
