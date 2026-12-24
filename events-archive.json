@@ -3963,6 +3963,42 @@
     "checked": "2026-12-20T21:02:22.581Z",
     "from": 41.75
    }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "El Monstero - a Tribute To Pink Floyd",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-monstero-a-tribute-to-pink-saint-louis-missouri-12-23-2026/event/06006536AE41C3DA",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:10:41.651Z",
+    "from": 41.75
+   }
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "The Funky Butt Brass Band",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-funky-butt-brass-band-saint-louis-missouri-12-23-2026/event/0600654EE1DCDD76",
+   "type": "concert",
+   "tickets": {
+    "box": 137,
+    "resale": 0,
+    "checked": "2026-12-20T21:10:44.600Z",
+    "from": 25
+   }
   }
  ]
 }
