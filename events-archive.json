@@ -6749,6 +6749,62 @@
    "time": "19:30:00",
    "url": "https://www.portland5.com/keller-auditorium",
    "type": "arts"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Ben Rice’s Christmas Guitar Summit",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280442-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Dominic Walsh’s Storybook Nutcracker",
+   "date": "2026-12-23",
+   "time": "10:30",
+   "url": "https://www.portland5.com/event/dominic-walshs-storybook-nutcracker",
+   "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Lexie",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279772-lexie",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Ben Rice’s Christmas Guitar Summit",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "url": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
   }
  ]
 }
