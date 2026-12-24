@@ -7023,6 +7023,79 @@
     "checked": "2026-12-20T20:59:38.968Z",
     "from": 55.05
    }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-23",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-23-2026/event/0D00651BD7D7ADFF",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:05:19.341Z",
+    "from": 55.05
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-23-2026/event/0D006437B46FCD46",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:05:39.353Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. Chicago Bulls",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-chicago-bulls-miami-florida-12-23-2026/event/0D00650C8C213777",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:05:59.523Z",
+    "from": 53.24
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-23-2026/event/0D00651BD7DCAE21",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:06:19.624Z",
+    "from": 55.05
+   }
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Jessy & Friends",
+   "date": "2026-12-23",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b12e670bc7c930001827150",
+   "type": "concert"
   }
  ]
 }
