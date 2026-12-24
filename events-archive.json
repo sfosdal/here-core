@@ -8031,6 +8031,70 @@
    "time": "19:30:00",
    "url": "https://www.denvercenter.org/",
    "type": "arts"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Stephen Agyei",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/stephen-agyei",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-23",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-10/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-23",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents The Muppet Christmas Carol In Concert",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Hi-Dive Blues Band (Free)",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "url": "https://hi-dive.com/listing/hi-dive-blues-band-free-2/",
+   "type": "concert"
   }
  ]
 }
