@@ -2572,6 +2572,28 @@
    "time": "19:30:00",
    "url": "https://www.omahaperformingarts.org",
    "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "LOVB Nebraska v San Francisco Signal",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lovb-nebraska-v-san-francisco-signal-omaha-nebraska-12-23-2026/event/06006569BEB3AC30",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:11:04.731Z",
+    "from": 27.73
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Mannheim Steamroller",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "concert"
   }
  ]
 }
