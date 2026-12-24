@@ -2519,6 +2519,52 @@
    "time": "10:00",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146515",
    "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-23/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "The Nutcracker Ballet",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://kahilu.org/events/the-nutcracker-ballet/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Winter Break At HKM",
+   "date": "2026-12-23",
+   "time": "09:00",
+   "url": "https://kingsshops.com/event/winter-break-at-hkm/"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-23-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/"
   }
  ]
 }
