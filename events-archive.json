@@ -4577,6 +4577,28 @@
     "checked": "2026-12-22T23:18:41.492Z",
     "from": 46.08
    }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-23",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-23/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "The Magical Mystery Show!",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/the-magical-mystery-show-blue-note-hawaii-tickets/14345674",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:51:57.855Z",
+    "from": 56.85
+   }
   }
  ]
 }
