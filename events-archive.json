@@ -2031,6 +2031,30 @@
    "time": "10:00",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148320",
    "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Holiday Jazz",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "url": "https://proartsmaui.org/event/holiday-jazz-dec-23-2026-5pm/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Holiday Jazz",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/holiday-jazz-dec-23-2026-730pm/",
+   "type": "concert"
   }
  ]
 }
