@@ -1,6 +1,6 @@
 {
  "_": "scripts/capacity-seed.mjs — each Ticketmaster event id → its house from the seat-map manifest (0 = no manifest), read from a Mac; the build seeds capacities from it",
- "generated": "2026-12-23T00:12:53.833Z",
+ "generated": "2026-12-24T00:07:04.963Z",
  "events": {
   "0F006183A46A0D87": 3015,
   "0F006383C3AA8409": 70024,
@@ -486,6 +486,7 @@
   "0F006591AAF646A9": 68,
   "0F006591D45362F4": 68,
   "0F006592CA636A5C": 68,
-  "0F006592CE846D23": 68
+  "0F006592CE846D23": 68,
+  "0F006597A3CB5D2F": 68
  }
 }
