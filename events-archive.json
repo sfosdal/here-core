@@ -869,6 +869,29 @@
     "from": 30
    },
    "soldOut": true
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "For Kids From 1 To 92",
+   "date": "2026-12-23",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/for-kids-from-1-to-92-appleton-wisconsin-12-23-2026/event/070064F6D93878CF",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:12:28.196Z",
+    "from": 83.95
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "For Kids From 1 To 92",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/for-kids-from-1-to-92-appleton-wisconsin-12-23-2026/event/070064F6D93F78DF",
+   "type": "concert"
   }
  ]
 }
