@@ -8270,6 +8270,130 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/the-hemogoblins-the-saint-nicks-seatherny/711244?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Abbey Road - A Tribute To The Beatles",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://bellyup.com/calendar/14221404/abbey-road-christmas-show",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Los Yesterdays",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14413774/los-yesterdays-seby-the-graffiti-cats-san-diego-city-soul-club/",
+   "type": "concert"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-23",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-23-2026/event/0A0064B6BECBA3F1",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-23",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-23-2026/event/0A006529A3177C0C",
+   "tickets": {
+    "box": 12387,
+    "resale": 0,
+    "checked": "2026-12-20T21:04:19.025Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Snapdragon Stadium",
+   "title": "Sdccu Poinsettia Bowl: Oregon State Vs Stanford",
+   "date": "2026-12-23",
+   "time": "16:30:00",
+   "url": "https://www.ticketmaster.com/sdccu-poinsettia-bowl-oregon-state-vs-san-diego-california-12-23-2026/event/0A00650C9EDD9406",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:04:39.082Z",
+    "from": 45.32
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-23",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-23",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-23",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-23-2026/event/0A0064B6BEC7A3EE",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "DJ John Phillips Annual Christmas Party",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/dj-john-phillips-6/2026-12-23/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Che Cafe Collective",
+   "title": "Train Breaks Down, Holidays in United States",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ad8cff33691bc000138019d",
+   "end": "22:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Abbey Road Christmas Show",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/abbey-road-christmas-show-belly-up-tickets/14221404",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:20:11.325Z",
+    "from": 29.55
+   }
   }
  ]
 }
