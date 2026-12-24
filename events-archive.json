@@ -4825,6 +4825,64 @@
    "time": "21:00",
    "url": "https://themiramartheatre.com/event/rb-tuesday/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "The Commercialists play the music of \"A Charlie Brown Christmas\"",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/the-commercialists-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Minnesota Timberwolves",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-minnesota-timberwolves-milwaukee-wisconsin-12-23-2026/event/07006507EAF7DBAB",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-16T00:49:39.767Z",
+    "from": 23
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-23-2026/event/0700657EC5585939",
+   "tickets": {
+    "box": 40,
+    "resale": 0,
+    "checked": "2026-12-20T22:18:39.295Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-23-2026/event/070064D7DB5371A1",
+   "type": "arts"
   }
  ]
 }
