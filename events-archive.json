@@ -2848,6 +2848,22 @@
    "time": "17:30",
    "url": "https://hultcenter.org/events/eb-nutcracker-short-suite-26/",
    "type": "arts"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "The Eugene Saturday Market Holiday Market",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "url": "https://www.eugenesaturdaymarket.org/",
+   "type": "community"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Eugene Ballet: The Nutcracker",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "url": "https://hultcenter.org/events/ebc-the-nutcracker-26/",
+   "type": "arts"
   }
  ]
 }
