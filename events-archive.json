@@ -5275,6 +5275,21 @@
    "time": "20:00:00",
    "url": "http://acl-live.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Gary Clark Jr. w/ Alan Haynes",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-alan-haynes-austin-texas-12-23-2026/event/3A00658FDB63C425",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-23T08:31:57.331Z"
+   },
+   "soldOut": true
   }
  ]
 }
