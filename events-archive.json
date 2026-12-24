@@ -7396,6 +7396,20 @@
     "checked": "2026-12-19T01:13:33.151Z",
     "from": 52.87
    }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Terry Fator: A Very Terry Christmas",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/terry-fator-a-very-terry-christmas-las-vegas-nevada-12-23-2026/event/17006529A806A026",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:39:48.731Z",
+    "from": 52.87
+   }
   }
  ]
 }
