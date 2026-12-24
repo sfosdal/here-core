@@ -12575,6 +12575,140 @@
    "time": "20:30",
    "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-216/",
    "type": "concert"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-23",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-23-2026/event/070064EDC1FA364B",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:08:00.185Z",
+    "from": 133.56
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Wednesday Funday",
+   "date": "2026-12-23",
+   "time": "11:00",
+   "url": "https://www.reggieslive.com/show/wednesday-funday/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-23",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-23-2026/event/070064D1AD02762E",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:08:20.388Z",
+    "from": 1072.06
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-23",
+   "time": "14:45:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-rosemont-illinois-12-23-2026/event/04006514F18898A2",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:08:40.410Z",
+    "from": 59
+   }
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-23",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-23-2026/event/070064EDC2063656",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T01:20:52.999Z",
+    "from": 119.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wintrust Arena",
+   "title": "ALL Elite Wrestling presents Dynamite & Collision",
+   "date": "2026-12-23",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/all-elite-wrestling-presents-dynamite-collision-chicago-illinois-12-23-2026/event/07006541BE425E92",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:09:20.898Z",
+    "from": 37.2
+   }
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-23-2026/event/070064D1ACFD7625",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:09:41.071Z",
+    "from": 143.1
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-23-2026/event/070064EDC2013650",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "The TailDraggerz // Josh Robertson & The Saints // Angelo Vasta & The Calvary",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af8447425a1a100017bcc9a",
+   "type": "concert"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-rosemont-illinois-12-23-2026/event/04006514F18E98B6",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:10:21.464Z",
+    "from": 59
+   }
   }
  ]
 }
