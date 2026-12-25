@@ -5290,6 +5290,20 @@
     "checked": "2026-12-23T08:31:57.331Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Cirque Musica Holiday Wonderland",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/cirque-musica-holiday-wonderland-cedar-park-texas-12-24-2026/event/3A0064E9E72B2574",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:14:48.863Z",
+    "from": 53.3
+   }
   }
  ]
 }
