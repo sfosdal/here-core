@@ -2055,6 +2055,30 @@
    "time": "19:30",
    "url": "https://proartsmaui.org/event/holiday-jazz-dec-23-2026-730pm/",
    "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-24",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148321",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-12-24",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons-6/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Thursday Night Football: Texans vs. Eagles",
+   "date": "2026-12-24",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/thursday-night-football-texans-vs-eagles/",
+   "type": "community"
   }
  ]
 }
