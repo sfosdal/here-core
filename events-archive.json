@@ -118,6 +118,22 @@
    "time": "15:00",
    "url": "https://leavenworth.org/event/olde-towne-singers/2026-12-23/",
    "type": "concert"
+  },
+  {
+   "venue": "Front Street Park",
+   "title": "Live Holiday Music @ the Gazebo",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "url": "https://leavenworth.org/christmastown",
+   "type": "concert"
+  },
+  {
+   "venue": "Leavenworth Festhalle",
+   "title": "Olde Towne Singers",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "url": "https://leavenworth.org/event/olde-towne-singers-2/",
+   "type": "concert"
   }
  ]
 }
