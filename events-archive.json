@@ -8919,6 +8919,79 @@
    "time": "19:30",
    "url": "https://proartsmaui.org/event/holiday-jazz-dec-23-2026-730pm/",
    "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-24/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-24",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148321",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Hula Lessons",
+   "date": "2026-12-24",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/hula-lessons-6/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "Ching Athletics Complex",
+   "title": "Sheraton Hawaii Bowl: San Diego State vs UNLV",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://hawaiiathletics.com/sports/football/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Thursday Night Football: Texans vs. Eagles",
+   "date": "2026-12-24",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/thursday-night-football-texans-vs-eagles/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-24",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-24/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hunky Santa",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "url": "https://hulas.com/event/hunky-santa/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Charlie Brown Christmas",
+   "date": "2026-12-24",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/charlie-brown-christmas-blue-note-hawaii-tickets/14919133",
+   "type": "concert",
+   "soldOut": true
   }
  ]
 }
