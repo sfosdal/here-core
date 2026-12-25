@@ -12709,6 +12709,45 @@
     "checked": "2026-12-20T21:10:21.464Z",
     "from": 59
    }
+  },
+  {
+   "venue": "Reggies",
+   "title": "Xmas Eve",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "url": "https://www.reggieslive.com/show/xmas-eve-4/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-24-2026/event/070064D1AD077633",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:14:08.541Z",
+    "from": 110.9
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-24-2026/event/070064EDC20D365E",
+   "type": "arts"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
   }
  ]
 }
