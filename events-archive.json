@@ -4599,6 +4599,52 @@
     "checked": "2026-12-23T07:51:57.855Z",
     "from": 56.85
    }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-24",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "Ching Athletics Complex",
+   "title": "Sheraton Hawaii Bowl: San Diego State vs UNLV",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://hawaiiathletics.com/sports/football/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-24",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-24/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hunky Santa",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "url": "https://hulas.com/event/hunky-santa/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Charlie Brown Christmas",
+   "date": "2026-12-24",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/charlie-brown-christmas-blue-note-hawaii-tickets/14919133",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-24T00:10:24.975Z"
+   },
+   "soldOut": true
   }
  ]
 }
