@@ -2,7 +2,7 @@
  "links": {
   "https://alaskapac.org/events": "2026-12-23",
   "https://centertix.com/events/maria-bamford": "2026-12-23",
-  "https://centertix.com/events/nurse-john": "2026-12-22",
+  "https://centertix.com/events/nurse-john": "2026-12-25",
   "https://goseawolves.com/calendar.aspx?game_id=8063&sport_id=7": "2026-12-23",
   "https://goseawolves.com/calendar.aspx?game_id=8064&sport_id=7": "2026-12-23",
   "https://goseawolves.com/calendar.aspx?game_id=8065&sport_id=7": "2026-12-23",
@@ -24,21 +24,21 @@
   "https://goseawolves.com/sports/mens-ice-hockey/schedule": "2026-12-23",
   "https://thealaskaairlinescenter.com/events-tickets/calendar/": "2026-12-23",
   "https://tickets.anchoragewolverines.com/": "2026-12-23",
-  "https://www.49thstatebrewing.com/calendar/": "2026-12-22",
+  "https://www.49thstatebrewing.com/calendar/": "2026-12-25",
   "https://www.beartoothak.com/live-events": "2026-12-23"
  },
  "guard": {
-  "https://alaskabaseballleague.org/composite": "2026-12-21",
-  "https://alaskapac.org/events": "2026-12-21",
-  "https://centertix.com/": "2026-12-21",
-  "https://goseawolves.com/sports/mens-ice-hockey/schedule": "2026-12-21",
-  "https://koots.com/events": "2026-12-21",
-  "https://matsu.gov/": "2026-12-21",
-  "https://thealaskaairlinescenter.com/events-tickets/calendar/": "2026-12-21",
-  "https://tickets.anchoragewolverines.com/": "2026-12-21",
-  "https://www.49thstatebrewing.com/calendar/": "2026-12-21",
-  "https://www.alaskastatefair.org/site/concerts/": "2026-12-21",
-  "https://www.anchoragewolverines.com/schedule/": "2026-12-21",
-  "https://www.beartoothak.com/live-events": "2026-12-21"
+  "https://alaskabaseballleague.org/composite": "2026-12-25",
+  "https://alaskapac.org/events": "2026-12-25",
+  "https://centertix.com/": "2026-12-25",
+  "https://goseawolves.com/sports/mens-ice-hockey/schedule": "2026-12-25",
+  "https://koots.com/events": "2026-12-25",
+  "https://matsu.gov/": "2026-12-25",
+  "https://thealaskaairlinescenter.com/events-tickets/calendar/": "2026-12-25",
+  "https://tickets.anchoragewolverines.com/": "2026-12-25",
+  "https://www.49thstatebrewing.com/calendar/": "2026-12-25",
+  "https://www.alaskastatefair.org/site/concerts/": "2026-12-25",
+  "https://www.anchoragewolverines.com/schedule/": "2026-12-25",
+  "https://www.beartoothak.com/live-events": "2026-12-25"
  }
 }
