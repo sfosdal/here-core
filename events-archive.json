@@ -8095,6 +8095,38 @@
    "time": "21:00",
    "url": "https://hi-dive.com/listing/hi-dive-blues-band-free-2/",
    "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-24",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-9/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "DJ Blake Britton (Free)",
+   "date": "2026-12-24",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/dj-blake-britton-free/",
+   "type": "concert"
   }
  ]
 }
