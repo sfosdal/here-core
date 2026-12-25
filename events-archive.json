@@ -8897,6 +8897,28 @@
    "time": "21:00",
    "url": "https://www.eddiesattic.com/event/joe-gransden-his-little-big-band-with-special-guest-lavahi-sing-me-a-song-for-christmas-4/",
    "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-24-2026/event/0E006474CA53E80C",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:13:48.514Z",
+    "from": 80.9
+   }
   }
  ]
 }
