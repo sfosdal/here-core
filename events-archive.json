@@ -6805,6 +6805,22 @@
    "time": "19:30:00",
    "url": "https://www.portland5.com/keller-auditorium",
    "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280420-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Maurice Spencer",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279773-maurice-spencer",
+   "type": "concert"
   }
  ]
 }
