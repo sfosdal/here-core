@@ -7112,6 +7112,52 @@
    "time": "21:00",
    "url": "https://dice.fm/event/6b077a305024f30001c3c127",
    "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-25",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-25-2026/event/0D006437B474CD51",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:15:49.270Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Sébastien Léger [Lost Miracle]",
+   "date": "2026-12-25",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6adf390f8ce7790001290c1c",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "DJ Three b2b Öona Dahl",
+   "date": "2026-12-25",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af7760bfd864c0001b6da48",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "NAUGHTIVITY ft. Joe Pacheco",
+   "date": "2026-12-25",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10e57e635ae7000186cc61",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "M2 Back Room: Pitch Park",
+   "date": "2026-12-25",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af2787cdbec6c0001923578",
+   "type": "concert"
   }
  ]
 }
