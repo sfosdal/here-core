@@ -8992,6 +8992,38 @@
    "url": "https://www.ticketweb.com/event/charlie-brown-christmas-blue-note-hawaii-tickets/14919133",
    "type": "concert",
    "soldOut": true
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-25",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-25/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148322",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-21/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Charlie Brown Christmas",
+   "date": "2026-12-25",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/charlie-brown-christmas-blue-note-hawaii-tickets/14919143",
+   "type": "concert"
   }
  ]
 }
