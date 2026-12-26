@@ -27027,6 +27027,91 @@
    "time": "18:00",
    "url": "https://thetripledoor.net/event/6699700/776200156/land-of-the-sweets-the-burlesque-nutcracker",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-25",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Seahawks vs Rams X-Mas Party!",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/seahawks-vs-rams-x-mas-party/",
+   "type": "community",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Fiddler on the Roof",
+   "date": "2026-12-25",
+   "time": "12:00:00",
+   "url": "https://www.siff.net/programs-and-events/holiday-favorites/fiddler-on-the-roof",
+   "end": "15:01:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-25",
+   "time": "12:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "14:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-25",
+   "time": "12:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "14:15:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Werwulf",
+   "date": "2026-12-25",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "movie": true,
+   "end": "14:45:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-25",
+   "time": "15:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "18:30:00"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Los Angeles Rams",
+   "date": "2026-12-25",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-los-angeles-rams-seattle-washington-12-25-2026/event/0F006482E69A74E0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:17.416Z",
+    "from": 245.7
+   },
+   "soldOut": true
   }
  ]
 }
