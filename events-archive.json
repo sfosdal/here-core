@@ -8127,6 +8127,34 @@
    "time": "20:00",
    "url": "https://hi-dive.com/listing/dj-blake-britton-free/",
    "type": "concert"
+  },
+  {
+   "venue": "Empower Field at Mile High",
+   "title": "Denver Broncos vs. Buffalo Bills",
+   "date": "2026-12-25",
+   "time": "14:30:00",
+   "url": "https://www.ticketmaster.com/denver-broncos-vs-buffalo-bills-denver-colorado-12-25-2026/event/1E00647804243779",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Netflix"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-23T08:16:31.611Z",
+    "from": 310.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Kickback Xmas With Tinsel Junk (Free)",
+   "date": "2026-12-25",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/kickback-xmas-with-tinsel-junk/",
+   "type": "concert"
   }
  ]
 }
