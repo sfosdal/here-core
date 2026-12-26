@@ -4657,6 +4657,47 @@
    "time": "",
    "url": "https://owlnthistle.com/live-music-schedule",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-25",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs Rams X-Mas Party!",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/seahawks-vs-rams-x-mas-party/",
+   "type": "community",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Los Angeles Rams",
+   "date": "2026-12-25",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-los-angeles-rams-seattle-washington-12-25-2026/event/0F006482E69A74E0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:17.416Z",
+    "from": 245.7
+   },
+   "soldOut": true
   }
  ]
 }
