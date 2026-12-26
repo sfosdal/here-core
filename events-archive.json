@@ -4645,6 +4645,20 @@
     "checked": "2026-12-24T00:10:24.975Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Charlie Brown Christmas",
+   "date": "2026-12-25",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/charlie-brown-christmas-blue-note-hawaii-tickets/14919143",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-24T00:10:26.872Z",
+    "from": 34.28
+   }
   }
  ]
 }
