@@ -12748,6 +12748,47 @@
    "time": "13:00:00",
    "url": "https://www.chicagoshakes.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Chicago Bears Tailgate Party",
+   "date": "2026-12-25",
+   "time": "07:00",
+   "url": "https://www.reggieslive.com/show/chicago-bears-tailgate-party-37/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "Netflix"
+    ]
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "Open XMAS Day",
+   "date": "2026-12-25",
+   "time": "07:00",
+   "url": "https://www.reggieslive.com/show/open-xmas-day/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soldier Field",
+   "title": "Chicago Bears vs. Green Bay Packers",
+   "date": "2026-12-25",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bears-vs-green-bay-packers-chicago-illinois-12-25-2026/event/04006453E12DB688",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Netflix"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T21:16:09.310Z",
+    "from": 565.25
+   },
+   "soldOut": true
   }
  ]
 }
