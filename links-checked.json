@@ -1,10 +1,9 @@
 {
  "links": {
-  "https://plazadetoroscancun.com.mx/": "2026-12-23",
-  "https://www.cancunfc.mx/": "2026-12-23",
-  "https://www.eticket.mx/masinformacion.aspx?idevento=34579": "2026-12-23",
-  "https://www.facebook.com/TeatroAlamos/": "2026-12-23",
-  "https://www.teatrodecancun.com.mx/": "2026-12-23"
+  "https://plazadetoroscancun.com.mx/": "2026-12-26",
+  "https://www.cancunfc.mx/": "2026-12-26",
+  "https://www.eticket.mx/masinformacion.aspx?idevento=34579": "2026-12-26",
+  "https://www.teatrodecancun.com.mx/": "2026-12-26"
  },
  "guard": {
   "https://iculturacancun.com/teatro-de-la-ciudad/": "2026-12-25",
@@ -15,7 +14,6 @@
   "https://www.facebook.com/TeatroAlamos/": "2026-12-23",
   "https://www.lnbp.mx/calendario": "2026-12-23",
   "https://www.teatrodecancun.com.mx/": "2026-12-25",
-  "https://www.tigresqroo.com/calendario": "2026-12-25",
-  "https://x.com/auditoriostoa": "2026-12-22"
+  "https://www.tigresqroo.com/calendario": "2026-12-25"
  }
 }
