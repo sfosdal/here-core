@@ -4659,6 +4659,68 @@
     "checked": "2026-12-24T00:10:26.872Z",
     "from": 34.28
    }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-15/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "My Sassy Girl (4K Restoration)",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/my-sassy-girl-4k-restoration-18pg",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-26/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mysterious Skin (4K Remaster)",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/mysterious-skin-4k-remaster-q1zy",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Eric Bellinger",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/eric-bellinger-blue-note-hawaii-tickets/14176754",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:50:43.153Z",
+    "from": 34.28
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Neon: Afterglow",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "url": "https://hulas.com/event/neon/",
+   "type": "concert"
   }
  ]
 }
