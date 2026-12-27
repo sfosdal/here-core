@@ -12789,6 +12789,190 @@
     "from": 565.25
    },
    "soldOut": true
+  },
+  {
+   "venue": "Reggies",
+   "title": "Open Mic Comedy",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://www.reggieslive.com/show/open-mic-comedy-250/",
+   "type": "concert"
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presented-by-chicago-illinois-12-26-2026/event/040065281742CAF9",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-16T01:05:12.729Z",
+    "from": 51.05
+   }
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-26-2026/event/070064D1AD14763F",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:12:47.060Z",
+    "from": 176.49
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-26",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-26-2026/event/070064EDC219366A",
+   "type": "arts"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Cumbia Catedral: Holiday Edition",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6add4b66f3cb350001c59640",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Detroit Pistons",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-detroit-pistons-chicago-illinois-12-26-2026/event/0400650EE8C32C90",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:08:59.203Z",
+    "from": 69.05
+   }
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Holiday of Horror 2026 Edition",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/holiday-of-horror-2026-edition-reggies-rock-club-tickets/14993403?REFERRAL_ID=tmfeed",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:50:45.122Z",
+    "from": 33.7
+   }
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-26-2026/event/070064D1AD0F763A",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-14T01:28:32.560Z",
+    "from": 118.06
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-26-2026/event/070064EDC2123664",
+   "type": "arts"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "PRINCEMAS 10th Anniversary!",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aea291553eca800013bb538",
+   "type": "concert"
+  },
+  {
+   "venue": "Lemon",
+   "title": "Paul Abella Trio",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6b0f8f2c6f4bc000010259d2",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "Conrad Taylor",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://concordmusichall.com/calendar/conrad-taylor/",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "33 Below",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aed4a97bc599a000150bcac",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "Zorza [Transitions]",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6adfbb183e36e20001403215",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Green Velvet (18+ Event)",
+   "date": "2026-12-26",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "HA/HA to Hell",
+   "date": "2026-12-26",
+   "time": "22:30",
+   "url": "https://www.reggieslive.com/show/ha-ha-to-hell-33/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Holiday of Horror 2026",
+   "date": "2026-12-26",
+   "time": "23:30",
+   "url": "https://www.reggieslive.com/show/holiday-of-horror-2026-3/",
+   "type": "concert"
   }
  ]
 }
