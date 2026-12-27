@@ -1,5 +1,16 @@
 {
  "links": {
+  "https://boletos.prticket.com/events/en/enamorado": "2026-12-27",
+  "https://boletos.prticket.com/events/es/cristiano": "2026-12-27",
+  "https://boletos.prticket.com/events/es/deps": "2026-12-27",
+  "https://boletos.prticket.com/events/es/dragacadabra": "2026-12-27",
+  "https://boletos.prticket.com/events/es/lunayvecky": "2026-12-27",
+  "https://boletos.prticket.com/events/es/rickycolonesencia": "2026-12-27",
+  "https://boletos.prticket.com/events/es/sound-magic": "2026-12-27",
+  "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes": "2026-12-27",
+  "https://boletos.prticket.com/events/es/trolls": "2026-12-27",
+  "https://boletos.prticket.com/events/es/vegan-paradise": "2026-12-27",
+  "https://boletos.prticket.com/events/es/winterclash2027": "2026-12-27",
   "https://coliseodepuertorico.com/": "2026-12-27",
   "https://coliseodepuertorico.com/anagabriel-cpr": "2026-12-27",
   "https://coliseodepuertorico.com/arjona2027": "2026-12-27",
@@ -21,9 +32,12 @@
   "https://coliseodepuertorico.com/titonieves-cpr": "2026-12-27",
   "https://coliseodepuertorico.com/wisin2026": "2026-12-27",
   "https://ligapr.com/": "2026-12-27",
+  "https://pietix.com/la-guaguita-parrandera": "2026-12-27",
   "https://senadoresdesanjuan.com/": "2026-12-27",
   "https://vivobeachclub.com/": "2026-12-27",
   "https://www.bellasartescaguas.com/": "2026-12-27",
+  "https://www.bellasartescaguas.com/moner%C3%B3caf%C3%A9teatro": "2026-12-27",
+  "https://www.cba.pr.gov/": "2026-12-27",
   "https://www.cocacolamusichall.com/": "2026-12-27",
   "https://www.cocacolamusichall.com/events/detail/bulin-47": "2026-12-27",
   "https://www.cocacolamusichall.com/events/detail/de-la-rose": "2026-12-27",
@@ -36,12 +50,16 @@
   "https://www.hotelrumbaosanjuan.com/": "2026-12-27"
  },
  "guard": {
+  "https://boletos.prticket.com/": "2026-12-27",
   "https://bsnpr.com/": "2026-12-27",
   "https://coliseodepuertorico.com/": "2026-12-27",
   "https://ligapr.com/": "2026-12-27",
+  "https://pietix.com/": "2026-12-27",
   "https://senadoresdesanjuan.com/": "2026-12-27",
   "https://vivobeachclub.com/": "2026-12-27",
   "https://www.bellasartescaguas.com/": "2026-12-27",
+  "https://www.bellasartescaguas.com/moner%C3%B3caf%C3%A9teatro": "2026-12-27",
+  "https://www.cba.pr.gov/": "2026-12-27",
   "https://www.cocacolamusichall.com/": "2026-12-27",
   "https://www.prconvention.com/": "2026-12-27"
  }
