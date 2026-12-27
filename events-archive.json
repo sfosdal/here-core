@@ -2087,6 +2087,46 @@
    "time": "10:00",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148322",
    "type": "community"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "Baddies - Year End Take Over",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/baddies-year-end-take-over",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-26",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148323",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-26",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Desert Hollow",
+   "date": "2026-12-26",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/desert-hollow-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Very Kanekoa After-Christmas",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/a-very-kanekoa-christmas-dec-20/",
+   "type": "concert"
   }
  ]
 }
