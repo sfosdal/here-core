@@ -27112,6 +27112,351 @@
     "from": 245.7
    },
    "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x51769"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47967",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-26",
+   "time": "10:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-26",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51768"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Broadway Vocal Performance Workshop Series",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "url": "https://www.stgpresents.org/events/broadway-vocal-performance-workshop-series/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-26",
+   "time": "12:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "14:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-26",
+   "time": "12:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "15:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-26",
+   "time": "12:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "14:15:00"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-26",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x51276",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Dickens Carolers",
+   "date": "2026-12-26",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-dickens-carolers",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Werwulf",
+   "date": "2026-12-26",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "movie": true,
+   "end": "14:45:00"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Klondike - The Last Adventure",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138078",
+   "type": "community"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-26",
+   "time": "13:00:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-26-2026/event/0F00651CD9B237A0",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T09:45:16.654Z",
+    "from": 126.6
+   }
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51770"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612261500",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Seattle Civic Band",
+   "date": "2026-12-26",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-seattle-civic-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling Of The Holidays",
+   "date": "2026-12-26",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-26-2026/event/0F006545E593C2D0",
+   "type": "arts"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "3:30pm Preshow Talkback Upgrade",
+   "date": "2026-12-26",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/330pm-preshow-talkback-upgrade-seattle-washington-12-26-2026/event/0F0065469B3A641A",
+   "tickets": {
+    "box": 155,
+    "resale": 0,
+    "checked": "2026-12-20T22:10:54.177Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-26",
+   "time": "17:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x51277",
+   "type": "arts"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-26",
+   "time": "18:30",
+   "url": "https://thetripledoor.net/event/6699702/776200158/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-26",
+   "time": "18:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Pigpen & The Royal We",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/187061162/pigpen-the-royal-we",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-26-2026/event/0F00651CD9B737A7",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T09:45:36.768Z",
+    "from": 165.6
+   }
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51910"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Boydream",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/boydream-26-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "The True Loves - Ages 21+",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "http://nectarlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Ayron Jones w/ Annie J *Benefitting Treehouse*",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "url": "https://app.opendate.io/e/ayron-jones-w-annie-j-benefitting-treehouse-december-26-2026-795731",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling Of The Holidays",
+   "date": "2026-12-26",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-26-2026/event/0F006545E599C2D8",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-16T01:08:27.714Z",
+    "from": 119.6
+   }
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "6:30pm Preshow Talkback Upgrade",
+   "date": "2026-12-26",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/630pm-preshow-talkback-upgrade-seattle-washington-12-26-2026/event/0F0065469B416421",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:11:18.910Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Soul Food",
+   "date": "2026-12-26",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/soul-food-chop-suey-tickets/15056573",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:50:46.844Z",
+    "from": 19.31
+   }
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Ceremony Presents: 80's and Beyond Dance Party w/ DJ Evan Blackstone ",
+   "date": "2026-12-26",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/ceremony-presents80s-and-beyond-dance-clock-out-lounge-tickets/14416244",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:50:48.688Z",
+    "from": 15.94
+   }
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-26",
+   "time": "21:30",
+   "url": "https://thetripledoor.net/event/6699703/776200160/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000108387027",
+   "type": "concert"
   }
  ]
 }
