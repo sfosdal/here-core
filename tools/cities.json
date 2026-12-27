@@ -27,7 +27,7 @@
     "live": true
   },
   "everett": {
-    "live": false
+    "live": true
   },
   "forks": {
     "live": true
@@ -90,7 +90,7 @@
     "live": true
   },
   "seattle": {
-    "live": false
+    "live": true
   },
   "spokane": {
     "live": true
