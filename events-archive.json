@@ -8155,6 +8155,99 @@
    "time": "20:00",
    "url": "https://hi-dive.com/listing/kickback-xmas-with-tinsel-junk/",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Cameron Esposito",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/cameron-esposito",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-26",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-26",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Rustlers Against Law & Order (Free)",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/rustlers-against-law-order-free/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "SIDEQUEST",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "url": "https://www.axs.com/events/1629394/sidequest-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "Club Slayyy: Slayyyter + Hyperpop Night",
+   "date": "2026-12-26",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/club-slayyy-slayyyter-hyperpop-night-denver-colorado-12-26-2026/event/1E0065737AC82615",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 344,
+    "resale": 0,
+    "checked": "2026-12-23T08:17:22.195Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Madam X",
+   "date": "2026-12-26",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/madam-x-club-vinyl-tickets/15071593",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:51:18.640Z",
+    "from": 24.95
+   }
   }
  ]
 }
