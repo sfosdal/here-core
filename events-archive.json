@@ -8410,6 +8410,143 @@
    "time": "14:00:00",
    "url": "https://www.theoldglobe.org/",
    "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Jimmy's Buffet - A Tribute to Jimmy Buffett",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://bellyup.com/calendar/14221484/jimmy-s-buffet-a-pirate-looks-at-80-birthday-bash-w-toga-party-band",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "SD Loves R&B",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14428814/sd-loves-r-b-nate-rioz-eli-in-the-mix-almond-eyez-ant-banks-prince-jones/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-26",
+   "time": "13:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-26",
+   "time": "13:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "World Ballet Company: The Nutcracker",
+   "date": "2026-12-26",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-san-diego-california-12-26-2026/event/0A006537D2A61ADF",
+   "type": "arts",
+   "tickets": {
+    "box": 776,
+    "resale": 0,
+    "checked": "2026-12-20T22:02:46.909Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Chris James & Patrick Rynn",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/blue-four-2/2026-12-26/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-26",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-26",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Fresh Veggies Micro Brass, REZA",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b071f767a697500018ffc96",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "World Ballet Company: The Nutcracker",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-san-diego-california-12-26-2026/event/0A006491C56EB1B3",
+   "type": "arts",
+   "tickets": {
+    "box": 685,
+    "resale": 0,
+    "checked": "2026-12-20T22:02:49.368Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Faux Fighters - Tribute to Foo Fighters",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/faux-fighters-tribute-to-foo-fighters-san-diego-california-12-26-2026/event/0A0065666FF34250",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:03:09.593Z",
+    "from": 21
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Wildside",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/wildside-43/2026-12-26/",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Jimmy's Buffet: A Pirate Looks at 80 Birthday Bash w/ Toga Party Band",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/jimmys-buffet-a-pirate-looks-belly-up-tickets/14221484",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:50:41.280Z",
+    "from": 32.55
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Big Sandy and His Fly-Rite Boys, James Intveld",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/big-sandy-and-his-fly-rite-boys-james-intveld/711797?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
