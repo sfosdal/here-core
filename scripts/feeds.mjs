@@ -1060,7 +1060,58 @@ async function fetchPopmenu(url, ua, label, opts) {
 
 export const PAUSED_KINDS = new Set(['dice']);
 
-const KINDS = { tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
+export function parseTixbyEvents(html, { venue, tz = 'UTC', base = '', drop, today = '' } = {}) {
+  const read = (name) => {
+    const m = new RegExp(`\\b${name}\\s*=\\s*(\\[\\{[^\\n]*\\])\\s*;?\\s*(?:\\n|$)`).exec(String(html || ''));
+    return m ? JSON.parse(m[1]) : [];
+  };
+  const info = new Map(read('events').map((e) => [e._id, e]));
+  const out = [];
+  for (const e of read('EVENTS')) {
+    const i = info.get(e._id);
+    const title = String(i?.name || '').replace(/\s+/g, ' ').trim();
+    if (!title || (drop && drop.test(title))) continue;
+    const starts = [...new Set((e.performances || []).flat().map((p) => Date.parse(p.startDate)).filter(Number.isFinite))].sort((a, b) => a - b);
+    const mains = starts.filter((t, n) => !(starts[n + 1] - t <= 3 * 3600e3));
+    for (const t of mains) {
+      const w = wallClock(t, tz);
+      if (w.slice(0, 10) < today) continue;
+      out.push({ venue, title, date: w.slice(0, 10), time: w.slice(11, 16), url: new URL(i.listingUrl || '/', base).href });
+    }
+  }
+  return out;
+}
+async function fetchTixby(url, ua, label, opts) {
+  const { feed = {}, venue, tz, drop } = opts;
+  const evs = parseTixbyEvents(await fetchText(url, ua), { venue, tz, base: url, drop: drop || feed.drop, today: new Date().toISOString().slice(0, 10) });
+  console.log(`${label} (Tixby): ${evs.length} listings`);
+  return evs;
+}
+export function parseCarbonhouseList(body, base) {
+  let html = String(body || '');
+  try { const j = JSON.parse(html); if (typeof j === 'string') html = j; } catch { }
+  const taglines = html.split(/<div class="eventItem/).slice(1).filter((c) => /class="title[^"]*">\s*<a href="/.test(c)).map((c) => decode((/class="tagline">([\s\S]*?)<\/h4>/.exec(c) || [])[1] || '').replace(/\s+/g, ' ').trim());
+  return parseTicketeraList(html, base).map((c, i) => ({ ...c, title: taglines[i] ? `${c.title}: ${taglines[i]}` : c.title }));
+}
+async function fetchCarbonhouse(url, ua, label, opts) {
+  const { feed = {}, venue, drop } = opts;
+  const no = drop || feed.drop;
+  const cards = parseCarbonhouseList(await fetchText(url, ua), url).filter((c) => !(no && no.test(c.title)));
+  const out = [];
+  for (const c of cards) {
+    const [start, end] = ticketeraDates(c.dateText);
+    if (!start) { console.error(`${label}: no date in "${c.dateText}" (${c.title})`); continue; }
+    let page = '';
+    try { page = await fetchText(c.href, ua); } catch (err) { console.error(`${label}: ${c.href} ${err.message}`); }
+    const d = parseTicketeraDetail(page, start);
+    const shows = d.showings.filter((s) => s.date >= start && s.date <= end);
+    for (const s of shows.length ? shows : [{ date: start, time: d.time }]) out.push({ venue, title: c.title, date: s.date, time: s.time, url: c.href, ...(s.soldOut ? { soldOut: true } : {}) });
+  }
+  console.log(`${label} (carbonhouse): ${out.length} listings from ${cards.length} events`);
+  return out;
+}
+
+const KINDS = { tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
 
 export const feedFailedVenues = new Set();
 export const feedQuietVenues = new Map();
@@ -1073,7 +1124,7 @@ export function feedSources(city, ua) {
     if (!fn) { console.error(`${label}: unknown feed kind "${feed.kind}"`); return []; }
     let rows;
     if (PAUSED_KINDS.has(feed.kind)) { console.log(`${label}: ${feed.kind} reading paused, its last rows are kept`); rows = []; }
-    else try { rows = await fn(feed.url, ua, label, { drop: feed.drop, maxRepeat: feed.maxRepeat, venues: feed.venues, rooms: feed.rooms || feed.venues, types, defaultType: venue ? city.venues[venue].type : feed.type, feed, venue, tz: city.tz }); }
+    else try { rows = await fn(feed.url, feed.ua || ua, label, { drop: feed.drop, maxRepeat: feed.maxRepeat, venues: feed.venues, rooms: feed.rooms || feed.venues, types, defaultType: venue ? city.venues[venue].type : feed.type, feed, venue, tz: city.tz }); }
     catch (err) { if (venue) feedFailedVenues.add(venue); else feedQuietSites.set(feed.url, label); throw err; }
     if (!rows.length) { if (!venue) feedQuietSites.set(feed.url, label); else if (feedFailedHost(feed.url)) feedFailedVenues.add(venue); else feedQuietVenues.set(venue, (feedQuietVenues.get(venue) || []).concat(feed.url)); }
     return rows;

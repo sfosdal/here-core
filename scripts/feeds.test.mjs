@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
+import { parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
@@ -612,4 +612,19 @@ test('cffi-fetch.py starts with that command line', { skip: !existsSync(cffiScri
   const r = spawnSync('uv', cffiArgs(script, []), { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
   assert.deepEqual(JSON.parse(r.stdout), {});
+});
+
+test('parseTixbyEvents (Coliseo): the start on the city clock, a meet and greet or sound check before the show left out, two shows a day kept, past and dropped ones out', () => {
+  const list = [{ _id: 'a', name: 'Luis Fonsi', listingUrl: '/fonsi' }, { _id: 'b', name: 'Monster Jam', listingUrl: '/mj' }, { _id: 'c', name: 'Old', listingUrl: '/old' }, { _id: 'd', name: 'Abonados 2027', listingUrl: '/ab' }];
+  const at = (...d) => [d.map((startDate) => ({ startDate }))];
+  const dates = [{ _id: 'a', performances: at('2027-02-21T00:30:00.000Z', '2027-02-20T22:30:00.000Z', '2027-02-20T23:00:00.000Z') }, { _id: 'b', performances: at('2027-10-30T17:00:00.000Z', '2027-10-30T23:00:00.000Z') }, { _id: 'c', performances: at('2026-01-01T00:00:00.000Z') }, { _id: 'd', performances: at('2027-01-02T00:00:00.000Z') }];
+  const html = `<script>\nconst events = ${JSON.stringify(list)};\nconst EVENTS = ${JSON.stringify(dates)};\n</script>`;
+  const evs = parseTixbyEvents(html, { venue: 'Coliseo', tz: 'America/Puerto_Rico', base: 'https://c.pr/', drop: /abonados/i, today: '2026-12-27' });
+  assert.deepEqual(evs.map((e) => `${e.title}|${e.date} ${e.time}|${e.url}`), ['Luis Fonsi|2027-02-20 20:30|https://c.pr/fonsi', 'Monster Jam|2027-10-30 13:00|https://c.pr/mj', 'Monster Jam|2027-10-30 19:00|https://c.pr/mj']);
+  assert.deepEqual(parseTixbyEvents('<html></html>', { venue: 'Coliseo' }), []);
+});
+test('parseCarbonhouseList: the JSON-wrapped list, the tagline after the title', () => {
+  const card = (t, tag) => `<div class="eventItem entry"><div class="date">Apr 18 , 2027</div><h3 class="title "><a href="https://m.pr/${t}" title="More Info">${t}</a></h3>${tag ? `<h4 class="tagline">\n ${tag}\t</h4>` : ''}</div>`;
+  const cards = parseCarbonhouseList(JSON.stringify(card('Bulin', 'World Tour') + card('Divino', '')), 'https://m.pr/');
+  assert.deepEqual(cards.map((c) => [c.title, c.dateText, c.href]), [['Bulin: World Tour', 'Apr 18 , 2027', 'https://m.pr/Bulin'], ['Divino', 'Apr 18 , 2027', 'https://m.pr/Divino']]);
 });

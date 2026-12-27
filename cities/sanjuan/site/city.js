@@ -23,6 +23,7 @@
       color: '#2e5a9e',
       url: 'https://coliseodepuertorico.com/',
       icon: 'marks/venues/coliseodepuertorico.com.png',
+      feed: { kind: 'tixby', ua: 'here.events calendar build (+https://here.events)', url: 'https://coliseodepuertorico.com/', drop: /\babonados?\b|\bpre-?venta\b/i },
       alias: /coliseo de puerto rico|\bcholi\b/i,
     },
     'Coca-Cola Music Hall': {
@@ -33,6 +34,7 @@
       color: '#9e2e3e',
       url: 'https://www.cocacolamusichall.com/',
       icon: 'marks/venues/cocacolamusichall.com.png',
+      feed: { kind: 'carbonhouse', ua: 'here.events calendar build (+https://here.events)', url: 'https://www.cocacolamusichall.com/events/events_ajax/0?category=0&venue=0&team=0&exclude=&per_page=60&came_from_page=event-list-page', drop: /\babonados?\b|\bpre-?venta\b/i },
       alias: /coca.?cola music hall/i,
     },
     'Centro de Bellas Artes': {
@@ -123,13 +125,7 @@
     },
   };
 
-  var FEEDS = [
-    { kind: 'ticketera', label: 'Ticketera', url: 'https://www.ticketera.com',
-      pages: ['/events/venue/coliseo-de-puerto-rico', '/events/venue/coca-cola-music-hall', '/events/venue/cba-santurce', '/events/venue/puerto-rico-convention-center', '/events/venue/vivo-beach-club', '/events/venue/hotel-rumbao-san-juan', '/events/venue/bellas-artes-de-caguas', '/events/venue/monero-cafe-teatro-bar'],
-      drop: /\babonados?\b|\bpre-?venta\b/i },
-    { kind: 'ticketera', label: 'Ticketera (sports)', url: 'https://www.ticketera.com', pages: ['/events/category/deportes'],
-      rooms: /hiram bithorn|roberto clemente/i, drop: /\babonados?\b/i },
-  ];
+  var FEEDS = [];
 
   var DEFAULT_ON = ['Coliseo de Puerto Rico', 'Coca-Cola Music Hall', 'Centro de Bellas Artes', 'Puerto Rico Convention Center', 'Vivo Beach Club', 'Hotel Rumbao', 'Estadio Hiram Bithorn', 'Coliseo Roberto Clemente', 'Elsewhere in San Juan', 'Bellas Artes de Caguas', 'Moneró Café Teatro'];
   var DEFAULT_OFF = [];

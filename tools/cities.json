@@ -89,6 +89,9 @@
   "sandiego": {
     "live": true
   },
+  "sanjuan": {
+    "live": false
+  },
   "seattle": {
     "live": true
   },
