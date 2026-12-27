@@ -8919,6 +8919,74 @@
     "checked": "2026-12-20T21:13:48.514Z",
     "from": 80.9
    }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-26-2026/event/0E006474CA58E814",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:23:00.893Z",
+    "from": 75.25
+   }
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Charlotte Hornets",
+   "date": "2026-12-26",
+   "time": "15:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-charlotte-hornets-atlanta-georgia-12-26-2026/event/0E0065059270528E",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:23:21.013Z",
+    "from": 51.5
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Craig Campbell",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://www.eddiesattic.com/event/craig-campbell/",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Joual Single Release Show with Ian Maman & The Funks and Special Guest Jacob Botnick",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/joual-single-release-show-december-26-2026-814902",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "The Hip Hop Nutcracker",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.foxtheatre.org/"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Savannah Ghost Pirates",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-savannah-ghost-pirates-duluth-georgia-12-26-2026/event/0E0064C3DA5A2587",
+   "type": "sports"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Mother's Finest",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/mothers-finest-atlanta-georgia-12-26-2026/event/0E00654DEEA2B333",
+   "type": "concert"
   }
  ]
 }
