@@ -25370,6 +25370,276 @@
     45.5032,
     -73.5698
    ]
+  },
+  {
+   "title": "Late Night Cambalache Milonga-- w/guest DJ — Boston, MA",
+   "date": "2026-12-26",
+   "time": "",
+   "stage": "Dance Union",
+   "url": "http://www.bostontango.org",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "Boston, MA",
+   "geo": [
+    42.3588,
+    -71.0578
+   ]
+  },
+  {
+   "title": "Mariela's Practica — New York, NY",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "end": "14:00:00",
+   "stage": "Emmanuel Pierre-Antoine Dance Studio",
+   "url": "https://tango-flow.com/",
+   "type": "practica",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga - Tangueria — Montréal, QC",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "6396 Rue St-Hubert",
+   "url": "http://www.tangueria.org/",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Practilonga - Tango Club Rive Nord — Montréal, QC",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "Grand Studio",
+   "url": "https://tangoclubrivenord.com/practilonga-2/",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Practica - Tango Rico — Montréal, QC",
+   "date": "2026-12-26",
+   "time": "13:30",
+   "end": "16:00:00",
+   "stage": "1154 Av. Victoria studio u",
+   "url": "https://tangorico.com/boutique/fr/Evenement/la-practica-de-tango-rico-a-st-lambert-p435c97/",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Bare Bones — New York, NY",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "end": "17:30:00",
+   "stage": "Adelante Studios",
+   "url": "https://www.newyorktango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - Beg. Level 1 series — Washington, DC",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "end": "15:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - BEG. Level 1 series — Washington, DC",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "end": "15:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Practica - Las Piernas — Montréal, QC",
+   "date": "2026-12-26",
+   "time": "14:30",
+   "end": "17:30:00",
+   "stage": "2019 Rue Moreau",
+   "url": "https://laspiernastango.ca/#nos-activities",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington Open Práctica — Washington, DC",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "end": "17:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "On Break: Jacqueline’s Class & Práctica — Washington, DC",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "end": "18:30:00",
+   "stage": "4710 N Chambliss St",
+   "url": "https://sites.google.com/site/dctangocalendar/lincolnia",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "🎇 Pre NYE-EVE-EVE-EVE Milonga & Workshop — Austin, TX",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "end": "23:30:00",
+   "stage": "Austin Uptown Dance Studio",
+   "url": "https://www.facebook.com/share/1dMPJPhSqC/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "On Break: Milonga Fábrica — Washington, DC",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "end": "23:00:00",
+   "stage": "5130 Wilson Blvd",
+   "url": "https://sites.google.com/site/dctangocalendar/milonga-fabrica",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Saturday Night Milonga at Dance Underground DJ: Tony Fan — Seattle, WA",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "end": "00:00:00",
+   "url": "https://www.allseattletango.com/",
+   "type": "milonga",
+   "venue": "Pacific Northwest",
+   "tz": "America/Los_Angeles",
+   "place": "Seattle, WA",
+   "geo": [
+    47.6038,
+    -122.3301
+   ]
+  },
+  {
+   "title": "Speakeasy Milonga — New York, NY",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "end": "01:00:00",
+   "stage": "Prototype 237",
+   "url": "https://www.newyorktango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga - Studio Tango — Montréal, QC",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "end": "02:00:00",
+   "stage": "7755 boul St Laurent",
+   "url": "https://studiotango.ca/milonga-products/saturday-night-the-tsc-milonga",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Milonga Maleva - Special Edition — Washington, DC",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "end": "01:30:00",
+   "stage": "Chevy Chase Ballroom",
+   "url": "https://www.google.com/url?q=https://sites.google.com/site/dctangocalendar/milonga-maleva&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw23Cm8jfKxO_SiqlNVlf2o-",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
   }
  ]
 }
