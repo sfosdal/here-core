@@ -77,7 +77,7 @@
       url: 'https://www.allegiantstadium.com/events',
       icon: 'marks/venues/allegiantstadium.com.jpg',
       tm: { id: 'KovZ917Ax7n', match: 'allegiant', fallbackUrl: 'https://www.allegiantstadium.com/events', exclude: /\btours?\b|hotel packages|parking|tailgate|suite/i },
-      feed: { kind: 'cards', secondary: true, url: 'https://www.allegiantstadium.com/events', drop: /\btours?\b|hotel packages|parking|tailgate|suite/i,
+      feed: { kind: 'cards', chrome: true, secondary: true, url: 'https://www.allegiantstadium.com/events', drop: /\btours?\b|hotel packages|parking|tailgate|suite/i,
         item: /<div class="eventItem /, title: /<h3 class="title[^"]*">\s*<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/,
         when: /m-date__month">([^<]*)<\/span><span class="m-date__day">\s*(\d+)<\/span>(?:<span class="m-date__year">[^<\d]*(\d{4})<\/span>)?(?:[\s\S]*?<span class="start">\s*([^<]+)<)?/ },
       alias: /allegiant stadium/i,

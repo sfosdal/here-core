@@ -508,9 +508,17 @@ export function mapSquarespaceEvents(data, { venue, base = '', drop, type, types
 async function fetchSquarespace(url, ua, label, opts) {
   const { feed = {}, venue, types, defaultType, drop } = opts;
   const u = new URL(url); u.searchParams.set('format', 'json');
-  const res = await fetch(u, { headers: { 'User-Agent': ua, Accept: 'application/json' } });
-  if (!res.ok) { console.error(`${label} HTTP ${res.status}`); return []; }
-  const evs = mapSquarespaceEvents(await res.json(), { venue, base: u.origin, drop: drop || feed.drop, type: feed.type || defaultType, types, label, venues: opts.venues || feed.venues });
+  let data;
+  if (feed.chrome) {
+    const text = (await chromeFetch([u.href], label)).get(u.href);
+    if (text == null) throw new Error(`${label} (Squarespace): no answer from ${url}`);
+    data = JSON.parse(text);
+  } else {
+    const res = await fetch(u, { headers: { 'User-Agent': ua, Accept: 'application/json' } });
+    if (!res.ok) { console.error(`${label} HTTP ${res.status}`); return []; }
+    data = await res.json();
+  }
+  const evs = mapSquarespaceEvents(data, { venue, base: u.origin, drop: drop || feed.drop, type: feed.type || defaultType, types, label, venues: opts.venues || feed.venues });
   console.log(`${label} (Squarespace): ${evs.length} events`);
   return evs;
 }
