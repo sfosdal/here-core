@@ -1955,6 +1955,14 @@
    "time": "19:00:00",
    "url": "https://www.spokanearena.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "First Interstate Center for the Arts",
+   "title": "A Magical Cirque Christmas (Touring)",
+   "date": "2026-12-26",
+   "time": "18:00:00",
+   "url": "https://firstinterstatecenter.org/events/upcoming-events/",
+   "type": "arts"
   }
  ]
 }
