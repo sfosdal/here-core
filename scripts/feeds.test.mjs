@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
+import { parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
@@ -627,4 +627,23 @@ test('parseCarbonhouseList: the JSON-wrapped list, the tagline after the title',
   const card = (t, tag) => `<div class="eventItem entry"><div class="date">Apr 18 , 2027</div><h3 class="title "><a href="https://m.pr/${t}" title="More Info">${t}</a></h3>${tag ? `<h4 class="tagline">\n ${tag}\t</h4>` : ''}</div>`;
   const cards = parseCarbonhouseList(JSON.stringify(card('Bulin', 'World Tour') + card('Divino', '')), 'https://m.pr/');
   assert.deepEqual(cards.map((c) => [c.title, c.dateText, c.href]), [['Bulin: World Tour', 'Apr 18 , 2027', 'https://m.pr/Bulin'], ['Divino', 'Apr 18 , 2027', 'https://m.pr/Divino']]);
+});
+
+test('parseCbaPrograma: every showing, private and past ones out, a refused ticket host sent to the theatre', () => {
+  const data = { events: [{ title: 'Rocky  in Concert', ticketUrl: 'https://tcpr.com/x', schedules: [{ date: '2027-01-30', time: '19:30' }, { date: '2026-01-30', time: '19:30' }] }, { title: 'Clásico 6', ticketUrl: 'https://www.ticketera.com/e/6?a=1', schedules: [{ date: '2027-01-16', time: '' }] }, { title: 'Privado', private: true, schedules: [{ date: '2027-02-01', time: '' }] }, { title: 'VIP Pass: Fest', schedules: [{ date: '2027-02-01' }] }] };
+  const evs = parseCbaPrograma(data, { venue: 'CBA', feed: { noLink: /tcpr\.com$/, drop: /\bpass\b/i }, link: 'https://cba.pr/', today: '2026-12-27' });
+  assert.deepEqual(evs.map((e) => `${e.title}|${e.date} ${e.time}|${e.url}`), ['Rocky in Concert|2027-01-30 19:30|https://cba.pr/', 'Clásico 6|2027-01-16 |https://www.ticketera.com/e/6']);
+});
+test('wixCardDates + parseWixCards: Spanish and English months, a run gets its clock on the first day only', () => {
+  assert.deepEqual(wixCardDates('Ene. 16, 2027'), ['2027-01-16']);
+  assert.deepEqual(wixCardDates('Feb 28 - Mar 1, 2027'), ['2027-02-28', '2027-03-01']);
+  assert.deepEqual(wixCardDates('Desde el 6 de noviembre de 2026'), []);
+  const el = (c, inner) => `<div id="comp-${c}__item-a1" class="x">${inner}</div>`;
+  const html = el('box', '') + el('d', '<p><span>Feb 19 - 20, 2027</span></p>') + el('t', '<p>8:30 PM</p>') + el('h', '<h4><span>Pedro &amp; Navaja</span><br> &nbsp;</h4>') + el('b', '<a target="_blank" href="https://shop.t.com/e?_gl=1">Boletos</a>');
+  assert.deepEqual(parseWixCards(html, { venue: 'C', link: 'https://c.pr/' }), [{ venue: 'C', title: 'Pedro & Navaja', date: '2027-02-19', time: '20:30', url: 'https://shop.t.com/e' }, { venue: 'C', title: 'Pedro & Navaja', date: '2027-02-20', time: '', url: 'https://shop.t.com/e' }]);
+});
+test('parsePrTicket: the list inside the page, one venue, no made-up midnight, cancelled out', () => {
+  const ev = (title, venue, start, has_time, status = 'on_sale') => ({ slug: 's', title, venue, dates: [{ start, has_time }], status, url: `https://p.com/${title}`, address: { venue } });
+  const html = `x "events":[] y {"categories":[],"events":${JSON.stringify([ev('A ]"}', 'Moneró Café', '2027-04-25T16:30:00-04:00', true), ev('B', 'Moneró Café', '2027-04-26T00:00:00-04:00', false, 'sold_out'), ev('C', 'Tapia', '2027-04-25T16:30:00-04:00', true), ev('D', 'Moneró Café', '2027-04-25T16:30:00-04:00', true, 'cancelled')])}} "z"`;
+  assert.deepEqual(parsePrTicket(html, { venue: 'M', feed: { match: /moner/i } }).map((e) => [e.title, e.date, e.time, !!e.soldOut]), [['A ]"}', '2027-04-25', '16:30', false], ['B', '2027-04-26', '', true]]);
 });

@@ -280,7 +280,7 @@ export async function build(cfg = {}) {
     }
     if (n || a) console.log(`soldout: ${n} events with ticket counts (checked ${so.generated}), ${s} sold out, ${a} away games`);
   } catch (err) { console.error('soldout.json:', err.message); }
-  merged.push(...keepQuietVenues(archived, merged, today, { venues: new Set([...Object.keys(CITY.venues || {}), CITY.groundsVenue].filter(Boolean)), feeds: feedQuietVenues, sites: feedQuietSites }));
+  merged.push(...keepQuietVenues(archived, merged, today, { venues: new Set([...Object.keys(CITY.venues || {}), CITY.groundsVenue].filter(Boolean)), feeds: feedQuietVenues, sites: feedQuietSites, halls: new Set(Object.entries(CITY.venues || {}).filter(([, v]) => v.halls).map(([k]) => k)) }));
   merged.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
   if (Object.keys(seasons).length) {
     const postseason = JSON.parse(readFileSync(new URL('./data/postseason.json', import.meta.url), 'utf8'));

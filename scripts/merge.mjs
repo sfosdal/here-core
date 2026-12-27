@@ -20,13 +20,19 @@ export function mergeWithArchive(fresh, archived, todayStr, _cutoffStr, nowISO =
 
 const siteOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const sameSite = (a, b) => !!a && !!b && (a === b || a.endsWith('.' + b) || b.endsWith('.' + a));
-export function keepQuietVenues(archived, current, todayStr, { venues = new Set(), feeds = new Map(), sites = new Map() } = {}, log = console.error) {
+export function keepQuietVenues(archived, current, todayStr, { venues = new Set(), feeds = new Map(), sites = new Map(), halls = new Set() } = {}, log = console.error) {
   const upcoming = archived.filter((e) => e.date >= todayStr);
-  const fromFeeds = dropClashes(upcoming.filter((e) => feeds.has(e.venue) && [].concat(feeds.get(e.venue)).some((u) => sameSite(siteOf(e.url), siteOf(u)))), current);
+  const listedBefore = upcoming.filter((e) => feeds.has(e.venue) && [].concat(feeds.get(e.venue)).some((u) => sameSite(siteOf(e.url), siteOf(u))));
+  for (const e of current) {
+    if (e.time || e.date < todayStr || !feeds.has(e.venue)) continue;
+    const known = listedBefore.find((c) => c.time && c.venue === e.venue && c.date === e.date && sameTitle(c.title, e.title));
+    if (known) e.time = known.time;
+  }
+  const fromFeeds = dropClashes(listedBefore, current, halls);
   const quietSites = [...sites].map(([u, label]) => [siteOf(u), label]);
   const siteLabel = (e) => (quietSites.find(([s]) => sameSite(siteOf(e.url), s)) || [])[1];
   const taken = new Set(fromFeeds);
-  const fromSites = dropClashes(upcoming.filter((e) => !taken.has(e) && siteLabel(e)), current.concat(fromFeeds));
+  const fromSites = dropClashes(upcoming.filter((e) => !taken.has(e) && siteLabel(e)), current.concat(fromFeeds), halls);
   const live = new Set(current.concat(fromFeeds, fromSites).filter((e) => e.date >= todayStr).map((e) => e.venue));
   const fromVenues = upcoming.filter((e) => venues.has(e.venue) && !live.has(e.venue));
   const tell = (rows, say) => { const n = new Map(); for (const e of rows) n.set(e.venue, (n.get(e.venue) || 0) + 1); for (const [v, c] of n) log(say(v, c)); };
@@ -62,14 +68,14 @@ const sameTitle = (a, b) => {
   return short.length >= 3 && short.every((w) => long.has(w));
 };
 const minutes = (t) => { const m = /^(\d{1,2}):(\d{2})/.exec(String(t || '')); return m ? Number(m[1]) * 60 + Number(m[2]) : null; };
-export function dropClashes(candidates, existing) {
+export function dropClashes(candidates, existing, halls = new Set()) {
   const byDay = new Map();
   for (const e of existing) { const k = `${e.venue}|${e.date}`; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(e); }
   return candidates.filter((c) => {
     const rows = byDay.get(`${c.venue}|${c.date}`) || [];
     const clock = String(c.time || '').slice(0, 5);
     return !rows.some((e) => {
-      if (clock && String(e.time || '').slice(0, 5) === clock) return true;
+      if (clock && !halls.has(c.venue) && String(e.time || '').slice(0, 5) === clock) return true;
       if (!sameTitle(e.title, c.title)) return false;
       const a = minutes(e.time), b = minutes(c.time);
       return a === null || b === null || Math.abs(a - b) <= 90;

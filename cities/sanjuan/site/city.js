@@ -43,7 +43,9 @@
       type: 'arts',
       cssVar: '--v-cba',
       color: '#6a2e9e',
-      url: 'https://cba.pr.gov/',
+      url: 'https://www.cba.pr.gov/',
+      halls: true,
+      feed: { kind: 'cbaprograma', ua: 'here.events calendar build (+https://here.events)', url: 'https://www.cba.pr.gov/cba-data.json', noLink: /(^|\.)tcpr\.com$/i, drop: /\bpass\b|\babono/i },
       alias: /cba santurce|centro de bellas artes(?! de caguas)|luis a\.? ferr/i,
     },
     'Puerto Rico Convention Center': {
@@ -53,6 +55,7 @@
       cssVar: '--v-prcc',
       color: '#2e8f9e',
       url: 'https://www.prconvention.com/',
+      halls: true,
       icon: 'marks/venues/prconvention.com.png',
       alias: /convention center|centro de convenciones/i,
     },
@@ -111,6 +114,7 @@
       color: '#9e2e7a',
       url: 'https://www.bellasartescaguas.com/',
       icon: 'marks/venues/bellasartescaguas.com.png',
+      feed: { kind: 'wixcards', ua: 'here.events calendar build (+https://here.events)', url: 'https://www.bellasartescaguas.com/', noLink: /(^|\.)tcpr\.com$/i },
       alias: /bellas artes de caguas/i,
     },
     'Moneró Café Teatro': {
@@ -120,12 +124,18 @@
       type: 'arts',
       cssVar: '--v-monero',
       color: '#8a7a2e',
-      url: 'https://www.ticketera.com/events/venue/monero-cafe-teatro-bar',
+      url: 'https://www.bellasartescaguas.com/moner%C3%B3caf%C3%A9teatro',
       alias: /moner[oó]/i,
     },
   };
 
-  var FEEDS = [];
+  var FEEDS = [
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Moneró Café Teatro', match: /moner[oó]/i },
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Puerto Rico Convention Center', match: /centro de convenciones|convention center/i },
+    { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Moneró Café Teatro' },
+    { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Puerto Rico Convention Center' },
+    { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Bellas Artes de Caguas' },
+  ];
 
   var DEFAULT_ON = ['Coliseo de Puerto Rico', 'Coca-Cola Music Hall', 'Centro de Bellas Artes', 'Puerto Rico Convention Center', 'Vivo Beach Club', 'Hotel Rumbao', 'Estadio Hiram Bithorn', 'Coliseo Roberto Clemente', 'Elsewhere in San Juan', 'Bellas Artes de Caguas', 'Moneró Café Teatro'];
   var DEFAULT_OFF = [];

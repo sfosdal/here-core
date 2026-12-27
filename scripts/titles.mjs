@@ -14,6 +14,7 @@ const SMALL_WORDS = new Set(['THE', 'AND', 'OF', 'A', 'AN', 'IN', 'ON', 'AT', 'T
 const WORD = /^([^A-ZÀ-Þ]*)([A-ZÀ-Þ][A-ZÀ-Þ'’]*[A-ZÀ-Þ])([^A-ZÀ-Þ]*)$/;
 const shouted = (tok) => { const m = tok.match(WORD); return m && m[2].length >= 2 && !/[a-z]/.test(tok) ? m : null; };
 const isAcronym = (w) => !SMALL_WORDS.has(w) && (w.length <= 2 || (w.length === 3 && !/[AEIOU]/.test(w)));
+const ROMAN = /^(?=[IVX]{2})X{0,3}(?:IX|IV|V?I{0,3})$/;
 export function calmTitle(title) {
   const s = String(title || '');
   const toks = s.split(/(\s+)/);
@@ -22,7 +23,7 @@ export function calmTitle(title) {
   return toks.map((t) => {
     const m = shouted(t); if (!m) return t;
     const w = m[2];
-    if (KEEP.has(w) || isAcronym(w)) return t;
+    if (KEEP.has(w) || isAcronym(w) || ROMAN.test(w)) return t;
     return m[1] + w[0] + w.slice(1).toLowerCase() + m[3];
   }).join('');
 }

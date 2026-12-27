@@ -1058,7 +1058,7 @@ async function fetchPopmenu(url, ua, label, opts) {
   return events;
 }
 
-export const PAUSED_KINDS = new Set(['dice']);
+export const PAUSED_KINDS = new Set(['dice', 'ticketera']);
 
 export function parseTixbyEvents(html, { venue, tz = 'UTC', base = '', drop, today = '' } = {}) {
   const read = (name) => {
@@ -1111,7 +1111,99 @@ async function fetchCarbonhouse(url, ua, label, opts) {
   return out;
 }
 
-const KINDS = { tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
+const ticketLink = (raw, feed, fallback) => {
+  try { const u = new URL(raw); u.search = ''; return /^https?:$/.test(u.protocol) && !(feed.noLink && feed.noLink.test(u.hostname)) ? u.href : fallback; } catch { return fallback; }
+};
+export function parseCbaPrograma(data, { venue, feed = {}, link = '', today = '' } = {}) {
+  const out = [];
+  for (const e of data?.events || []) {
+    const title = String(e.title || '').replace(/\s+/g, ' ').trim();
+    if (!title || e.private || (feed.drop && feed.drop.test(title))) continue;
+    for (const x of e.schedules || []) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(x.date || '') || x.date < today) continue;
+      out.push({ venue, title, date: x.date, time: /^\d{2}:\d{2}/.test(x.time || '') ? x.time.slice(0, 5) : '', url: ticketLink(e.ticketUrl, feed, link) });
+    }
+  }
+  return out;
+}
+async function fetchCbaPrograma(url, ua, label, { feed = {}, venue }) {
+  const evs = parseCbaPrograma(JSON.parse(await fetchText(url, ua)), { venue, feed, link: new URL('/', url).href, today: new Date().toISOString().slice(0, 10) });
+  console.log(`${label} (programme file): ${evs.length} listings`);
+  return evs;
+}
+const WIX_MONTHS = { ene: 1, jan: 1, feb: 2, mar: 3, abr: 4, apr: 4, may: 5, jun: 6, jul: 7, ago: 8, aug: 8, sep: 9, set: 9, oct: 10, nov: 11, dic: 12, dec: 12 };
+export function wixCardDates(text) {
+  const m = /^([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:\s*[-–]\s*(?:([a-z]{3})[a-z]*\.?\s+)?(\d{1,2}))?\s*,\s*(\d{4})$/i.exec(String(text || '').trim());
+  if (!m) return [];
+  const from = WIX_MONTHS[m[1].toLowerCase()], to = m[3] ? WIX_MONTHS[m[3].toLowerCase()] : from;
+  if (!from || !to) return [];
+  const a = Date.UTC(Number(m[5]), from - 1, Number(m[2])), b = m[4] ? Date.UTC(Number(m[5]), to - 1, Number(m[4])) : a;
+  const out = [];
+  for (let t = a; t <= b && out.length < 31; t += 86400e3) out.push(new Date(t).toISOString().slice(0, 10));
+  return out;
+}
+export function parseWixCards(html, { venue, feed = {}, link = '', today = '' } = {}) {
+  const items = new Map();
+  for (const part of String(html || '').split(/(?=<div id="comp-[a-z0-9]+__item-)/).slice(1)) {
+    const id = /^<div id="comp-[a-z0-9]+__item-([a-z0-9-]+)"/.exec(part)?.[1];
+    if (!id) continue;
+    const it = items.get(id) || { texts: [], href: '' };
+    it.href ||= /<a [^>]*href="([^"]+)"/.exec(part)?.[1] || '';
+    const heading = /<h\d[^>]*>([\s\S]*?)<\/h\d>/.exec(part);
+    const clean = (t) => decode(String(t).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+    if (heading) it.title ||= clean(heading[1]);
+    else it.texts.push(clean((/<p[^>]*>([\s\S]*?)<\/p>/.exec(part) || [])[1] || ''));
+    items.set(id, it);
+  }
+  const out = [];
+  for (const it of items.values()) {
+    const dates = it.texts.map(wixCardDates).find((d) => d.length) || [];
+    if (!it.title || !dates.length || (feed.drop && feed.drop.test(it.title))) continue;
+    const c = it.texts.map((t) => /^(\d{1,2}):(\d{2})\s*([AP])\.?M\.?$/i.exec(t)).find(Boolean);
+    const time = c ? `${String((Number(c[1]) % 12) + (/p/i.test(c[3]) ? 12 : 0)).padStart(2, '0')}:${c[2]}` : '';
+    dates.forEach((date, i) => { if (date >= today) out.push({ venue, title: it.title, date, time: i ? '' : time, url: ticketLink(decode(it.href), feed, link) }); });
+  }
+  return out;
+}
+async function fetchWixCards(url, ua, label, { feed = {}, venue }) {
+  const evs = parseWixCards(await fetchText(url, ua), { venue, feed, link: url, today: new Date().toISOString().slice(0, 10) });
+  console.log(`${label} (Wix cards): ${evs.length} listings`);
+  return evs;
+}
+export function parsePrTicket(html, { venue, feed = {}, today = '' } = {}) {
+  const at = /"events"\s*:\s*\[\s*\{\s*"slug"/.exec(String(html || ''));
+  if (!at) return [];
+  const from = html.indexOf('[', at.index);
+  let depth = 0, quoted = false, end = -1;
+  for (let i = from; i < html.length; i++) {
+    const ch = html[i];
+    if (quoted) { if (ch === '\\') i++; else if (ch === '"') quoted = false; }
+    else if (ch === '"') quoted = true;
+    else if (ch === '[' || ch === '{') depth++;
+    else if ((ch === ']' || ch === '}') && !--depth) { end = i + 1; break; }
+  }
+  if (end < 0) return [];
+  const out = [];
+  for (const e of JSON.parse(html.slice(from, end))) {
+    const title = String(e.title || '').replace(/\s+/g, ' ').trim();
+    if (!title || e.status === 'cancelled' || !(feed.match && feed.match.test(e.address?.venue || e.venue || '')) || (feed.drop && feed.drop.test(title))) continue;
+    for (const d of e.dates || []) {
+      const date = String(d.start || '').slice(0, 10);
+      if (!date || date < today) continue;
+      out.push({ venue, title, date, time: d.has_time ? d.start.slice(11, 16) : '', url: e.url, ...(e.status === 'sold_out' ? { soldOut: true } : {}) });
+    }
+  }
+  return out;
+}
+async function fetchPrTicket(url, ua, label, { feed = {}, venue }) {
+  const html = await fetchText(url, ua);
+  if (!/"events"\s*:\s*\[/.test(html)) throw new Error('no event list in the page');
+  const evs = parsePrTicket(html, { venue, feed, today: new Date().toISOString().slice(0, 10) });
+  console.log(`${label} (PRTicket): ${evs.length} listings`);
+  return evs;
+}
+
+const KINDS = { cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
 
 export const feedFailedVenues = new Set();
 export const feedQuietVenues = new Map();

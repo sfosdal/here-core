@@ -188,3 +188,14 @@ test('dropClashes: a loose title folds accents and reads & as "and" (the venue\'
   ], existing);
   assert.deepEqual(out.map((e) => e.title), ['Grupo Niche']);
 });
+
+test('keepQuietVenues: beside a venue\'s new source its paused one keeps the rest, fills a missing clock, and many halls may share a clock', () => {
+  const row = (title, date, time, site) => ({ venue: 'V', title, date, time, url: `https://${site}/x` });
+  const day = '2099-02-21';
+  const archived = [row('Pedro Navaja', day, '15:00', 'old.com'), row('Bridal Expo', day, '10:00', 'old.com')];
+  const run = (halls) => { const current = [row('La Historia de Pedro Navaja', day, '', 'new.com'), row('Vegan Fest', day, '10:00', 'new.com')]; return [keepQuietVenues(archived, current, '2099-01-01', { venues: new Set(['V']), feeds: new Map([['V', ['https://old.com/']]]), halls }, () => {}), current]; };
+  const [kept, current] = run(new Set(['V']));
+  assert.deepEqual(kept.map((e) => e.title), ['Bridal Expo']);
+  assert.equal(current[0].time, '15:00');
+  assert.deepEqual(run(new Set())[0], []);
+});

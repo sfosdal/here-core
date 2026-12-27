@@ -45,3 +45,8 @@ test('dropAddOns: a show\'s extras go when the venue has a real event that day, 
     r('Arena', '2027-02-19', 'PBR Two-Day Package - Ticket Includes Access to all days'), r('Arena', '2027-02-19', 'PBR Everett'), r('Hall', '2027-02-19', 'VIP Package: An Evening Alone'), r('Arena', '2027-03-01', 'Parking Lot Party')];
   assert.deepEqual(dropAddOns(rows).map((e) => e.title), ['Harlem Globetrotters: Rivalry Tour', 'PBR Everett', 'VIP Package: An Evening Alone', 'Parking Lot Party']);
 });
+
+test('calmTitle: a Roman numeral keeps its capitals beside shouted words', () => {
+  assert.equal(calmTitle('Música Sinfónica III: Uruguay, EE. UU. y Puerto Rico.'), 'Música Sinfónica III: Uruguay, EE. UU. y Puerto Rico.');
+  assert.equal(calmTitle('ROCKY XIV LIVE CONCERT'), 'Rocky XIV Live Concert');
+});
