@@ -4907,6 +4907,128 @@
    "time": "13:00:00",
    "url": "https://www.marcuscenter.org/",
    "type": "arts"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Bluey’s Big Play",
+   "date": "2026-12-26",
+   "time": "10:00",
+   "url": "https://millerhighlifetheatre.com/event/blueys-big-play-2/2026-12-26/1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Bluey's Big Play - The Stage Show",
+   "date": "2026-12-26",
+   "time": "13:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-26-2026/event/070064D7DB6271B0",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-26-2026/event/070064F4A0B1255E",
+   "type": "arts"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-26",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-milwaukee-wisconsin-12-26-2026/event/07006511DA5B60C1",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:12:19.140Z",
+    "from": 59
+   }
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-milwaukee-wisconsin-12-26-2026/event/07006511DA5F60C9",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:12:39.344Z",
+    "from": 76
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-26-2026/event/070064D7DB5D71AC",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "1984 - Retro Video Dance Party",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/26/1984",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-26-2026/event/070064F4A0AE2554",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "No Can Do A Tribute To The Music Of Daryl Hall & John Oates",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/no-can-do-a-tribute-shank-hall-tickets/14243844",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T07:51:55.778Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Winter Wubz: Miramar Holiday Party",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/winter-wubz-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "STRUT: r3algrl ∙ Ricki ∙ Supernova ∙ Thorne ∙ Xica ∙ Susie ∙ Blythe ∙ Posie",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/strut-r3algrl-%e2%88%99-ricki-%e2%88%99-supernova-%e2%88%99-thorne-%e2%88%99-xica-%e2%88%99-susie-%e2%88%99-blythe-%e2%88%99-posie/",
+   "type": "concert"
   }
  ]
 }
