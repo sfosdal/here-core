@@ -2589,6 +2589,30 @@
    "time": "11:00",
    "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-21/",
    "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-26",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-26/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Rocky Mountain High Experience",
+   "date": "2026-12-26",
+   "time": "14:00",
+   "url": "https://hilopalace.com/palace-event/rocky-mountain-high-experience/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-26-19-00",
+   "type": "concert"
   }
  ]
 }
