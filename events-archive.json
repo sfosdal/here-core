@@ -4007,6 +4007,74 @@
    "time": "13:00:00",
    "url": "https://www.fabulousfox.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-26",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "Jake’s Leg: Twenty North Reunion",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://oldrockhouse.com/event/jakes-leg-twenty-north-reunion/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "Mitchell Matthews & The Media",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/56277584/mitchell-matthews-and-the-media-stlouis-blueberry-hill-duck-room",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Flag",
+   "title": "Kid’s Naughty Xmas Party",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://www.redflagstl.com/shows/kid-s-naughty-xmas-party-26-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Pageant",
+   "title": "El Monstero - a Tribute To Pink Floyd",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-monstero-a-tribute-to-pink-saint-louis-missouri-12-26-2026/event/06006536AE49C404",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:09:59.623Z",
+    "from": 69.17
+   }
+  },
+  {
+   "venue": "Delmar Hall",
+   "title": "Dr. Zhivegas - Prince Tribute",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dr-zhivegas-prince-tribute-saint-louis-missouri-12-26-2026/event/06006553EA4ADCA4",
+   "type": "concert",
+   "tickets": {
+    "box": 539,
+    "resale": 1,
+    "checked": "2026-12-20T22:10:02.896Z",
+    "from": 20
+   }
   }
  ]
 }
