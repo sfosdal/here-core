@@ -10975,6 +10975,84 @@
     47.0257,
     -91.6731
    ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Year-End Classic",
+   "url": "https://curlingseattle.org/bonspiels?event=2027YrClassic",
+   "type": "sports",
+   "date": "2026-12-26",
+   "time": "",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Saturday Morning Doubles — Racine, WI",
+   "date": "2026-12-26",
+   "time": "08:00",
+   "url": "https://racinecurlingclub.com/event/fall-saturday-morning-doubles/2026-12-26/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Intro to Curling — Ferndale, MI",
+   "date": "2026-12-26",
+   "time": "09:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "expo",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl 2 — McKees Rocks, PA",
+   "date": "2026-12-26",
+   "time": "09:30",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling — Traverse City, MI",
+   "date": "2026-12-26",
+   "time": "10:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-sat-12-26-10am/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl 1 — McKees Rocks, PA",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
   }
  ]
 }
