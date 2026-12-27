@@ -7158,6 +7158,200 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6af2787cdbec6c0001923578",
    "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-26",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-26-2026/event/0D006437B478CD5F",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:03:29.612Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-26",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-26-2026/event/0D00651BD7E1AE31",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:03:49.700Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Tampa Bay Lightning",
+   "date": "2026-12-26",
+   "time": "18:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-26",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-26-2026/event/0D006437B47DCD69",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:04:09.757Z",
+    "from": 96.76
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Bebeshito En Concierto - El Comboy Tour USA",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/bebeshito-en-concierto-el-comboy-tour-miami-florida-12-26-2026/event/0D0065707093193E",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:04:29.819Z",
+    "from": 68.9
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Marcello Hernández",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/marcello-hernandez-hollywood-florida-12-26-2026/event/0D0064FEC9F781D4",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-16T01:04:32.703Z",
+    "from": 80.45
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-26",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-26-2026/event/0D00651BD7E6AE50",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-16T01:04:52.728Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Upside",
+   "title": "Guy Mantzur",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b0b53efa5c4db0001ad2236",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Dee Montero [Anjunadeep]",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ad747334276240001e35b4b",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "AVELLO",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6a60e5e3f0b16700018157d5",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Festivus ft. GSP",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10e6b40a36e600015c459a",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "ZEHAVI (Live) + Eren, Dmeyer, Bagdelan, Adi-J & Divina",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0767c75024f300012ce814",
+   "type": "concert"
+  },
+  {
+   "venue": "Edge",
+   "title": "Oscar G",
+   "date": "2026-12-26",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af3a9153d4b1600012d798c",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "New Years Week Pass 2026",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae3a8f91f749d0001df854b",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "WHYNOTUS: Nic Fanciulli + Malone Morez + Calussa + Tony Guerra",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea21817426be0001f0121d",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "RE:FLECT",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea03471652850001b13939",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Perreo Del Futuro",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea039753eca80001c88dc8",
+   "type": "concert"
   }
  ]
 }
