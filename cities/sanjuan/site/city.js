@@ -163,6 +163,15 @@
       color: '#4a5a9e',
       alias: /pedr[ií]n zorrilla/i,
     },
+    'Fiestas de la Calle San Sebastián': {
+      geo: [18.4667, -66.1173],
+      festival: true,
+      type: 'community',
+      cssVar: '--v-sanse',
+      color: '#c23a6a',
+      url: 'https://www.discoverpuertorico.com/info/fiestas-de-la-calle-san-sebastian',
+      feed: { kind: 'dated', url: 'https://www.discoverpuertorico.com/info/fiestas-de-la-calle-san-sebastian', title: 'Fiestas de la Calle San Sebastián 2027', from: '2027-01-21', to: '2027-01-24' },
+    },
   };
 
   var FEEDS = [
@@ -178,7 +187,7 @@
     { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Bellas Artes de Caguas' },
   ];
 
-  var DEFAULT_ON = ['Coliseo de Puerto Rico', 'Coca-Cola Music Hall', 'Centro de Bellas Artes', 'Puerto Rico Convention Center', 'Vivo Beach Club', 'Hotel Rumbao', 'Estadio Hiram Bithorn', 'Coliseo Roberto Clemente', 'Elsewhere in San Juan', 'Bellas Artes de Caguas', 'Moneró Café Teatro', 'Teatro Tapia', 'Café Teatro El Shorty', 'Abracadabra Counter Café', 'Sheraton Puerto Rico', 'Coliseito Pedrín Zorrilla'];
+  var DEFAULT_ON = ['Coliseo de Puerto Rico', 'Coca-Cola Music Hall', 'Centro de Bellas Artes', 'Puerto Rico Convention Center', 'Vivo Beach Club', 'Hotel Rumbao', 'Estadio Hiram Bithorn', 'Coliseo Roberto Clemente', 'Elsewhere in San Juan', 'Bellas Artes de Caguas', 'Moneró Café Teatro', 'Teatro Tapia', 'Café Teatro El Shorty', 'Abracadabra Counter Café', 'Sheraton Puerto Rico', 'Coliseito Pedrín Zorrilla', 'Fiestas de la Calle San Sebastián'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -196,7 +205,7 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'cangrejeros'], ['team', 'senadores'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
-    ['venue', 'Teatro Tapia'], ['venue', 'Café Teatro El Shorty'], ['venue', 'Abracadabra Counter Café'], ['venue', 'Sheraton Puerto Rico'], ['venue', 'Coliseito Pedrín Zorrilla'],
+    ['venue', 'Teatro Tapia'], ['venue', 'Café Teatro El Shorty'], ['venue', 'Abracadabra Counter Café'], ['venue', 'Sheraton Puerto Rico'], ['venue', 'Coliseito Pedrín Zorrilla'], ['venue', 'Fiestas de la Calle San Sebastián'],
   ];
 
   var WORDS = {

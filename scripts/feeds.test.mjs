@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
+import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
@@ -646,4 +646,26 @@ test('parsePrTicket: the list inside the page, one venue, no made-up midnight, c
   const ev = (title, venue, start, has_time, status = 'on_sale') => ({ slug: 's', title, venue, dates: [{ start, has_time }], status, url: `https://p.com/${title}`, address: { venue } });
   const html = `x "events":[] y {"categories":[],"events":${JSON.stringify([ev('A ]"}', 'Moneró Café', '2027-04-25T16:30:00-04:00', true), ev('B', 'Moneró Café', '2027-04-26T00:00:00-04:00', false, 'sold_out'), ev('C', 'Tapia', '2027-04-25T16:30:00-04:00', true), ev('D', 'Moneró Café', '2027-04-25T16:30:00-04:00', true, 'cancelled')])}} "z"`;
   assert.deepEqual(parsePrTicket(html, { venue: 'M', feed: { match: /moner/i } }).map((e) => [e.title, e.date, e.time, !!e.soldOut]), [['A ]"}', '2027-04-25', '16:30', false], ['B', '2027-04-26', '', true]]);
+});
+test('runDates: date lists across months, a printed duplicate once, an impossible day out', () => {
+  assert.deepEqual(runDates('January 30, 31& Feb 4, 4', 2027), ['2027-01-30', '2027-01-31', '2027-02-04']);
+  assert.deepEqual(runDates('February 28, 30', 2027), ['2027-02-28']);
+});
+test('parseRuns: every performance, and a trilogy split into its plays by weekday', () => {
+  const item = /<h2>(?=<strong>)/; const title = /^<strong>([\s\S]*?)<\/h2>/;
+  const html = '<h2><strong>Futz</strong></h2><i>May 27 - June 6, 2027</i><p>Thursdays / Fridays at 7 p.m. HST</p><br>May 27, 28 &amp; June 3<p>Sundays at 2 p.m. HST</p>May 30 &amp; June 6 BUY TICKETS'
+    + '<h2><strong>Trilogy</strong></h2><i>January 21 - 24, 2027</i> PERFORMANCE DATES Thursdays / Fridays at 7 p.m. HST January 21, 22 Sundays at 2 p.m. HST January 24 (No show February 14) One : Thursdays at 7pm &amp; Sundays at 2 p.m. Two : Fridays at 7pm &amp; Sundays at 4:30 p.m. BUY';
+  const rows = parseRuns(html, { item, title, venue: 'K', base: 'https://k.org/s' });
+  assert.deepEqual(rows.map((e) => `${e.date} ${e.time} ${e.title}`), ['2027-05-27 19:00 Futz', '2027-05-28 19:00 Futz', '2027-06-03 19:00 Futz', '2027-05-30 14:00 Futz', '2027-06-06 14:00 Futz',
+    '2027-01-21 19:00 One', '2027-01-22 19:00 Two', '2027-01-24 14:00 One', '2027-01-24 16:30 Two']);
+  const crawl = parseRuns('x content="since 2012! 2027 dates: Dec 4, 11, &amp; 18 Join"', { item: /content="/, name: 'Crawl', dates: /(20\d\d) dates: ([A-Z][a-z]+ [\d, &]+)/, venue: 'S', base: 'https://s.org/' });
+  assert.deepEqual(crawl.map((e) => [e.title, e.date]), [['Crawl 2027', '2027-12-04'], ['Crawl 2027', '2027-12-11'], ['Crawl 2027', '2027-12-18']]);
+});
+test('cards more: the clock from the section a card links to', () => {
+  const html = '<div class="c"><a href="https://t.co/1">Buy</a><a href="#ann">More</a><h3>Ann</h3><h4>June 3, 2027</h4></div><section id="ann">Doors: 6:30 pm Show: 7:00 pm</section><section id="bob">Show: 9 pm</section>';
+  const [e] = cardsWithMore(html, { item: /<div class="c">/, title: /href="(https[^"]+)"[\s\S]*?<h3>([^<]+)/, when: /<h4>([^<]+)/, more: { link: /href="#([^"]+)"/, clock: /Show:\s*(\d{1,2}(?::\d{2})?\s*[ap]\.?m)/i }, venue: 'B' });
+  assert.deepEqual([e.date, e.time], ['2027-06-03', '19:00']);
+});
+test('datedDays: one row a day, past days out', () => {
+  assert.deepEqual(datedDays({ title: 'F', from: '2027-01-21', to: '2027-01-24', url: 'u' }, 'V', '2027-01-23').map((e) => e.date), ['2027-01-23', '2027-01-24']);
 });

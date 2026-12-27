@@ -118,7 +118,7 @@
       color: '#eab486',
       url: 'https://www.beartoothak.com/live-events',
       icon: 'marks/venues/beartoothak.com.png',
-      feed: { kind: 'linked', url: 'https://www.beartoothak.com/live-events', match: /eventbrite\.com\/e\//, at: /bear ?tooth/i, drop: /trivia/i },
+      feed: { kind: 'cards', url: 'https://www.beartoothak.com/live-events', item: /<div class="event-card">/, title: /(?=[\s\S]*?<a href="(https:[^"]+)")[\s\S]*?<h3>([\s\S]*?)<\/h3>/, when: /<h4>([^<]*)<\/h4>/, more: { link: /href="#([^"]+)"/, clock: /Show:\s*(\d{1,2}(?::\d{2})?\s*[ap]\.?m)/i }, drop: /trivia/i },
       alias: /bear ?tooth/i,
     },
     '49th State Brewing': {

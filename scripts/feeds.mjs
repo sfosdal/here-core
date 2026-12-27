@@ -467,7 +467,8 @@ export function eventLinks(html, match, base) {
 }
 async function fetchLinked(url, ua, label, opts) {
   const { feed = {}, venue, types, defaultType, drop } = opts;
-  const match = feed.match || /eventbrite\.com\/e\//;
+  const match = feed.match;
+  if (!match || match.test('https://www.eventbrite.com/e/x')) throw new Error(`${label}: a linked feed needs its own match, never Eventbrite`);
   const links = eventLinks(await fetchText(url, ua), match, url).slice(0, feed.max || 40);
   const out = [];
   let pages = 0;
@@ -622,7 +623,15 @@ export function cardClock(text) {
   }
   return single ? to24(single[1], single[2], single[3]) : '';
 }
-export function parseCards(html, { item, title, when, place, venue, drop, type, types, base = '', time: defaultTime = '', venues } = {}) {
+function sectionClock(html, { link, clock }, card) {
+  const id = link.exec(card)?.[1];
+  const at = id ? html.indexOf(`id="${id}"`) : -1;
+  if (at < 0) return '';
+  const next = html.slice(at + 4).search(/<(?:section|div|article)[^>]*\sid="[a-z][a-z0-9]*"/);
+  const text = decode(html.slice(at, next < 0 ? html.length : at + 4 + next).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+  return cardClock(clock.exec(text)?.[1] || '');
+}
+export function parseCards(html, { item, title, when, place, venue, drop, type, types, base = '', time: defaultTime = '', venues, more } = {}) {
   const out = [];
   for (const card of String(html || '').split(item).slice(1)) {
     const tm = title.exec(card); const wm = when.exec(card);
@@ -635,7 +644,7 @@ export function parseCards(html, { item, title, when, place, venue, drop, type, 
     const room = venue || placeName;
     let href = url; try { href = new URL(url, base || 'https://localhost/').href; } catch { }
     for (const { date, time: clock } of cardDates(wm.slice(1).filter(Boolean).map((x) => x.replace(/<[^>]+>/g, ' ')).join(' '))) {
-      const time = clock || defaultTime;
+      const time = clock || (more && sectionClock(html, more, card)) || defaultTime;
       const ev = { venue: room, title: name, date, time, url: href };
       if (type && (!types || types.includes(type))) ev.type = type;
       out.push(ev);
@@ -646,8 +655,63 @@ export function parseCards(html, { item, title, when, place, venue, drop, type, 
 async function fetchCards(url, ua, label, opts) {
   const { feed = {}, venue, types, defaultType, drop } = opts;
   const html = feed.chrome ? (await chromeFetch([url], label)).get(url) || '' : await fetchText(url, ua);
-  const evs = parseCards(html, { item: feed.item, title: feed.title, when: feed.when, place: feed.place, venue, drop: drop || feed.drop, type: feed.type || defaultType, types, base: url, time: feed.time, venues: opts.venues || feed.venues || opts.rooms || feed.rooms });
+  const from = feed.upcoming ? new Date(Date.now() - 43200e3).toISOString().slice(0, 10) : '';
+  const evs = parseCards(html, { item: feed.item, title: feed.title, when: feed.when, place: feed.place, venue, drop: drop || feed.drop, type: feed.type || defaultType, types, base: url, time: feed.time, more: feed.more, venues: opts.venues || feed.venues || opts.rooms || feed.rooms }).filter((e) => e.date >= from);
   console.log(`${label} (cards): ${evs.length} events from ${Math.max(0, String(html).split(feed.item).length - 1)} cards`);
+  return evs;
+}
+
+const RUN_LIST = '(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\.?\\s+\\d{1,2}(?:[\\s,&]+\\d{1,2}(?!\\d))*[\\s,&]*)+';
+const RUN_DAYS = '(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)days';
+const RUN_CLOCK = '\\d{1,2}(?::\\d{2})?\\s*[ap]\\.?m\\b\\.?';
+export function runDates(text, year) {
+  const out = [];
+  let mo = 0;
+  for (const m of String(text || '').matchAll(/([A-Za-z]{3,9})|(\d{1,2})/g)) {
+    if (m[1]) mo = CARD_MONTHS[m[1].slice(0, 3).toLowerCase()] || mo;
+    else if (mo) {
+      const d = new Date(Date.UTC(Number(year), mo - 1, Number(m[2])));
+      if (d.getUTCMonth() === mo - 1) out.push(d.toISOString().slice(0, 10));
+    }
+  }
+  return [...new Set(out)];
+}
+export function parseRuns(html, { item, title, name, dates, venue, base = '', drop, today = '' } = {}) {
+  const out = new Map();
+  const add = (t, date, time) => { if (date >= today && !(drop && drop.test(t))) out.set(`${t}|${date}|${time}`, { venue, title: t, date, time, url: base }); };
+  for (const block of String(html || '').split(item).slice(1)) {
+    const text = decode(block.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+    if (dates) {
+      const m = dates.exec(text);
+      if (m) for (const date of runDates(m[2], m[1])) add(`${name} ${m[1]}`, date, '');
+      continue;
+    }
+    const tm = title.exec(block);
+    const year = /\b(20\d\d)\b/.exec(text)?.[1];
+    if (!tm || !year) continue;
+    const show = decode(tm[1].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+    const nights = [...text.matchAll(new RegExp(`(?:${RUN_DAYS}[\\s/]*)+at (${RUN_CLOCK})[A-Z\\s]*?(${RUN_LIST})`, 'g'))]
+      .flatMap((m) => runDates(m[2], year).map((date) => ({ date, time: cardClock(m[1]) })));
+    const last = text.lastIndexOf(')', text.search(new RegExp(`[^.)]{3,60} : ${RUN_DAYS} at`)) + 1);
+    const parts = [...text.slice(Math.max(0, last)).matchAll(new RegExp(`([^:.)]{3,60}?) : ((?:${RUN_DAYS} at ${RUN_CLOCK}[\\s&]*)+)`, 'g'))]
+      .map((m) => ({ show: m[1].trim(), at: [...m[2].matchAll(new RegExp(`(${RUN_DAYS}) at (${RUN_CLOCK})`, 'g'))].map((d) => [d[1], cardClock(d[2])]) }));
+    for (const { date, time } of nights) {
+      if (!parts.length) { add(show, date, time); continue; }
+      const day = `${new Intl.DateTimeFormat('en-US', { weekday: 'long', timeZone: 'UTC' }).format(new Date(date))}s`;
+      for (const p of parts) for (const [d, clock] of p.at) if (d === day) add(p.show, date, clock);
+    }
+  }
+  return [...out.values()];
+}
+async function fetchRuns(url, ua, label, { feed = {}, venue, drop }) {
+  let page = url; let html = await fetchText(url, ua);
+  if (feed.page) {
+    const m = feed.page.exec(html);
+    if (!m) throw new Error(`${label}: no season page linked from ${url}`);
+    page = new URL(decode(m[1]), url).href; html = await fetchText(page, ua);
+  }
+  const evs = parseRuns(html, { ...feed, venue, drop: drop || feed.drop, base: page, today: new Date(Date.now() - 86400e3).toISOString().slice(0, 10) });
+  console.log(`${label} (runs): ${evs.length} performances`);
   return evs;
 }
 
@@ -1203,7 +1267,19 @@ async function fetchPrTicket(url, ua, label, { feed = {}, venue }) {
   return evs;
 }
 
-const KINDS = { cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
+export function datedDays({ title, from, to, url }, venue, today = '') {
+  const out = [];
+  for (let d = Date.parse(from); d <= Date.parse(to || from); d += 86400e3) {
+    const date = new Date(d).toISOString().slice(0, 10);
+    if (date >= today) out.push({ venue, title, date, time: '', url });
+  }
+  return out;
+}
+async function fetchDated(url, ua, label, { feed = {}, venue }) {
+  return datedDays(feed, venue, new Date(Date.now() - 86400e3).toISOString().slice(0, 10));
+}
+
+const KINDS = { dated: fetchDated, runs: fetchRuns, cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
 
 export const feedFailedVenues = new Set();
 export const feedQuietVenues = new Map();

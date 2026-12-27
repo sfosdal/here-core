@@ -115,7 +115,7 @@
       color: '#86c0ea',
       url: 'https://www.kumukahua.org/',
       icon: 'marks/venues/kumukahua.org.jpg',
-      feed: { kind: 'linked', url: 'https://www.kumukahua.org/' },
+      feed: { kind: 'runs', url: 'https://www.kumukahua.org/', page: /href="(\/\d+\w*-season)"/, item: /<h2[^>]*>(?=<strong>)/, title: /^<strong>([\s\S]*?)<\/h2>/ },
       alias: /kumu kahua/i,
     },
     'Honolulu Museum of Art': {

@@ -81,7 +81,7 @@
       cssVar: '--v-santacon',
       color: '#ff9aa8',
       url: 'https://seattlesantacon.org/',
-      feed: { kind: 'linked', url: 'https://seattlesantacon.org/', match: /eventbrite\.com\/e\/seattle-santacon/, max: 2, weekly: true },
+      feed: { kind: 'runs', url: 'https://seattlesantacon.org/', item: /property="og:description" content="/, name: 'Seattle SantaCon', dates: /(20\d\d) dates: ([A-Z][a-z]+ [\d, &]+)/ },
       icon: 'marks/venues/seattlesantacon.org.png',
     },
     'Central Saloon': {
@@ -113,7 +113,7 @@
       cssVar: '--v-trinity',
       color: '#c486ea',
       url: 'https://www.trinitynightclub.com/',
-      feed: { kind: 'linked', url: 'https://www.trinitynightclub.com/', match: /eventbrite\.com\/e\//, max: 40 },
+      feed: { kind: 'cards', url: 'https://www.trinitynightclub.com/', upcoming: true, item: /(?=<a[^>]*href="[^"]+"[^>]*class="gallery-grid-image-link)/, title: /href="([^"]+)"[\s\S]*?alt="([^"|]+?)\s*\|/, when: /alt="[^"|]+\|([^"|]+)/ },
       alias: /trinity nightclub|trinity seattle/i,
     },
     'Nordo': {
