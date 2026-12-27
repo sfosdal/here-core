@@ -259,7 +259,7 @@
       url: 'https://www.thehawthornstl.com/',
       icon: 'marks/venues/thehawthornstl.com.png',
       tm: { id: 'KovZ917ARtS', secondary: true, match: 'hawthorn', fallbackUrl: 'https://www.thehawthornstl.com/' },
-      feed: { kind: 'squarespace', url: 'https://www.thehawthornstl.com/tickets' },
+      feed: { kind: 'rss', ua: 'here.events calendar build (+https://here.events)', url: 'https://www.thehawthornstl.com/events/rss' },
       alias: /the hawthorn\b/i,
     },
     'Red Flag': {
