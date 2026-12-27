@@ -127,17 +127,58 @@
       url: 'https://www.bellasartescaguas.com/moner%C3%B3caf%C3%A9teatro',
       alias: /moner[oó]/i,
     },
+    'Teatro Tapia': {
+      geo: [18.46565, -66.11199],
+      capacity: 640,
+      type: 'arts',
+      cssVar: '--v-tapia',
+      color: '#5a6e2e',
+      alias: /teatro (alejandro )?tapia/i,
+    },
+    'Café Teatro El Shorty': {
+      geo: [18.44403, -66.06669],
+      type: 'arts',
+      cssVar: '--v-shorty',
+      color: '#b0425a',
+      alias: /el shorty/i,
+    },
+    'Abracadabra Counter Café': {
+      geo: [18.44359, -66.06481],
+      type: 'concert',
+      cssVar: '--v-abra',
+      color: '#2e6e6a',
+      alias: /abracadabra/i,
+    },
+    'Sheraton Puerto Rico': {
+      geo: [18.4546, -66.09049],
+      type: 'concert',
+      cssVar: '--v-sheraton',
+      color: '#7a4a2e',
+      alias: /sheraton puerto rico/i,
+    },
+    'Coliseito Pedrín Zorrilla': {
+      geo: [18.4181, -66.0776],
+      type: 'sports',
+      cssVar: '--v-zorrilla',
+      color: '#4a5a9e',
+      alias: /pedr[ií]n zorrilla/i,
+    },
   };
 
   var FEEDS = [
     { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Moneró Café Teatro', match: /moner[oó]/i },
     { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Puerto Rico Convention Center', match: /centro de convenciones|convention center/i },
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Teatro Tapia', match: /teatro (alejandro )?tapia/i },
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Café Teatro El Shorty', match: /el shorty/i },
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Abracadabra Counter Café', match: /abracadabra/i },
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Sheraton Puerto Rico', match: /sheraton puerto rico/i },
+    { kind: 'prticket', ua: 'here.events calendar build (+https://here.events)', url: 'https://boletos.prticket.com/events/es/frontpage', venue: 'Coliseito Pedrín Zorrilla', match: /pedr[ií]n zorrilla/i },
     { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Moneró Café Teatro' },
     { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Puerto Rico Convention Center' },
     { kind: 'ticketera', url: 'https://www.ticketera.com/', venue: 'Bellas Artes de Caguas' },
   ];
 
-  var DEFAULT_ON = ['Coliseo de Puerto Rico', 'Coca-Cola Music Hall', 'Centro de Bellas Artes', 'Puerto Rico Convention Center', 'Vivo Beach Club', 'Hotel Rumbao', 'Estadio Hiram Bithorn', 'Coliseo Roberto Clemente', 'Elsewhere in San Juan', 'Bellas Artes de Caguas', 'Moneró Café Teatro'];
+  var DEFAULT_ON = ['Coliseo de Puerto Rico', 'Coca-Cola Music Hall', 'Centro de Bellas Artes', 'Puerto Rico Convention Center', 'Vivo Beach Club', 'Hotel Rumbao', 'Estadio Hiram Bithorn', 'Coliseo Roberto Clemente', 'Elsewhere in San Juan', 'Bellas Artes de Caguas', 'Moneró Café Teatro', 'Teatro Tapia', 'Café Teatro El Shorty', 'Abracadabra Counter Café', 'Sheraton Puerto Rico', 'Coliseito Pedrín Zorrilla'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -155,12 +196,13 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'cangrejeros'], ['team', 'senadores'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
+    ['venue', 'Teatro Tapia'], ['venue', 'Café Teatro El Shorty'], ['venue', 'Abracadabra Counter Café'], ['venue', 'Sheraton Puerto Rico'], ['venue', 'Coliseito Pedrín Zorrilla'],
   ];
 
   var WORDS = {
     teamCity: 'San Juan',
     presetDefault: 'Every venue — San Juan and Caguas — every team and type',
-    presetNeighborhood: 'San Juan only — the Choli, the Music Hall, the Bellas Artes, the Convention Center, the beach club and the two grounds',
+    presetNeighborhood: 'San Juan only — the Choli, the Music Hall, the Bellas Artes, the Convention Center, the beach club, the two grounds and the small theaters',
     presetBig: 'Only the places that hold 2,000 or more — the Choli, the Music Hall, the Convention Center, the beach club and the two grounds',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing San Juan only.', big: 'Showing the big venues only — the Choli, the Music Hall, the Convention Center, the beach club and the two grounds.' },
   };
