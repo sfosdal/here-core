@@ -7465,6 +7465,20 @@
    "date": "2026-12-26",
    "time": "12:30:00",
    "url": "https://www.epls.org/Calendar.aspx?EID=8316"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Everett Silvertips vs. Edmonton Oil Kings",
+   "date": "2026-12-27",
+   "time": "16:05:00",
+   "url": "https://www.ticketmaster.com/everett-silvertips-vs-edmonton-oil-kings-everett-washington-12-27-2026/event/0F0064F6A4E8B443",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T23:31:03.526Z",
+    "from": 32.08
+   }
   }
  ]
 }
