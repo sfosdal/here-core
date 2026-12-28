@@ -117,9 +117,28 @@
       tm: { id: 'KovZ917AQTx', match: 'ho-chunk gaming black river falls', fallbackUrl: 'https://ho-chunkgaming.com/' },
       alias: /ho-?chunk gaming black river falls/i,
     },
+    'Weber Center for the Performing Arts': {
+      geo: [43.81024, -91.25734],
+      type: 'arts',
+      cssVar: '--v-weber',
+      color: '#8a86ea',
+      url: 'https://www.lacrossecommunitytheatre.org/',
+      icon: 'marks/venues/lacrossecommunitytheatre.org.png',
+      feed: { kind: 'linked', url: 'https://www.lacrossecommunitytheatre.org/', match: /lacrossecommunitytheatre\.org\/shows\/20\d\d-20\d\d\/[a-z0-9-]+$/, dates: /Upcoming <span>performances<\/span>([\s\S]*?)<footer>/, title: /<h1>([\s\S]*?)<\/h1>/ },
+      alias: /weber center|lyche theat/i,
+    },
+    'Viterbo Fine Arts Center': {
+      geo: [43.80156, -91.2439],
+      type: 'arts',
+      cssVar: '--v-viterbo',
+      color: '#eaa786',
+      url: 'https://www.viterbo.edu/fine-arts-center/events',
+      icon: 'marks/venues/viterbo.edu.png',
+      alias: /viterbo/i,
+    },
   };
 
-  var DEFAULT_ON = ['La Crosse Center', 'Cavalier Theater', 'Veterans Memorial Stadium', 'Mayo Civic Center', 'Treasure Island Resort & Casino', 'RCU Theatre', 'Ho-Chunk Gaming Black River Falls'];
+  var DEFAULT_ON = ['La Crosse Center', 'Cavalier Theater', 'Veterans Memorial Stadium', 'Mayo Civic Center', 'Treasure Island Resort & Casino', 'RCU Theatre', 'Ho-Chunk Gaming Black River Falls', 'Weber Center for the Performing Arts', 'Viterbo Fine Arts Center'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -137,11 +156,12 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'eagles'], ['team', 'packers'], ['team', 'brewers'], ['team', 'bucks'], ['team', 'vikings'], ['team', 'twins'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
+    ['venue', 'Weber Center for the Performing Arts'], ['venue', 'Viterbo Fine Arts Center'],
   ];
 
   var WORDS = {
     teamCity: 'La Crosse',
-    presetDefault: 'Every venue — the La Crosse Center, the Cavalier, the Eagles and the regional venues a drive away — every team and type',
+    presetDefault: 'Every venue — the La Crosse Center, the Cavalier, the Weber Center, the symphony, the Eagles and the regional venues a drive away — every team and type',
     presetNeighborhood: 'La Crosse only',
     presetBig: 'Only the places that hold 2,000 or more — the La Crosse Center, Mayo Civic Center and Treasure Island',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing La Crosse only.', big: 'Showing the big venues only — the La Crosse Center, Mayo Civic Center and Treasure Island.' },
@@ -177,6 +197,9 @@
     prefsKnownFrom: PREFS_KNOWN_FROM,
     types: TYPES,
     movieVenue: MOVIE_VENUE,
+    feeds: [
+      { kind: 'tribe', label: 'La Crosse Symphony', url: 'https://www.lacrossesymphony.org/wp-json/tribe/events/v1/events', venue: 'Viterbo Fine Arts Center', venues: /viterbo/i, ownPage: true },
+    ],
     groundsVenue: null,
     codeLength: CODE_LENGTH,
     registry: REGISTRY,

@@ -220,7 +220,7 @@ async function fetchTusboletos(url, ua, label, opts) {
   return out;
 }
 
-export function parseJsonLdEvents(html, { venue, at, types, weekly } = {}) {
+export function parseJsonLdEvents(html, { venue, at, types, weekly, utcTo } = {}) {
   const allowed = types ? new Set(types) : null;
   const out = [];
   for (const m of String(html || '').matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
@@ -230,7 +230,8 @@ export function parseJsonLdEvents(html, { venue, at, types, weekly } = {}) {
       if (!o || !/Event|Festival/.test(String(o['@type']))) continue;
       const loc = typeof o.location === 'object' ? o.location?.name : o.location;
       if (at && !at.test(loc || '')) continue;
-      const sd = String(o.startDate || '');
+      let sd = String(o.startDate || '');
+      if (utcTo && /T[\d:.]+Z$/.test(sd)) sd = new Intl.DateTimeFormat('sv-SE', { timeZone: utcTo, dateStyle: 'short', timeStyle: 'short' }).format(new Date(sd));
       if (!/^\d{4}-\d{2}-\d{2}/.test(sd)) continue;
       const offers = (Array.isArray(o.offers) ? o.offers : o.offers ? [o.offers] : []).flatMap((x) => (Array.isArray(x?.offers) ? x.offers : [x]));
       const ev = { venue: venue || decode(loc) || '', title: decode(o.name), date: sd.slice(0, 10), time: /^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}/.test(sd) ? sd.slice(11, 16) : '', url: String(o.url || offers.find((x) => x?.url)?.url || '') };
@@ -256,7 +257,7 @@ async function fetchJsonLd(url, ua, label, opts) {
   const html = await fetchText(url, ua);
   const drop = opts.drop || opts.feed?.drop;
   const type = opts.feed?.type || opts.defaultType;
-  const evs = parseJsonLdEvents(html, { venue: opts.venue, at: opts.feed?.at, types: opts.types, weekly: opts.feed?.weekly }).filter((e) => !drop || !drop.test(e.title)).map((e) => (e.type || !type ? e : { ...e, type }));
+  const evs = parseJsonLdEvents(html, { venue: opts.venue, at: opts.feed?.at, types: opts.types, weekly: opts.feed?.weekly, utcTo: opts.feed?.utc ? opts.tz : '' }).filter((e) => !drop || !drop.test(e.title)).map((e) => (e.type || !type ? e : { ...e, type }));
   console.log(`${label} (schema.org events): ${evs.length} events`);
   return evs;
 }
@@ -617,7 +618,8 @@ export function textDays(text, today = new Date()) {
   const out = [];
   starts.forEach((m, i) => {
     const mo = CARD_MONTHS[m[1].slice(0, 3).toLowerCase()];
-    const rest = t.slice(m.index + m[0].length, starts[i + 1]?.index ?? t.length);
+    const all = t.slice(m.index + m[0].length, starts[i + 1]?.index ?? t.length);
+    const rest = starts[i + 1] ? all.replace(/(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day,\s*$/i, '') : all;
     const byDay = new Map([...rest.matchAll(/(\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?)\s+((?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day)/gi)].map((c) => [c[2].toLowerCase(), cardClock(c[1])]));
     for (const d of m[2].match(/\d{1,2}/g)) {
       let y = Number(m[3]) || today.getUTCFullYear();

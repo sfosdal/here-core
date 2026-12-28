@@ -34,6 +34,7 @@
       color: '#86c8ea',
       url: 'https://www.bendconcerts.com/',
       icon: 'marks/venues/bendconcerts.com.png',
+      feed: { kind: 'cards', secondary: true, url: 'https://www.bendconcerts.com/events', item: /class="event26_item/, title: /<a aria-label="[^"]*" href="([^"]+)" class="link w-inline-block"><div class="display-none">([^<]+)</, when: /fs-cmsfilter-field="\*" class="text-size-small">([^<]+)</ },
       tm: { id: 'KovZpZA1vlIA', match: '', fallbackUrl: 'https://www.bendconcerts.com/', exclude: TM_EXCLUDE },
       alias: /hayden homes amph|les schwab amph/i,
     },
@@ -55,7 +56,8 @@
       cssVar: '--v-midtown',
       color: '#c886ea',
       url: 'https://www.midtownbend.com/',
-      tm: { id: 'ZFr9jZ1eF6,KovZpZAEJE1A', match: '', fallbackUrl: 'https://www.midtownbend.com/', exclude: TM_EXCLUDE },
+      feed: { kind: 'cards', url: 'https://www.midtownbend.com/calendar', item: /<div class="item eventColl-item/, title: /eventColl-eventInfo"><a href="([^"]+)"[^>]*>([^<]+?) at (?:the )?(?:Domino Room|Midtown Ballroom)\s*<\/a>/i, when: /eventColl-month">([^<]+)<\/span>\s*<span class="eventColl-date">([^<]+)<[\s\S]*?eventColl-detail--doors">([^<]*)</, place: / at (?:the )?(Domino Room|Midtown Ballroom)\s*<\/a>/i, venues: /midtown/i },
+      tm: { id: 'ZFr9jZ1eF6,KovZpZAEJE1A', match: '', fallbackUrl: 'https://www.midtownbend.com/', exclude: new RegExp(TM_EXCLUDE.source + '|^merkules$', 'i'), secondary: true },
       alias: /midtown ballroom/i,
     },
     'Tower Theatre': {
@@ -77,7 +79,8 @@
       cssVar: '--v-domino',
       color: '#eac886',
       url: 'https://www.midtownbend.com/',
-      tm: { id: 'KovZpZAFIatA', match: '', fallbackUrl: 'https://www.midtownbend.com/', exclude: TM_EXCLUDE },
+      feed: { kind: 'cards', url: 'https://www.midtownbend.com/calendar', item: /<div class="item eventColl-item/, title: /eventColl-eventInfo"><a href="([^"]+)"[^>]*>([^<]+?) at (?:the )?(?:Domino Room|Midtown Ballroom)\s*<\/a>/i, when: /eventColl-month">([^<]+)<\/span>\s*<span class="eventColl-date">([^<]+)<[\s\S]*?eventColl-detail--doors">([^<]*)</, place: / at (?:the )?(Domino Room|Midtown Ballroom)\s*<\/a>/i, venues: /domino/i },
+      tm: { id: 'KovZpZAFIatA', match: '', fallbackUrl: 'https://www.midtownbend.com/', exclude: TM_EXCLUDE, secondary: true },
       alias: /domino room/i,
     },
     'Volcanic Theatre Pub': {
@@ -88,7 +91,8 @@
       color: '#eaa786',
       url: 'https://volcanictheatre.com/',
       icon: 'marks/venues/volcanictheatre.com.png',
-      tm: { id: 'Z7r9jZadIa', match: '', fallbackUrl: 'https://volcanictheatre.com/', exclude: TM_EXCLUDE },
+      feed: { kind: 'jsonld', url: 'https://volcanictheatre.com/calendar', utc: true },
+      tm: { id: 'Z7r9jZadIa', match: '', fallbackUrl: 'https://volcanictheatre.com/', exclude: TM_EXCLUDE, secondary: true },
       alias: /volcanic theat/i,
     },
     'Silver Moon Brewing': {

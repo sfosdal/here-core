@@ -756,3 +756,14 @@ test('cards: an ISO day beside a 24-hour range keeps its start, an am/pm one is 
   assert.deepEqual(cardDates('2026-12-29 07:00 - 09:00 PM'), [{ date: '2026-12-29', time: '19:00' }]);
   assert.deepEqual(cardDates('2026-12-29'), [{ date: '2026-12-29', time: '' }]);
 });
+
+test('textDays: the weekday of the next date does not claim the clock before it', () => {
+  assert.deepEqual(textDays('Saturday, January 16, 2027 | 11 a.m.-1 p.m. Saturday, January 16, 2027 | 2-4 p.m.'), [{ date: '2027-01-16', time: '11:00' }, { date: '2027-01-16', time: '14:00' }]);
+});
+
+test('jsonld: a UTC start moves to the city clock only when the feed asks', () => {
+  const html = '<script type="application/ld+json">{"@type":"Event","name":"Satsang","startDate":"2027-01-24T04:00:00.000Z"}</script>';
+  assert.equal(parseJsonLdEvents(html, { venue: 'V', utcTo: 'America/Los_Angeles' })[0].date, '2027-01-23');
+  assert.equal(parseJsonLdEvents(html, { venue: 'V', utcTo: 'America/Los_Angeles' })[0].time, '20:00');
+  assert.equal(parseJsonLdEvents(html, { venue: 'V' })[0].date, '2027-01-24');
+});
