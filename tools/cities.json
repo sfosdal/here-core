@@ -21,7 +21,8 @@
     "live": true
   },
   "curling": {
-    "live": false
+    "live": true,
+    "www": true
   },
   "denver": {
     "live": true

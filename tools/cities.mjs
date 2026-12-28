@@ -40,13 +40,13 @@ export function pick({ fired = '', only = '', cities = list(), tzOf = (n) => cit
 
 export const workerName = (name) => `${name}-here-events`;
 
-export const wranglerConfig = (name, { live = false, host = '' } = {}) => ({
+export const wranglerConfig = (name, { live = false, host = '', www = false } = {}) => ({
   name: workerName(name),
   main: 'worker.mjs',
   compatibility_date: '2026-12-01',
   workers_dev: true,
   preview_urls: false,
-  ...(live && host ? { routes: [{ pattern: host, custom_domain: true }] } : {}),
+  ...(live && host ? { routes: [host, ...(www ? [`www.${host}`] : [])].map((pattern) => ({ pattern, custom_domain: true })) } : {}),
   assets: { directory: 'site', html_handling: 'none', binding: 'ASSETS', not_found_handling: 'none' },
 });
 
@@ -70,7 +70,7 @@ function main([cmd, arg]) {
     console.error(`fired as '${process.env.FIRED || ''}', only '${process.env.ONLY || ''}': ${chosen.join(', ') || 'no city'}`);
     console.log(`cities=${JSON.stringify(chosen)}`);
   } else if (cmd === 'wrangler') {
-    console.log(JSON.stringify(wranglerConfig(arg, { live: !!list()[arg]?.live, host: city(arg).host }), null, 2));
+    console.log(JSON.stringify(wranglerConfig(arg, { ...list()[arg], host: city(arg).host }), null, 2));
   } else if (cmd === 'wrangler-map') {
     console.log(JSON.stringify(mapConfig(), null, 2));
   } else if (cmd === 'indexnow') {

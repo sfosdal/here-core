@@ -9,6 +9,11 @@ function withShared(res) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname.startsWith('www.')) {
+      url.hostname = url.hostname.slice(4);
+      url.protocol = 'https:';
+      return withShared(new Response(null, { status: 301, headers: { location: url.href } }));
+    }
     const tries = url.pathname.endsWith('/') ? [url.pathname + 'index.html'] : [url.pathname + '.html', url.pathname + '/index.html'];
     for (const path of tries) {
       const res = await env.ASSETS.fetch(new Request(new URL(path, url), request));

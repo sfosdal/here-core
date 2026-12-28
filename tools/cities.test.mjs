@@ -33,6 +33,7 @@ test('wrangler config per city', () => {
   const live = wranglerConfig('leavenworth', { live: true, host: 'leavenworth.here.events' });
   assert.deepEqual(live.routes, [{ pattern: 'leavenworth.here.events', custom_domain: true }]);
   assert.equal(live.workers_dev, true);
+  assert.deepEqual(wranglerConfig('curling', { live: true, www: true, host: 'curling.events' }).routes.map((r) => r.pattern), ['curling.events', 'www.curling.events']);
 });
 
 test('the map has its own Worker, on the bare domain once live', () => {
