@@ -5029,6 +5029,70 @@
    "time": "22:00",
    "url": "https://www.cactusclubmilwaukee.com/events/strut-r3algrl-%e2%88%99-ricki-%e2%88%99-supernova-%e2%88%99-thorne-%e2%88%99-xica-%e2%88%99-susie-%e2%88%99-blythe-%e2%88%99-posie/",
    "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Bluey’s Big Play",
+   "date": "2026-12-27",
+   "time": "10:00",
+   "url": "https://millerhighlifetheatre.com/event/blueys-big-play-2/2026-12-27/1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Bluey's Big Play - The Stage Show",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-27-2026/event/070064F4A0B9256A",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Conniption / Thrash Ketchum",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/27/conniption",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Bluey's Big Play - The Stage Show",
+   "date": "2026-12-27",
+   "time": "16:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-27",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-27-2026/event/070064F4A0B52560",
+   "type": "arts"
   }
  ]
 }
