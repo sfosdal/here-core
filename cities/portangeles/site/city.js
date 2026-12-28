@@ -84,7 +84,8 @@
       color: '#b486ea',
       url: 'https://pahs.portangelesschools.org/',
       icon: 'marks/venues/portangelesschools.org.png',
-      tm: { id: 'KovZpZA1tJ1A', match: 'port angeles high school', fallbackUrl: 'https://pahs.portangelesschools.org/' },
+      feed: { kind: 'cards', url: 'https://portangelessymphony.org/calendar/', item: /<p style="text-align: center;">/, title: /href="([^"]+)"[^>]*>(?:\s*<span[^>]*>)?\s*(Symphony [IVX]+:[\s\S]*?)\s*[–-]\s*(?=[A-Z][a-z]{2,8}\.? \d{1,2}, 20\d\d)/, when: /([A-Z][a-z]{2,8}\.? \d{1,2}, 20\d\d)/, time: '19:30', type: 'concert', upcoming: true },
+      tm: { id: 'KovZpZA1tJ1A', match: 'port angeles high school', fallbackUrl: 'https://pahs.portangelesschools.org/', secondary: true },
       alias: /port angeles high school|pahs performing arts/i,
     },
     '7 Cedars Casino': {
@@ -95,7 +96,8 @@
       color: '#86ead9',
       url: 'https://7cedars.com/specialevents/',
       icon: 'marks/venues/7cedars.com.png',
-      tm: { id: 'KovZpa3zXe', match: '7 cedars', fallbackUrl: 'https://7cedars.com/specialevents/' },
+      feed: { kind: 'cards', url: 'https://7cedars.com/specialevents/', item: /<a class="block" (?=href)/, title: /href="([^"]+)" title="([^"]+)"/, when: /<span>((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2} \|[^<]*)<\/span>/ },
+      tm: { id: 'KovZpa3zXe', match: '7 cedars', fallbackUrl: 'https://7cedars.com/specialevents/', secondary: true },
       alias: /7 cedars|seven cedars/i,
     },
     'Fort Worden': {
@@ -122,9 +124,19 @@
       tm: { id: 'KovZ917At6j', match: 'jefferson county fairgrounds', fallbackUrl: 'https://jeffcofairgrounds.org/events/' },
       alias: /jefferson county fair/i,
     },
+    'Key City Public Theatre': {
+      geo: [48.116856, -122.752498],
+      type: 'arts',
+      cssVar: '--v-keycity',
+      color: '#ea86c4',
+      url: 'https://keycitypublictheatre.org/events',
+      icon: 'marks/venues/keycitypublictheatre.org.png',
+      feed: { kind: 'squarespace', url: 'https://keycitypublictheatre.org/events', venues: /key city/i, drop: /\b(class(es)?|camp|workshop|audition|apprentice)/i },
+      alias: /key city/i,
+    },
   };
 
-  var DEFAULT_ON = ['Field Arts & Events Hall', 'Clallam County Fairgrounds', 'Civic Field', 'Port Angeles High School', '7 Cedars Casino', 'Fort Worden', 'Jefferson County Fairgrounds'];
+  var DEFAULT_ON = ['Field Arts & Events Hall', 'Clallam County Fairgrounds', 'Civic Field', 'Port Angeles High School', '7 Cedars Casino', 'Fort Worden', 'Jefferson County Fairgrounds', 'Key City Public Theatre'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -143,6 +155,7 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'seahawks'], ['team', 'mariners'], ['team', 'kraken'], ['team', 'storm'], ['team', 'reign'], ['team', 'sounders'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
+    ['venue', 'Key City Public Theatre'],
   ];
 
   var WORDS = {
@@ -181,6 +194,7 @@
       ],
     },
     venues: VENUES,
+    defaultPreset: 'all',
     defaultOn: DEFAULT_ON,
     defaultOff: DEFAULT_OFF,
     prefsKnownFrom: PREFS_KNOWN_FROM,

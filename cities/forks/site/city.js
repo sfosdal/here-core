@@ -51,7 +51,8 @@
       color: '#86ead9',
       url: 'https://7cedars.com/specialevents/',
       icon: 'marks/venues/7cedars.com.png',
-      tm: { id: 'KovZpa3zXe', match: '7 cedars', fallbackUrl: 'https://7cedars.com/specialevents/' },
+      feed: { kind: 'cards', url: 'https://7cedars.com/specialevents/', item: /<a class="block" (?=href)/, title: /href="([^"]+)" title="([^"]+)"/, when: /<span>((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2} \|[^<]*)<\/span>/ },
+      tm: { id: 'KovZpa3zXe', match: '7 cedars', fallbackUrl: 'https://7cedars.com/specialevents/', secondary: true },
       alias: /7 cedars|seven cedars/i,
     },
     'Clallam County Fairgrounds': {
@@ -108,7 +109,8 @@
       color: '#ea86dd',
       url: 'https://tourismoceanshores.com/convention-center/',
       icon: 'marks/venues/tourismoceanshores.com.png',
-      tm: { id: 'KovZpZA7enaA', match: 'ocean shores convention', fallbackUrl: 'https://tourismoceanshores.com/convention-center/' },
+      feed: { kind: 'tribe', url: 'https://tourismoceanshores.com/wp-json/tribe/events/v1/events', rooms: /convention center/i, ownPage: true, drop: /^\W*(move[ -]?(in|out)\b|set ?up)|– move in$|city council|^court$|private|archdiocese|annual convention|non-profit leaders|scrapbooking|sewciety|youth athletics banquet|clean & free/i, rename: [[/[\s–-]*(move in & event|event( 20\d\d)? & move out)$/i, ''], [/^[“”"]|[“”"]$/g, ''], [/ 20\d\d$/, '']] },
+      tm: { id: 'KovZpZA7enaA', match: 'ocean shores convention', fallbackUrl: 'https://tourismoceanshores.com/convention-center/', secondary: true },
       alias: /ocean shores convention/i,
     },
     'Skookum Creek Event Center': {
@@ -120,12 +122,46 @@
       color: '#ea8686',
       url: 'https://littlecreek.com/entertainment/shows',
       icon: 'marks/venues/littlecreek.com.png',
-      tm: { id: 'KovZpaG_ee', match: 'skookum creek', fallbackUrl: 'https://littlecreek.com/entertainment/shows' },
+      feed: { kind: 'cards', url: 'https://littlecreek.com/entertainment/shows', item: /(?=<time datetime=")/, title: /<h4[^>]*><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a><\/h4>/, when: /datetime="(\d{4}-\d{2}-\d{2})"(?:[\s\S]*?Show ([\d:]+ ?[AP]M))?/, upcoming: true },
+      tm: { id: 'KovZpaG_ee', match: 'skookum creek', fallbackUrl: 'https://littlecreek.com/entertainment/shows', secondary: true },
       alias: /little creek|skookum creek event/i,
+    },
+    'Field Arts & Events Hall': {
+      geo: [48.1212, -123.43484],
+      capacity: 500,
+      type: 'arts',
+      cssVar: '--v-field',
+      color: '#ea9f86',
+      url: 'https://fieldhallevents.org/calendar/',
+      icon: 'marks/venues/fieldhallevents.org.jpg',
+      feed: { kind: 'ics', url: 'https://fieldhallevents.org/events/list/', drop: /^box office open$/i },
+      alias: /field (arts|hall)|donna m\. morris|sunset lounge|laura cooksey|waterfront coffee bar/i,
+    },
+    '7th Street Theatre': {
+      geo: [46.977559, -123.885593],
+      area: 'town',
+      capacity: 1022,
+      type: 'arts',
+      cssVar: '--v-seventh',
+      color: '#eadc86',
+      url: 'https://www.7thstreettheatre.com/movies-events',
+      feed: { kind: 'cards', url: 'https://www.7thstreettheatre.com/movies-events', item: /(?=<div class="item--title)/, title: /(?=[\s\S]*?class="site-button"[^>]*href="([^"]+)")<div class="item--title[^>]*><h\d[^>]*>[^<]*<\/h\d><div[^>]*>([\s\S]*?)<\/div>/, when: /item--description[^>]*>([\s\S]*?)<\/div><\/div>/, days: true, upcoming: true },
+      alias: /7th st(reet|\.)? theat/i,
+    },
+    'Bishop Center': {
+      geo: [46.95515, -123.801206],
+      area: 'town',
+      type: 'arts',
+      cssVar: '--v-bishop',
+      color: '#a0ea86',
+      url: 'https://www.ghc.edu/bishop',
+      icon: 'marks/venues/ghc.edu.png',
+      feed: { kind: 'linked', url: 'https://www.ghc.edu/bishop', match: /^https:\/\/www\.ghc\.edu\/bishop\/(?!civic-choir$)[a-z0-9-]+$/, title: /<h1[^>]*>([\s\S]*?)<\/h1>/, dates: /Event Dates:([\s\S]*?)(?:Sponsors:|Get Tickets|Donate to)/, drop: /\btbd\b/i },
+      alias: /bishop center/i,
     },
   };
 
-  var DEFAULT_ON = ['7 Cedars Casino', 'Clallam County Fairgrounds', 'Fort Worden', 'Jefferson County Fairgrounds', 'Quinault Beach Resort', 'Ocean Shores Convention Center', 'Skookum Creek Event Center'];
+  var DEFAULT_ON = ['7 Cedars Casino', 'Clallam County Fairgrounds', 'Fort Worden', 'Jefferson County Fairgrounds', 'Quinault Beach Resort', 'Ocean Shores Convention Center', 'Skookum Creek Event Center', 'Field Arts & Events Hall', '7th Street Theatre', 'Bishop Center'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -143,12 +179,13 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'seahawks'], ['team', 'mariners'], ['team', 'kraken'], ['team', 'storm'], ['team', 'reign'], ['team', 'sounders'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
+    ['venue', 'Field Arts & Events Hall'], ['venue', '7th Street Theatre'], ['venue', 'Bishop Center'],
   ];
 
   var WORDS = {
     teamCity: 'Seattle',
     presetDefault: 'Every venue — the peninsula and the coast — every team and type',
-    presetNeighborhood: 'The Olympic Peninsula venues only — Sequim, Port Angeles, Port Townsend',
+    presetNeighborhood: 'The Olympic Peninsula venues only — Field Hall, Sequim, Port Angeles, Port Townsend',
     presetBig: 'Only the places that hold 2,000 or more — the fairgrounds and the convention center',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing the Olympic Peninsula venues only.', big: 'Showing the big venues only — the fairgrounds and the convention center.' },
   };
@@ -187,6 +224,7 @@
       ],
     },
     venues: VENUES,
+    defaultPreset: 'all',
     defaultOn: DEFAULT_ON,
     defaultOff: DEFAULT_OFF,
     prefsKnownFrom: PREFS_KNOWN_FROM,

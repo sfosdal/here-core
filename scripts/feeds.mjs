@@ -25,7 +25,7 @@ export function tribeType(categories, allowed) {
 }
 
 export function mapTribeEvents(rows, venueLabel, opts = {}) {
-  const { drop, maxRepeat = 8, types, defaultType, rooms, label = venueLabel || 'feed' } = opts;
+  const { drop, maxRepeat = 8, types, defaultType, rooms, label = venueLabel || 'feed', rename = [], ownPage } = opts;
   const allowed = types ? new Set(types) : null;
   const rowVenue = (e) => { const v = Array.isArray(e.venue) ? e.venue[0] : e.venue; return decode(v?.venue || v?.name || ''); };
   const list = (Array.isArray(rows) ? rows : rows?.events || []).filter((e) => e && e.title && e.start_date && e.status !== 'draft' && !e.hide_from_listings)
@@ -39,7 +39,8 @@ export function mapTribeEvents(rows, venueLabel, opts = {}) {
     if (drop && drop.test(title)) continue;
     if (dates.get(title).size > maxRepeat) { daily++; continue; }
     const [date, clock] = e.start_date.split(' ');
-    const ev = { venue: venueLabel || rowVenue(e), title, date, time: e.all_day || !clock ? '' : clock.slice(0, 5), url: e.website || e.url || '' };
+    const shown = rename.reduce((t, [from, to]) => t.replace(from, to), title).trim();
+    const ev = { venue: venueLabel || rowVenue(e), title: shown, date, time: e.all_day || !clock ? '' : clock.slice(0, 5), url: (ownPage && e.url) || e.website || e.url || '' };
     const type = tribeType(e.categories, allowed) || defaultType;
     if (type) ev.type = type;
     out.push(ev);
@@ -67,7 +68,7 @@ async function fetchTribe(url, ua, label, opts) {
     all.push(...(data.events || []));
     if (page >= (data.total_pages || 1)) break;
   }
-  const evs = mapTribeEvents(all, opts.venue, { ...opts, label });
+  const evs = mapTribeEvents(all, opts.venue, { ...opts, label, rename: opts.feed?.rename, ownPage: opts.feed?.ownPage });
   console.log(`${label} (Events Calendar): ${evs.length} events from ${all.length} rows`);
   return evs;
 }
@@ -475,7 +476,8 @@ async function fetchLinked(url, ua, label, opts) {
   for (const link of links) {
     try {
       if (pages) await new Promise((r) => setTimeout(r, 400));
-      const evs = parseJsonLdEvents(await fetchText(link, ua), { venue, at: feed.at, types, weekly: feed.weekly });
+      const page = await fetchText(link, ua);
+      const evs = feed.dates ? pageDays(page, { title: feed.title, dates: feed.dates, venue, url: link }) : parseJsonLdEvents(page, { venue, at: feed.at, types, weekly: feed.weekly });
       pages++;
       for (const ev of evs) {
         if (drop && drop.test(ev.title)) continue;
@@ -609,6 +611,31 @@ export function cardDates(text, today = new Date()) {
   for (let d = start; d <= end && out.length < 7; d += 86400e3) out.push({ date: new Date(d).toISOString().slice(0, 10), time });
   return out;
 }
+export function textDays(text, today = new Date()) {
+  const t = decode(String(text || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+  const starts = [...t.matchAll(/\b([A-Za-z]{3,9})\.?\s+(\d{1,2}(?![:\d])(?:\s*(?:&|,|and)\s*\d{1,2}(?![:\d]|\s*[ap]\.?m))*)(?:\s*,?\s*(20\d\d))?/gi)].filter((m) => CARD_MONTHS[m[1].slice(0, 3).toLowerCase()]);
+  const out = [];
+  starts.forEach((m, i) => {
+    const mo = CARD_MONTHS[m[1].slice(0, 3).toLowerCase()];
+    const rest = t.slice(m.index + m[0].length, starts[i + 1]?.index ?? t.length);
+    const byDay = new Map([...rest.matchAll(/(\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?)\s+((?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day)/gi)].map((c) => [c[2].toLowerCase(), cardClock(c[1])]));
+    for (const d of m[2].match(/\d{1,2}/g)) {
+      let y = Number(m[3]) || today.getUTCFullYear();
+      if (!m[3] && Date.UTC(y, mo - 1, Number(d)) < today.getTime() - 31 * 86400e3) y += 1;
+      const day = new Date(Date.UTC(y, mo - 1, Number(d)));
+      if (day.getUTCMonth() !== mo - 1) continue;
+      const name = new Intl.DateTimeFormat('en-US', { weekday: 'long', timeZone: 'UTC' }).format(day).toLowerCase();
+      out.push({ date: day.toISOString().slice(0, 10), time: byDay.get(name) || cardClock(rest) });
+    }
+  });
+  return out;
+}
+export function pageDays(html, { title, dates, venue, url = '' } = {}) {
+  const tm = title.exec(html); const dm = dates.exec(html);
+  if (!tm || !dm) return [];
+  const name = decode(tm[1].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+  return name ? textDays(dm[1]).map(({ date, time }) => ({ venue, title: name, date, time, url })) : [];
+}
 export function cardClock(text) {
   const t = String(text || '');
   const to24 = (h, mm, ap) => `${String((Number(h) % 12) + (ap.toLowerCase() === 'p' ? 12 : 0)).padStart(2, '0')}:${mm || '00'}`;
@@ -631,7 +658,7 @@ function sectionClock(html, { link, clock }, card) {
   const text = decode(html.slice(at, next < 0 ? html.length : at + 4 + next).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
   return cardClock(clock.exec(text)?.[1] || '');
 }
-export function parseCards(html, { item, title, when, place, venue, drop, type, types, base = '', time: defaultTime = '', venues, more } = {}) {
+export function parseCards(html, { item, title, when, place, venue, drop, type, types, base = '', time: defaultTime = '', venues, more, days } = {}) {
   const out = [];
   for (const card of String(html || '').split(item).slice(1)) {
     const tm = title.exec(card); const wm = when.exec(card);
@@ -643,7 +670,7 @@ export function parseCards(html, { item, title, when, place, venue, drop, type, 
     if (venues && !venues.test(placeName)) continue;
     const room = venue || placeName;
     let href = url; try { href = new URL(url, base || 'https://localhost/').href; } catch { }
-    for (const { date, time: clock } of cardDates(wm.slice(1).filter(Boolean).map((x) => x.replace(/<[^>]+>/g, ' ')).join(' '))) {
+    for (const { date, time: clock } of (days ? textDays : cardDates)(wm.slice(1).filter(Boolean).map((x) => x.replace(/<[^>]+>/g, ' ')).join(' '))) {
       const time = clock || (more && sectionClock(html, more, card)) || defaultTime;
       const ev = { venue: room, title: name, date, time, url: href };
       if (type && (!types || types.includes(type))) ev.type = type;
@@ -656,7 +683,7 @@ async function fetchCards(url, ua, label, opts) {
   const { feed = {}, venue, types, defaultType, drop } = opts;
   const html = feed.chrome ? (await chromeFetch([url], label)).get(url) || '' : await fetchText(url, ua);
   const from = feed.upcoming ? new Date(Date.now() - 43200e3).toISOString().slice(0, 10) : '';
-  const evs = parseCards(html, { item: feed.item, title: feed.title, when: feed.when, place: feed.place, venue, drop: drop || feed.drop, type: feed.type || defaultType, types, base: url, time: feed.time, more: feed.more, venues: opts.venues || feed.venues || opts.rooms || feed.rooms }).filter((e) => e.date >= from);
+  const evs = parseCards(html, { item: feed.item, title: feed.title, when: feed.when, place: feed.place, venue, drop: drop || feed.drop, type: feed.type || defaultType, types, base: url, time: feed.time, more: feed.more, days: feed.days, venues: opts.venues || feed.venues || opts.rooms || feed.rooms }).filter((e) => e.date >= from);
   console.log(`${label} (cards): ${evs.length} events from ${Math.max(0, String(html).split(feed.item).length - 1)} cards`);
   return evs;
 }

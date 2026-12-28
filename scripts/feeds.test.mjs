@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs, ebDate, dayRange, parseEventBooking, titleRange, parseCurlingIo } from './feeds.mjs';
+import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs, ebDate, dayRange, parseEventBooking, titleRange, parseCurlingIo, textDays, pageDays } from './feeds.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
@@ -725,4 +725,28 @@ test('Curling I/O cards: the days in the title, else Starts to Ends, else the ti
   ]);
   assert.deepEqual(titleRange('Winter Classic: January 30 - February 1, 2027'), ['2027-01-30', '2027-02-01']);
   assert.equal(titleRange('Monday Night Open League'), null);
+});
+
+test('textDays: only the days written out, each with its own clock', () => {
+  const now = new Date('2026-12-28T12:00:00Z');
+  assert.deepEqual(textDays('February 26 &amp;27, 2027, 7pm', now), [{ date: '2027-02-26', time: '19:00' }, { date: '2027-02-27', time: '19:00' }]);
+  assert.deepEqual(textDays('April 2 & 3, 7pm', now), [{ date: '2027-04-02', time: '19:00' }, { date: '2027-04-03', time: '19:00' }]);
+  assert.deepEqual(textDays('March 19 & 20 2027 7pm', now).map((d) => d.date), ['2027-03-19', '2027-03-20']);
+  assert.deepEqual(textDays('May 1 & 2, 2027, 7pm Saturday, 2pm Sunday', now), [{ date: '2027-05-01', time: '19:00' }, { date: '2027-05-02', time: '14:00' }]);
+  assert.deepEqual(textDays('December 28, 2026, 7:07pm', now), [{ date: '2026-12-28', time: '19:07' }]);
+});
+
+test('pageDays: a run listed night by night on its own page keeps its gaps and its matinees', () => {
+  const html = '<h1>Come From Away &#8211; Musical</h1><p>Event Dates:</p><p>Saturday, March 6, 2027 at 7:30 pm</p><p>Sunday, March 7, 2027 at 2:00 pm</p><p>Friday, March 12, 2027 at 7:30 pm</p><p>Sponsors:</p>';
+  const feed = { title: /<h1[^>]*>([\s\S]*?)<\/h1>/, dates: /Event Dates:([\s\S]*?)Sponsors:/, venue: 'Hall', url: 'https://x.org/a' };
+  assert.deepEqual(pageDays(html, feed).map((e) => [e.title, e.date, e.time]), [['Come From Away – Musical', '2027-03-06', '19:30'], ['Come From Away – Musical', '2027-03-07', '14:00'], ['Come From Away – Musical', '2027-03-12', '19:30']]);
+  assert.deepEqual(pageDays('<h1>About</h1>', feed), []);
+});
+
+test('mapTribeEvents: rename tidies a title and ownPage links the event page, both only when asked', () => {
+  const rows = [row('Glass Float Expo Event 2027 & Move Out', '2027-03-07 10:00:00', { website: 'https://radio.example/donate/', url: 'https://town.org/event/expo/' })];
+  const plain = mapTribeEvents(rows, 'Hall');
+  assert.deepEqual([plain[0].title, plain[0].url], ['Glass Float Expo Event 2027 & Move Out', 'https://radio.example/donate/']);
+  const tidy = mapTribeEvents(rows, 'Hall', { rename: [[/ event 20\d\d & move out$/i, '']], ownPage: true });
+  assert.deepEqual([tidy[0].title, tidy[0].url], ['Glass Float Expo', 'https://town.org/event/expo/']);
 });
