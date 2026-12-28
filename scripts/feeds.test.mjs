@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs } from './feeds.mjs';
+import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs, ebDate, dayRange, parseEventBooking, titleRange, parseCurlingIo } from './feeds.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
@@ -668,4 +668,61 @@ test('cards more: the clock from the section a card links to', () => {
 });
 test('datedDays: one row a day, past days out', () => {
   assert.deepEqual(datedDays({ title: 'F', from: '2027-01-21', to: '2027-01-24', url: 'u' }, 'V', '2027-01-23').map((e) => e.date), ['2027-01-23', '2027-01-24']);
+});
+
+test('an Event Booking upcoming list becomes rows: one per day of a bonspiel, the clock on a one-day event, sold out at capacity', () => {
+  const html = `
+  <div class="eb-event"><div class="eb-box-heading clearfix"><h2 class="eb-event-title pull-left">
+    <a href="/index.php/component/eventbooking/events/bonspiels/293-open-spiel-2026" title="x" class="eb-event-title-link"> Fly your broom to the DCC Halloween Bonspiel </a></h2></div>
+    <table><tr class="eb-event-property"><td class="eb-event-property-label"> Event Date </td><td class="eb-event-property-value"> 10-24-2026 </td></tr>
+    <tr class="eb-event-property"><td class="eb-event-property-label"> Event End Date </td><td class="eb-event-property-value"> 10-25-2026 </td></tr>
+    <tr class="eb-event-property"><td class="eb-event-property-label"> Capacity </td><td class="eb-event-property-value"> 48 </td></tr>
+    <tr class="eb-event-property"><td class="eb-event-property-label"> Registered </td><td class="eb-event-property-value"> 48 </td></tr>
+    <tr class="eb-event-property"><td class="eb-event-property-label"> Available place </td><td class="eb-event-property-value"> 0 </td></tr></table></div>
+  <div class="eb-event"><h2 class="eb-event-title pull-left"><a href="/index.php/events/300-learn-to-curl" class="eb-event-title-link">Learn to Curl</a></h2>
+    <table><tr class="eb-event-property"><td class="eb-event-property-label">Event Date</td><td class="eb-event-property-value">11-02-2026 07:00 PM</td></tr>
+    <tr class="eb-event-property"><td class="eb-event-property-label">Capacity</td><td class="eb-event-property-value">24</td></tr>
+    <tr class="eb-event-property"><td class="eb-event-property-label">Available place</td><td class="eb-event-property-value">9</td></tr></table></div>
+  <div class="eb-event"><h2 class="eb-event-title pull-left"><a href="/index.php/events/301-membership" class="eb-event-title-link">2026-27 Membership</a></h2>
+    <table><tr class="eb-event-property"><td class="eb-event-property-label">Event Date</td><td class="eb-event-property-value">09-01-2026</td></tr></table></div>`;
+  const evs = parseEventBooking(html, { venue: 'Midwest', base: 'https://denvercurlingclub.com', drop: /membership/i, type: 'sports', types: ['sports'], today: '2026-10-22' });
+  assert.deepEqual(evs, [
+    { venue: 'Midwest', title: 'Fly your broom to the DCC Halloween Bonspiel', date: '2026-10-24', time: '', url: 'https://denvercurlingclub.com/index.php/component/eventbooking/events/bonspiels/293-open-spiel-2026', type: 'sports', soldOut: true },
+    { venue: 'Midwest', title: 'Fly your broom to the DCC Halloween Bonspiel', date: '2026-10-25', time: '', url: 'https://denvercurlingclub.com/index.php/component/eventbooking/events/bonspiels/293-open-spiel-2026', type: 'sports', soldOut: true },
+    { venue: 'Midwest', title: 'Learn to Curl', date: '2026-11-02', time: '19:00', url: 'https://denvercurlingclub.com/index.php/events/300-learn-to-curl', type: 'sports' },
+  ]);
+  assert.deepEqual(ebDate('2026-10-24 19:30'), { date: '2026-10-24', time: '19:30' });
+  assert.deepEqual(ebDate('Sat, 11-14-2026 7:30 pm'), { date: '2026-11-14', time: '19:30' });
+  assert.deepEqual(ebDate('06-30-27 12:00 am'), { date: '2027-06-30', time: '00:00' });
+  assert.deepEqual(ebDate('Wed, 07-01-2026'), { date: '2026-07-01', time: '' });
+  assert.deepEqual(ebDate('Jan 15 2027 5:00 pm'), { date: '2027-01-15', time: '17:00' });
+  assert.deepEqual(ebDate('Fri, January 15, 2027'), { date: '2027-01-15', time: '' });
+  assert.equal(ebDate('next week'), null);
+  assert.deepEqual(dayRange('2026-12-30', '2027-01-02'), ['2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02']);
+  assert.deepEqual(dayRange('2026-10-01', '2026-12-01'), []);
+});
+
+test('Curling I/O cards: the days in the title, else Starts to Ends, else the title day that is the Ends day; 0 spots is sold out; no start day is left out', () => {
+  const card = (href, title, ...lines) => `<article><h2><a href="${href}">${title}</a></h2>${lines.map((l) => `<p>${l}</p>`).join('')}</article>`;
+  const html = [
+    card('/bonspiels/1-fur-rendezvous', '70th Annual Fur Rendezvous Bonspiel: Feb 25-28, 2027', 'Ends Mar 28, 2027', '55 spots left', 'Starts on Feb 25, 2027'),
+    card('/bonspiels/2-frost', 'Frost Froth &amp; Flannel Outdoor Bonspiel', 'Ends Jan 10, 2027', '6 spots left', 'Starts on Jan 8, 2027'),
+    card('/programs/3-ltc', 'Learn to Curl - 01/02/27, 2pm', 'Ends Jan 2, 2027', '0 spots left'),
+    card('/classes/4-ltc', 'Learn To Curl - Level 1 [January 16, 2027]', 'Ends Jan 16, 2027', 'Sold out'),
+    card('/programs/5-ltc', 'Feb 20th Learn to Curl', 'Ends Feb 20, 2027', '22 remaining'),
+    card('/programs/6-old', 'Sep 20th Learn to Curl', 'Ends Sep 20, 2026', 'Closed'),
+    card('/programs/7-series', 'Beginner Series', 'Ends Mar 30, 2027', 'Starts on Jan 12, 2027'),
+    card('/programs/8-session', 'Session Registration (Winter 2026 - Fridays)', 'Ends Feb 26, 2027', '35 spots left'),
+  ].join('');
+  const evs = parseCurlingIo(html, { venue: 'V', base: 'https://club.example.org', type: 'sports', types: ['sports'], today: '2026-12-28' });
+  assert.deepEqual(evs.map((e) => [e.title, e.date, e.time, e.url.replace('https://club.example.org', ''), !!e.soldOut]), [
+    ...['25', '26', '27', '28'].map((d) => ['70th Annual Fur Rendezvous Bonspiel: Feb 25-28, 2027', `2027-02-${d}`, '', '/bonspiels/1-fur-rendezvous', false]),
+    ...['08', '09', '10'].map((d) => ['Frost Froth & Flannel Outdoor Bonspiel', `2027-01-${d}`, '', '/bonspiels/2-frost', false]),
+    ['Learn to Curl - 01/02/27, 2pm', '2027-01-02', '14:00', '/programs/3-ltc', true],
+    ['Learn To Curl - Level 1 [January 16, 2027]', '2027-01-16', '', '/classes/4-ltc', true],
+    ['Feb 20th Learn to Curl', '2027-02-20', '', '/programs/5-ltc', false],
+    ['Beginner Series', '2027-01-12', '', '/programs/7-series', false],
+  ]);
+  assert.deepEqual(titleRange('Winter Classic: January 30 - February 1, 2027'), ['2027-01-30', '2027-02-01']);
+  assert.equal(titleRange('Monday Night Open League'), null);
 });

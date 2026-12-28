@@ -1279,7 +1279,136 @@ async function fetchDated(url, ua, label, { feed = {}, venue }) {
   return datedDays(feed, venue, new Date(Date.now() - 86400e3).toISOString().slice(0, 10));
 }
 
-const KINDS = { dated: fetchDated, runs: fetchRuns, cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
+const MONTH3 = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+const pad2 = (n) => String(n).padStart(2, '0');
+export function ebDate(s) {
+  const txt = String(s || '').trim().replace(/^[A-Za-z]{3,9},\s+/, '');
+  const m = /^(?:(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})|(\d{4})-(\d{2})-(\d{2})|([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4}))(?:,?\s+(\d{1,2}):(\d{2})(?:\s*([AP])\.?M\.?)?)?/i.exec(txt);
+  if (!m) return null;
+  const mon = m[7] ? MONTH3[m[7].slice(0, 3).toLowerCase()] : 0;
+  if (m[7] && !mon) return null;
+  const date = m[4] ? `${m[4]}-${m[5]}-${m[6]}` : m[7] ? `${m[9]}-${pad2(mon)}-${pad2(m[8])}` : `${m[3].length === 2 ? '20' + m[3] : m[3]}-${pad2(m[1])}-${pad2(m[2])}`;
+  m[7] = m[10]; m[8] = m[11]; m[9] = m[12];
+  let time = '';
+  if (m[7]) { let h = Number(m[7]); if (m[9]) h = (h % 12) + (m[9].toUpperCase() === 'P' ? 12 : 0); time = `${pad2(h)}:${m[8]}`; }
+  return { date, time };
+}
+export function dayRange(start, end, max = 7) {
+  const out = [];
+  const d = new Date(`${start}T12:00:00Z`), last = new Date(`${end && end >= start ? end : start}T12:00:00Z`);
+  while (d <= last && out.length <= max) { out.push(d.toISOString().slice(0, 10)); d.setUTCDate(d.getUTCDate() + 1); }
+  return out.length > max ? [] : out;
+}
+export function parseEventBooking(html, { venue, base = '', drop, type, types, label = 'feed', today = '' } = {}) {
+  const out = [];
+  for (const block of String(html || '').split(/<h2 class="eb-event-title[^"]*">/).slice(1)) {
+    const tm = /<a href="([^"]+)"[^>]*class="eb-event-title-link"[^>]*>([\s\S]*?)<\/a>/.exec(block) || /<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/.exec(block);
+    if (!tm) continue;
+    const title = decode(tm[2].replace(/<[^>]+>/g, ' '));
+    if (!title || (drop && drop.test(title))) continue;
+    const props = {};
+    for (const pm of block.matchAll(/eb-event-property-label"[^>]*>\s*([\s\S]*?)\s*<\/td>\s*<td class="eb-event-property-value[^"]*"[^>]*>\s*([\s\S]*?)\s*<\/td>/g)) props[decode(pm[1])] = decode(pm[2].replace(/<[^>]+>/g, ' '));
+    const start = ebDate(props['Event Date']);
+    if (!start) { if (props['Event Date']) console.error(`${label}: unread date "${props['Event Date']}"`); continue; }
+    const end = ebDate(props['Event End Date']);
+    let url = decode(tm[1]); try { url = new URL(url, base || 'https://localhost/').href; } catch {}
+    const cap = Number(props.Capacity), left = Number(props['Available place']);
+    const soldOut = cap > 0 && props['Available place'] !== undefined && left === 0;
+    const days = end && end.date > start.date ? dayRange(start.date, end.date) : [start.date];
+    for (const date of days) {
+      if (date < today) continue;
+      const ev = { venue, title, date, time: days.length > 1 ? '' : start.time, url };
+      if (type && (!types || types.includes(type))) ev.type = type;
+      if (soldOut) ev.soldOut = true;
+      out.push(ev);
+    }
+  }
+  return out;
+}
+async function fetchEventBooking(url, ua, label, opts) {
+  const { feed = {}, venue, types, defaultType, drop } = opts;
+  const u = new URL(url);
+  if (!u.search) { u.pathname = u.pathname.replace(/\/?$/, '/index.php'); u.search = '?option=com_eventbooking&view=upcomingevents&limit=100'; }
+  const html = await fetchText(u.href, ua);
+  const evs = parseEventBooking(html, { venue, base: u.origin, drop: drop || feed.drop, type: feed.type || defaultType, types, label, today: new Date().toISOString().slice(0, 10) });
+  console.log(`${label} (Event Booking): ${evs.length} rows from ${(String(html).match(/eb-event-title-link/g) || []).length} events`);
+  return evs;
+}
+
+export function titleRange(title) {
+  const m = /\b([A-Z][a-z]+)\.?\s+(\d{1,2})(?:\s*[-–]\s*(?:([A-Z][a-z]+)\.?\s+)?(\d{1,2}))?,?\s+(\d{4})\b/.exec(String(title || ''));
+  if (!m) return null;
+  const m1 = MONTH3[m[1].slice(0, 3).toLowerCase()], m2 = m[3] ? MONTH3[m[3].slice(0, 3).toLowerCase()] : m1;
+  if (!m1 || !m2) return null;
+  return [`${m[5]}-${pad2(m1)}-${pad2(m[2])}`, m[4] ? `${m[5]}-${pad2(m2)}-${pad2(m[4])}` : `${m[5]}-${pad2(m1)}-${pad2(m[2])}`];
+}
+export function curlingIoDays(title, card) {
+  const day = (re) => {
+    const m = re.exec(card);
+    const mon = m && MONTH3[m[1].slice(0, 3).toLowerCase()];
+    return mon ? `${m[3]}-${pad2(mon)}-${pad2(m[2])}` : '';
+  };
+  const named = titleRange(title);
+  if (named) return dayRange(named[0], named[1]);
+  const n = /\b(\d{1,2})\/(\d{1,2})\/(?:20)?(\d{2})\b/.exec(title);
+  if (n) return [`20${n[3]}-${pad2(n[1])}-${pad2(n[2])}`];
+  const start = day(/Starts(?: on)?\s+([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})/);
+  const end = day(/Ends(?: on)?\s+([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})/);
+  if (start) {
+    const days = dayRange(start, end || start);
+    return days.length ? days : [start];
+  }
+  const d = /\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b/.exec(title);
+  const mon = d && MONTH3[d[1].toLowerCase()];
+  return end && mon && end.slice(5) === `${pad2(mon)}-${pad2(d[2])}` ? [end] : [];
+}
+export function parseCurlingIo(html, { venue, base = '', drop, type, types, today = new Date().toISOString().slice(0, 10) } = {}) {
+  const out = [];
+  for (const [, card] of String(html || '').matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/g)) {
+    const tm = /<h2[^>]*>\s*<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/.exec(card);
+    if (!tm) continue;
+    const title = decode(tm[2].replace(/<[^>]+>/g, ' '));
+    if (!title || (drop && drop.test(title))) continue;
+    const days = curlingIoDays(title, card);
+    const clock = days.length === 1 && /\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b/i.exec(title);
+    const time = clock ? `${pad2((Number(clock[1]) % 12) + (/p/i.test(clock[3]) ? 12 : 0))}:${clock[2] || '00'}` : '';
+    const url = new URL(decode(tm[1]), base || 'https://localhost/').href;
+    const spots = /(\d+)\s+(?:spots?\b|remaining\b)/i.exec(card);
+    const soldOut = (spots && Number(spots[1]) === 0) || /\bsold out\b/i.test(card);
+    for (const date of days) {
+      if (date < today) continue;
+      const ev = { venue, title, date, time, url };
+      if (type && (!types || types.includes(type))) ev.type = type;
+      if (soldOut) ev.soldOut = true;
+      out.push(ev);
+    }
+  }
+  return out;
+}
+async function fetchCurlingIo(url, ua, label, opts) {
+  const { feed = {}, venue, types, defaultType, drop } = opts;
+  const origin = new URL(url).origin;
+  const out = [];
+  let cards = 0;
+  let read = 0;
+  let failed;
+  for (const path of feed.pages || ['/en/competitions', '/en/programs']) {
+    let html;
+    try { html = await fetchText(origin + path, ua); } catch (err) {
+      if (err.message !== 'HTTP 404') throw err;
+      failed = err;
+      continue;
+    }
+    read++;
+    cards += (html.match(/<article\b/g) || []).length;
+    out.push(...parseCurlingIo(html, { venue, base: origin, drop: drop || feed.drop, type: feed.type || defaultType, types }));
+  }
+  if (!read) throw failed;
+  console.log(`${label} (Curling I/O): ${out.length} rows from ${cards} cards`);
+  return out;
+}
+
+const KINDS = { dated: fetchDated, runs: fetchRuns, cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu, eventbooking: fetchEventBooking, curlingio: fetchCurlingIo };
 
 export const feedFailedVenues = new Set();
 export const feedQuietVenues = new Map();
