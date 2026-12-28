@@ -4721,6 +4721,38 @@
    "time": "21:00",
    "url": "https://hulas.com/event/neon/",
    "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Nurse John: Against Medical Advice Tour",
+   "date": "2026-12-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-tour-honolulu-hawaii-12-27-2026/event/0A0064A6ABF8C509",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-12-09T22:14:32.175Z"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Eric Bellinger",
+   "date": "2026-12-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/eric-bellinger-blue-note-hawaii-tickets/14176764",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T00:38:06.619Z",
+    "from": 34.28
+   }
   }
  ]
 }
