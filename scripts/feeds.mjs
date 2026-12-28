@@ -585,8 +585,8 @@ async function fetchPlot(url, ua, label, opts) {
 const CARD_MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 export function cardDates(text, today = new Date()) {
   const t = decode(text);
-  const iso = /\b(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2})|\b)/.exec(t);
-  if (iso) return [{ date: iso[1], time: iso[2] || cardClock(t.slice(iso.index + iso[0].length)) || cardClock(t) }];
+  const iso = /\b(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2})|\s+(\d{2}:\d{2})\s*[-–]\s*\d{2}:\d{2}(?!\s*[ap])|\b)/i.exec(t);
+  if (iso) return [{ date: iso[1], time: iso[2] || iso[3] || cardClock(t.slice(iso.index + iso[0].length)) || cardClock(t) }];
   let m = /(?<!\d\s{0,2})([A-Za-z]{3,9})\.?\s+(\d{1,2})(?![:\d])(?:\s*[-–]\s*(?:([A-Za-z]{3,9})\.?\s+)?(\d{1,2}))?(?:\s*,?\s*(\d{4}))?/.exec(t);
   let mon1, d1, mon2, d2, year;
   if (m && CARD_MONTHS[m[1].slice(0, 3).toLowerCase()]) { [mon1, d1, mon2, d2, year] = [m[1], m[2], m[3], m[4], m[5]]; }

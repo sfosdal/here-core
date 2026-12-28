@@ -750,3 +750,9 @@ test('mapTribeEvents: rename tidies a title and ownPage links the event page, bo
   const tidy = mapTribeEvents(rows, 'Hall', { rename: [[/ event 20\d\d & move out$/i, '']], ownPage: true });
   assert.deepEqual([tidy[0].title, tidy[0].url], ['Glass Float Expo', 'https://town.org/event/expo/']);
 });
+
+test('cards: an ISO day beside a 24-hour range keeps its start, an am/pm one is read as before', () => {
+  assert.deepEqual(cardDates('2026-12-29 19:00 - 21:00'), [{ date: '2026-12-29', time: '19:00' }]);
+  assert.deepEqual(cardDates('2026-12-29 07:00 - 09:00 PM'), [{ date: '2026-12-29', time: '19:00' }]);
+  assert.deepEqual(cardDates('2026-12-29'), [{ date: '2026-12-29', time: '' }]);
+});

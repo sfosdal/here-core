@@ -67,7 +67,8 @@
       color: '#86eaa3',
       url: 'https://beasley.wsu.edu/events/',
       icon: 'marks/venues/beasley.wsu.edu.png',
-      tm: { id: 'KovZ917AVAY', match: 'beasley', fallbackUrl: 'https://beasley.wsu.edu/events/', exclude: /parking/i },
+      feed: { kind: 'tribe', url: 'https://beasley.wsu.edu/wp-json/tribe/events/v1/events', ownPage: true, drop: /family weekend|garage sale registration/i },
+      tm: { id: 'KovZ917AVAY', match: 'beasley', fallbackUrl: 'https://beasley.wsu.edu/events/', exclude: /parking/i, secondary: true },
       alias: /beasley/i,
     },
     'Bohler Gymnasium': {
@@ -150,9 +151,19 @@
       tm: { id: 'ZFr9jZ6aa7', match: 'liberty theatre', fallbackUrl: 'https://www.ticketmaster.com/search?q=Liberty+Theatre+Lewiston' },
       alias: /liberty theat/i,
     },
+    'Trailside Taproom': {
+      geo: [46.7278, -117.17126],
+      type: 'community',
+      cssVar: '--v-trailside',
+      color: '#86b0ea',
+      url: 'https://www.paradisecreekbrewery.com/events/',
+      icon: 'marks/venues/paradisecreekbrewery.com.png',
+      feed: { kind: 'cards', url: 'https://www.paradisecreekbrewery.com/events/', item: /<div class="tgs_event">/, title: /()<h4 class="tgse_header">([^<]+)<\/h4>/, when: /tgse_timerange">(\d{4}-\d{2}-\d{2})<[\s\S]*?tgse_timerange">(\d{2}:\d{2} - \d{2}:\d{2})</, drop: /run club|byov|disc golf|board game|\bday$/i },
+      alias: /trailside taproom|paradise creek brewery/i,
+    },
   };
 
-  var DEFAULT_ON = ['Martin Stadium', 'Beasley Coliseum', 'Bohler Gymnasium', 'CUB Senior Ballroom', 'Kibbie Dome', 'ICCU Arena', 'Kenworthy Performing Arts Centre', 'Clearwater River Casino', 'Liberty Theatre'];
+  var DEFAULT_ON = ['Martin Stadium', 'Beasley Coliseum', 'Bohler Gymnasium', 'CUB Senior Ballroom', 'Kibbie Dome', 'ICCU Arena', 'Kenworthy Performing Arts Centre', 'Clearwater River Casino', 'Liberty Theatre', 'Trailside Taproom'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -170,11 +181,12 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'cougars'], ['team', 'cougarshoops'], ['team', 'vandals'], ['team', 'vandalshoops'], ['team', 'seahawks'], ['team', 'mariners'], ['team', 'kraken'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
+    ['venue', 'Trailside Taproom'],
   ];
 
   var WORDS = {
     teamCity: 'Seattle',
-    presetDefault: 'Every venue — Martin Stadium, Beasley, the Kibbie Dome, the Kenworthy and the Lewiston stages — every team and type',
+    presetDefault: 'Every venue — Martin Stadium, Beasley, the Kibbie Dome, the Kenworthy, the Trailside Taproom and the Lewiston stages — every team and type',
     presetNeighborhood: 'Pullman and the campus only',
     presetBig: 'Only the places that hold 2,000 or more — Martin Stadium, Beasley Coliseum, Bohler, the Kibbie Dome and ICCU Arena',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing Pullman and the campus only.', big: 'Showing the big venues only — the stadiums, the arenas and Bohler.' },
