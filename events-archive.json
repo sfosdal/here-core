@@ -8248,6 +8248,68 @@
     "checked": "2026-12-23T07:51:18.640Z",
     "from": 24.95
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Chris Higgins",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/chris-higgins",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Denver Nuggets v Indiana Pacers",
+   "date": "2026-12-27",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/denver-nuggets-v-indiana-pacers-denver-colorado-12-27-2026/event/1E00650BB75BB82D",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-28T00:19:51.282Z",
+    "from": 81.55
+   }
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-27",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "2nd Annual Lemmy Kilmister Celebration of Life",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "url": "https://holdmyticket.com/tickets/469002",
+   "type": "concert"
   }
  ]
 }
