@@ -7352,6 +7352,138 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea039753eca80001c88dc8",
    "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "Miami Dolphins v Los Angeles Chargers",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/miami-dolphins-v-los-angeles-chargers-miami-florida-12-27-2026/event/0D00646CE5781340",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:24:21.664Z",
+    "from": 55.35
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-27-2026/event/0D00651BD7EAAE58",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:24:41.892Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-27",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-27-2026/event/0D006437B481CD78",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:25:02.028Z",
+    "from": 96.76
+   }
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-27",
+   "time": "17:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. Charlotte Hornets",
+   "date": "2026-12-27",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-charlotte-hornets-miami-florida-12-27-2026/event/0D00650C8C26377D",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T23:25:23.232Z",
+    "from": 239.85
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-27-2026/event/0D00651BD7EFAE62",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T23:25:43.239Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Aire",
+   "title": "Humans Alike Sundays",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a70e3ed6c405f0001be3c2f",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Marcello Hernández",
+   "date": "2026-12-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/marcello-hernandez-hollywood-florida-12-27-2026/event/0D006541E1BE60DB",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-16T01:25:59.643Z",
+    "from": 394.8
+   }
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Sinful Sunday ft Trevor Oldroyd",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b12e5597e037600015b2ed9",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Sara Landry + ØTTA",
+   "date": "2026-12-27",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea21d01652850001c84cb3",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Groovers Only",
+   "date": "2026-12-27",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea03af8723ec00012e16cc",
+   "type": "concert"
   }
  ]
 }
