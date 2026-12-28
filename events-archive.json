@@ -11053,6 +11053,45 @@
     40.4656,
     -80.0656
    ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Year-End Classic",
+   "url": "https://curlingseattle.org/bonspiels?event=2027YrClassic",
+   "type": "sports",
+   "date": "2026-12-27",
+   "time": "",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Intro to Curling — Ferndale, MI",
+   "date": "2026-12-27",
+   "time": "09:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "expo",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling — Traverse City, MI",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-sun-12-27-4pm/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
   }
  ]
 }
