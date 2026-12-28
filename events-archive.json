@@ -2127,6 +2127,38 @@
    "time": "19:30",
    "url": "https://proartsmaui.org/event/a-very-kanekoa-christmas-dec-20/",
    "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-98/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148324",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Free Range Comedy",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/free-range-comedy-dec-27-2026/",
+   "type": "arts"
   }
  ]
 }
