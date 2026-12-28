@@ -4075,6 +4075,51 @@
     "checked": "2026-12-20T22:10:02.896Z",
     "from": 20
    }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby",
+   "date": "2026-12-27",
+   "time": "13:00",
+   "url": "https://www.fabulousfox.com/events/detail/great-gatsby",
+   "type": "arts"
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billiken Mens Basketball vs. Missouri Baptist University Spartans Basketball",
+   "date": "2026-12-27",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billiken-mens-basketball-vs-saint-louis-missouri-12-27-2026/event/0600653E3775F918",
+   "type": "sports"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "St. Louis Blues vs. New York Rangers",
+   "date": "2026-12-27",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/st-louis-blues-vs-new-york-saint-louis-missouri-12-27-2026/event/060064EECE591C18",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN+",
+     "BN+",
+     "STLNHL"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T23:29:04.744Z",
+    "from": 224.6
+   }
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-27",
+   "time": "18:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
   }
  ]
 }
