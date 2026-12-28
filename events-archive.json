@@ -6869,6 +6869,37 @@
    "time": "19:30",
    "url": "https://www.portland5.com/event/classical-top-ten-65th-annual-concert-christmas",
    "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280417-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Tri-City Americans",
+   "date": "2026-12-27",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-tricity-americans-portland-oregon-12-27-2026/event/0F0064FB992673AE",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-14T01:52:06.105Z",
+    "from": 34.95
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Darci Phenix",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279775-darci-phenix",
+   "type": "concert"
   }
  ]
 }
