@@ -8987,6 +8987,42 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/mothers-finest-atlanta-georgia-12-26-2026/event/0E00654DEEA2B333",
    "type": "concert"
+  },
+  {
+   "venue": "Mercedes-Benz Stadium",
+   "title": "Atlanta Falcons v Tampa Bay Buccaneers",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-falcons-v-tampa-bay-buccaneers-atlanta-georgia-12-27-2026/event/0E00647F8E396E9E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:26:08.148Z",
+    "from": 27.06
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Mother’s Finest",
+   "date": "2026-12-27",
+   "time": "19:30",
+   "url": "https://www.eddiesattic.com/event/mothers-finest-8/",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Mother’s Finest",
+   "date": "2026-12-27",
+   "time": "21:30",
+   "url": "https://www.eddiesattic.com/event/mothers-finest-9/",
+   "type": "concert"
   }
  ]
 }
