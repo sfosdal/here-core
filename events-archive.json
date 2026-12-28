@@ -27642,7 +27642,13 @@
    "date": "2026-12-27",
    "time": "16:00:00",
    "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-27-2026/event/0F006545E5A0C2E1",
-   "type": "arts"
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T23:31:23.645Z",
+    "from": 119.6
+   }
   },
   {
    "venue": "Neptune Theatre",
@@ -27651,11 +27657,11 @@
    "time": "16:00:00",
    "url": "https://www.ticketmaster.com/2pm-preshow-talkback-upgrade-seattle-washington-12-27-2026/event/0F0065469B476427",
    "tickets": {
-    "box": 163,
+    "box": 0,
     "resale": 0,
-    "checked": "2026-12-20T22:31:31.528Z",
-    "from": 50
-   }
+    "checked": "2026-12-27T23:31:28.347Z"
+   },
+   "soldOut": true
   },
   {
    "venue": "accesso ShoWare Center",
@@ -27675,7 +27681,7 @@
    "tickets": {
     "box": null,
     "resale": 0,
-    "checked": "2026-12-20T22:31:51.737Z",
+    "checked": "2026-12-27T23:31:48.497Z",
     "from": 64.7
    }
   },
@@ -27773,6 +27779,15 @@
    "time": "19:30:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
    "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-27",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
   },
   {
    "venue": "Chop Suey",
