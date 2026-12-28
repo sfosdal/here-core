@@ -9152,6 +9152,86 @@
    "time": "21:00",
    "url": "https://hulas.com/event/neon/",
    "type": "concert"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Queen Kapiʻolani Evening Tours",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://www.iolanipalace.org/event/queen-kapi%ca%bbolani-evening-tours-2/?event_date=2026-12-27",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-27/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "NFL Watch Parties",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/nfl-watch-parties-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Island Soul Band",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "url": "https://mulligansontheblue.com/event/island-soul-band-98/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-27-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Night Sky Program",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148324",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Free Range Comedy",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/free-range-comedy-dec-27-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Nurse John: Against Medical Advice Tour",
+   "date": "2026-12-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-tour-honolulu-hawaii-12-27-2026/event/0A0064A6ABF8C509",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Eric Bellinger",
+   "date": "2026-12-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/eric-bellinger-blue-note-hawaii-tickets/14176764",
+   "type": "concert"
   }
  ]
 }
