@@ -16251,7 +16251,8 @@
    "date": "2026-12-27",
    "time": "14:00:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
-   "type": "arts"
+   "type": "arts",
+   "soldOut": true
   },
   {
    "venue": "Seattle Center",
@@ -16334,6 +16335,15 @@
    "time": "19:30:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
    "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-27",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
   }
  ]
 }
