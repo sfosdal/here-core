@@ -70,7 +70,8 @@
       cssVar: '--v-meyer',
       color: '#86d5ea',
       url: 'https://meyertheatre.org/events/',
-      tm: { id: 'KovZ917Aam0', match: 'meyer theatre', fallbackUrl: 'https://meyertheatre.org/events/' },
+      feed: { kind: 'acfposts', url: 'https://meyertheatre.org/wp-json/v1/events/', gap: 10000, drop: /let me be frank season/i },
+      tm: { id: 'KovZ917Aam0', match: 'meyer theatre', fallbackUrl: 'https://meyertheatre.org/events/', secondary: true },
       alias: /meyer theat/i,
     },
     'EPIC Event Center': {
@@ -94,7 +95,8 @@
       color: '#9aea86',
       url: 'https://www.riversideballroom.com/',
       icon: 'marks/venues/riversideballroom.com.png',
-      tm: { id: 'KovZpZAal6tA', match: 'riverside ballroom', fallbackUrl: 'https://www.riversideballroom.com/' },
+      feed: { kind: 'cards', url: 'https://riversideballroom.com/events/', item: '<article id="post-', title: /()<h2>([^<]+)<\/h2>/, when: /date__time">\s*<div>([^<]+)<\/div>\s*<div>([^<]+)</ },
+      tm: { id: 'KovZpZAal6tA', match: 'riverside ballroom', fallbackUrl: 'https://www.riversideballroom.com/', secondary: true },
       alias: /riverside ballroom/i,
     },
     'Fox Cities P.A.C.': {
@@ -193,6 +195,9 @@
     prefsKnownFrom: PREFS_KNOWN_FROM,
     types: TYPES,
     movieVenue: MOVIE_VENUE,
+    feeds: [
+      { kind: 'tribe', label: 'Oshkosh Arena', url: 'https://www.oshkosharena.com/wp-json/tribe/events/v1/events', venue: 'Oshkosh Arena', ownPage: true, drop: /wisconsin (?:herd|aviators)|bsn winter/i },
+    ],
     groundsVenue: null,
     codeLength: CODE_LENGTH,
     registry: REGISTRY,

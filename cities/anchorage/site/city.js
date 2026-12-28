@@ -63,7 +63,7 @@
       color: '#86ea9a',
       url: 'https://alaskapac.org/events',
       icon: 'marks/venues/alaskapac.org.png',
-      tm: { id: 'KovZpZAJIekA', match: 'atwood', fallbackUrl: 'https://alaskapac.org/events', exclude: /parking|\btours?\b|season (tickets?|package)/i },
+      tm: { id: 'KovZpZAJIekA', match: 'atwood', fallbackUrl: 'https://alaskapac.org/events', exclude: /parking|\btours?\b|season (tickets?|package)/i, secondary: true },
       alias: /atwood (concert )?hall/i,
     },
     'Discovery Theatre': {
@@ -74,7 +74,7 @@
       color: '#86eacc',
       url: 'https://alaskapac.org/events',
       icon: 'marks/venues/alaskapac.org.png',
-      tm: { id: 'KovZ917AixV', match: 'discovery', fallbackUrl: 'https://alaskapac.org/events', exclude: /parking|\btours?\b|season (tickets?|package)/i },
+      tm: { id: 'KovZ917AixV', match: 'discovery', fallbackUrl: 'https://alaskapac.org/events', exclude: /parking|\btours?\b|season (tickets?|package)/i, secondary: true },
       alias: /discovery theat(er|re)/i,
     },
     'Sydney Laurence Theatre': {
@@ -85,7 +85,7 @@
       color: '#86d6ea',
       url: 'https://alaskapac.org/events',
       icon: 'marks/venues/alaskapac.org.png',
-      tm: { id: 'Z7r9jZadYM', match: 'sydney laurence', fallbackUrl: 'https://alaskapac.org/events', exclude: /parking|\btours?\b|season (tickets?|package)/i },
+      tm: { id: 'Z7r9jZadYM', match: 'sydney laurence', fallbackUrl: 'https://alaskapac.org/events', exclude: /parking|\btours?\b|season (tickets?|package)/i, secondary: true },
       alias: /sydney laurence/i,
     },
     'Avis Alaska Sports Complex': {
@@ -143,6 +143,15 @@
       feed: { kind: 'icsfile', url: 'https://alaskabaseballleague.org/composite?print=ical', rooms: /mulcahy/i, type: 'sports', rename: [[/^\(Baseball\)\s*/, ''], [/\s*\(\d+-\d+\)\s*$/, '']] },
       alias: /mulcahy/i,
     },
+    "Cyrano's Theatre": {
+      geo: [61.20944, -149.80975],
+      type: 'arts',
+      cssVar: '--v-cyranos',
+      color: '#b8a4f0',
+      url: 'https://centertix.com/events',
+      icon: 'marks/venues/cyranos.org.png',
+      alias: /cyrano/i,
+    },
     'Alaska State Fair Grandstand': {
       geo: [61.58016, -149.13054],
       capacity: 6000,
@@ -181,11 +190,12 @@
   };
 
   var FEEDS = [
+    { kind: 'linked', label: 'CenterTix', url: 'https://centertix.com/events', match: /centertix\.com\/events\/(?!genres|presenters|venues)[a-z0-9-]+$/, max: 80, loose: true, links: /"event_url": "([^"]+)"(?:(?!"event_url")[\s\S])*?"venue_title": "(?:Atwood|Discovery|Sydney Laurence|Cyrano)/g, at: /atwood concert|discovery theat|sydney laurence|cyrano/i, type: 'arts' },
     { kind: 'icsfile', label: 'UAA Seawolves', url: 'https://goseawolves.com/calendar.ashx/calendar.ics', rooms: /alaska airlines center/i, type: 'sports',
       rename: [[/^\[[A-Z]\]\s*/, ''], [/^University of Alaska Anchorage /, 'UAA ']] },
   ];
 
-  var DEFAULT_ON = ['Sullivan Arena', 'Alaska Airlines Center', 'Egan Center', "Dena'ina Center", 'Atwood Concert Hall', 'Discovery Theatre', 'Sydney Laurence Theatre', 'Avis Alaska Sports Complex', "Koot's", 'Bear Tooth Theatrepub', '49th State Brewing', 'Mulcahy Stadium', 'Alaska State Fair Grandstand', 'Borealis Theatre', 'Menard Center'];
+  var DEFAULT_ON = ['Sullivan Arena', 'Alaska Airlines Center', 'Egan Center', "Dena'ina Center", 'Atwood Concert Hall', 'Discovery Theatre', 'Sydney Laurence Theatre', "Cyrano's Theatre", 'Avis Alaska Sports Complex', "Koot's", 'Bear Tooth Theatrepub', '49th State Brewing', 'Mulcahy Stadium', 'Alaska State Fair Grandstand', 'Borealis Theatre', 'Menard Center'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -203,13 +213,13 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'wolverines'], ['team', 'seawolves'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
-    ['venue', 'Bear Tooth Theatrepub'], ['venue', '49th State Brewing'], ['venue', 'Mulcahy Stadium'],
+    ['venue', 'Bear Tooth Theatrepub'], ['venue', '49th State Brewing'], ['venue', 'Mulcahy Stadium'], ['venue', "Cyrano's Theatre"],
   ];
 
   var WORDS = {
     teamCity: 'Anchorage',
-    presetDefault: 'Every venue — the Sullivan, the Alaska Airlines Center, the convention halls, the Performing Arts Center, the Valley — every team and type',
-    presetNeighborhood: 'Anchorage proper only — the arenas, the halls, the PAC, the campus rink, the ballpark, Koot\'s, Bear Tooth and 49th State',
+    presetDefault: 'Every venue — the Sullivan, the Alaska Airlines Center, the convention halls, the Performing Arts Center, Cyrano\'s, the Valley — every team and type',
+    presetNeighborhood: 'Anchorage proper only — the arenas, the halls, the PAC, Cyrano\'s, the campus rink, the ballpark, Koot\'s, Bear Tooth and 49th State',
     presetBig: 'Only the places that hold 2,000 or more — the arenas, the convention halls, the Atwood and the fair stages',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing Anchorage proper only.', big: 'Showing the big venues only — the arenas, the convention halls, the Atwood and the fair stages.' },
   };

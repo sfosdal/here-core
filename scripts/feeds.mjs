@@ -24,8 +24,14 @@ export function tribeType(categories, allowed) {
   return null;
 }
 
+export function showClock(text, date) {
+  const t = decode(String(text || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+  const day = new Intl.DateTimeFormat('en-US', { weekday: 'long', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`));
+  const own = new RegExp(`\\b${day}\\b(?:(?!\\b(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day\\b).){0,160}?\\bshow:?\\s*(\\d{1,2}(?::\\d{2})?\\s*[ap]\\.?m)`, 'i').exec(t);
+  return cardClock((own || /\bshow:?\s*(\d{1,2}(?::\d{2})?\s*[ap]\.?m)/i.exec(t) || [])[1] || '');
+}
 export function mapTribeEvents(rows, venueLabel, opts = {}) {
-  const { drop, maxRepeat = 8, types, defaultType, rooms, label = venueLabel || 'feed', rename = [], ownPage } = opts;
+  const { drop, maxRepeat = 8, types, defaultType, rooms, label = venueLabel || 'feed', rename = [], ownPage, showtimes } = opts;
   const allowed = types ? new Set(types) : null;
   const rowVenue = (e) => { const v = Array.isArray(e.venue) ? e.venue[0] : e.venue; return decode(v?.venue || v?.name || ''); };
   const list = (Array.isArray(rows) ? rows : rows?.events || []).filter((e) => e && e.title && e.start_date && e.status !== 'draft' && !e.hide_from_listings)
@@ -40,9 +46,14 @@ export function mapTribeEvents(rows, venueLabel, opts = {}) {
     if (dates.get(title).size > maxRepeat) { daily++; continue; }
     const [date, clock] = e.start_date.split(' ');
     const shown = rename.reduce((t, [from, to]) => t.replace(from, to), title).trim();
-    const ev = { venue: venueLabel || rowVenue(e), title: shown, date, time: e.all_day || !clock ? '' : clock.slice(0, 5), url: (ownPage && e.url) || e.website || e.url || '' };
+    const ev = { venue: venueLabel || rowVenue(e), title: shown, date, time: (showtimes && showClock(e.description, date)) || (e.all_day || !clock ? '' : clock.slice(0, 5)), url: (ownPage && e.url) || e.website || e.url || '' };
     const type = tribeType(e.categories, allowed) || defaultType;
     if (type) ev.type = type;
+    if (showtimes && e.all_day) {
+      const last = String(e.end_date || '').slice(0, 10);
+      for (let d = date, n = 0; n < 7 && (n === 0 || d <= last); d = addDays(d, 1), n++) out.push({ ...ev, date: d, time: showClock(e.description, d) });
+      continue;
+    }
     out.push(ev);
   }
   if (daily) console.log(`${label}: ${daily} daily rows (hours, exhibitions) left out`);
@@ -68,7 +79,7 @@ async function fetchTribe(url, ua, label, opts) {
     all.push(...(data.events || []));
     if (page >= (data.total_pages || 1)) break;
   }
-  const evs = mapTribeEvents(all, opts.venue, { ...opts, label, rename: opts.feed?.rename, ownPage: opts.feed?.ownPage });
+  const evs = mapTribeEvents(all, opts.venue, { ...opts, label, rename: opts.feed?.rename, ownPage: opts.feed?.ownPage, showtimes: opts.feed?.showtimes });
   console.log(`${label} (Events Calendar): ${evs.length} events from ${all.length} rows`);
   return evs;
 }
@@ -220,11 +231,11 @@ async function fetchTusboletos(url, ua, label, opts) {
   return out;
 }
 
-export function parseJsonLdEvents(html, { venue, at, types, weekly, utcTo } = {}) {
+export function parseJsonLdEvents(html, { venue, at, types, weekly, utcTo, loose } = {}) {
   const allowed = types ? new Set(types) : null;
   const out = [];
   for (const m of String(html || '').matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
-    let j; try { j = JSON.parse(m[1]); } catch { continue; }
+    let j; try { j = JSON.parse(loose ? m[1].replace(/"description"\s*:\s*`[^`]*`\s*,/g, '').replace(/\s+/g, ' ').replace(/,\s*([}\]])/g, '$1') : m[1]); } catch { continue; }
     const items = Array.isArray(j) ? j : j && j['@graph'] ? j['@graph'] : [j];
     for (const o of items) {
       if (!o || !/Event|Festival/.test(String(o['@type']))) continue;
@@ -455,10 +466,10 @@ async function fetchIcsFile(url, ua, label, opts) {
   return evs;
 }
 
-export function eventLinks(html, match, base) {
+export function eventLinks(html, match, base, links = /href=["']([^"']+)["']/g) {
   const out = [];
   const seen = new Set();
-  for (const m of String(html || '').matchAll(/href=["']([^"']+)["']/g)) {
+  for (const m of String(html || '').matchAll(links)) {
     let href = decode(m[1]);
     try { href = new URL(href, base).href; } catch { continue; }
     href = href.replace(/[?#].*$/, '');
@@ -471,14 +482,14 @@ async function fetchLinked(url, ua, label, opts) {
   const { feed = {}, venue, types, defaultType, drop } = opts;
   const match = feed.match;
   if (!match || match.test('https://www.eventbrite.com/e/x')) throw new Error(`${label}: a linked feed needs its own match, never Eventbrite`);
-  const links = eventLinks(await fetchText(url, ua), match, url).slice(0, feed.max || 40);
+  const links = eventLinks(await fetchText(url, ua), match, url, feed.links).slice(0, feed.max || 40);
   const out = [];
   let pages = 0;
   for (const link of links) {
     try {
       if (pages) await new Promise((r) => setTimeout(r, 400));
       const page = await fetchText(link, ua);
-      const evs = feed.dates ? pageDays(page, { title: feed.title, dates: feed.dates, venue, url: link }) : parseJsonLdEvents(page, { venue, at: feed.at, types, weekly: feed.weekly });
+      const evs = feed.dates ? pageDays(page, { title: feed.title, dates: feed.dates, venue, url: link }) : parseJsonLdEvents(page, { venue, at: feed.at, types, weekly: feed.weekly, loose: feed.loose });
       pages++;
       for (const ev of evs) {
         if (drop && drop.test(ev.title)) continue;
@@ -660,7 +671,7 @@ function sectionClock(html, { link, clock }, card) {
   const text = decode(html.slice(at, next < 0 ? html.length : at + 4 + next).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
   return cardClock(clock.exec(text)?.[1] || '');
 }
-export function parseCards(html, { item, title, when, place, venue, drop, type, types, base = '', time: defaultTime = '', venues, more, days } = {}) {
+export function parseCards(html, { item, title, when, place, venue, drop, type, types, base = '', time: defaultTime = '', venues, more, days, clocks } = {}) {
   const out = [];
   for (const card of String(html || '').split(item).slice(1)) {
     const tm = title.exec(card); const wm = when.exec(card);
@@ -676,7 +687,8 @@ export function parseCards(html, { item, title, when, place, venue, drop, type, 
       const time = clock || (more && sectionClock(html, more, card)) || defaultTime;
       const ev = { venue: room, title: name, date, time, url: href };
       if (type && (!types || types.includes(type))) ev.type = type;
-      out.push(ev);
+      const shows = clocks ? [...new Set([...card.matchAll(clocks)].map((m) => cardClock(m[1])).filter(Boolean))].sort() : [];
+      out.push(...(shows.length > 1 ? shows.map((t) => ({ ...ev, time: t })) : [ev]));
     }
   }
   return out;
@@ -685,7 +697,7 @@ async function fetchCards(url, ua, label, opts) {
   const { feed = {}, venue, types, defaultType, drop } = opts;
   const html = feed.chrome ? (await chromeFetch([url], label)).get(url) || '' : await fetchText(url, ua);
   const from = feed.upcoming ? new Date(Date.now() - 43200e3).toISOString().slice(0, 10) : '';
-  const evs = parseCards(html, { item: feed.item, title: feed.title, when: feed.when, place: feed.place, venue, drop: drop || feed.drop, type: feed.type || defaultType, types, base: url, time: feed.time, more: feed.more, days: feed.days, venues: opts.venues || feed.venues || opts.rooms || feed.rooms }).filter((e) => e.date >= from);
+  const evs = parseCards(html, { item: feed.item, title: feed.title, when: feed.when, place: feed.place, venue, drop: drop || feed.drop, type: feed.type || defaultType, types, base: url, time: feed.time, more: feed.more, days: feed.days, clocks: feed.clocks, venues: opts.venues || feed.venues || opts.rooms || feed.rooms }).filter((e) => e.date >= from).map((e) => ({ ...e, title: (feed.rename || []).reduce((t, [a, b]) => t.replace(a, b), e.title).trim() }));
   console.log(`${label} (cards): ${evs.length} events from ${Math.max(0, String(html).split(feed.item).length - 1)} cards`);
   return evs;
 }
@@ -1437,7 +1449,28 @@ async function fetchCurlingIo(url, ua, label, opts) {
   return out;
 }
 
-const KINDS = { dated: fetchDated, runs: fetchRuns, cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu, eventbooking: fetchEventBooking, curlingio: fetchCurlingIo };
+export function mapAcfPosts(posts, { venue, drop, type } = {}) {
+  return (posts || []).flatMap((p) => {
+    const title = decode(p.post_title || '').replace(/\s+\d{1,2}(?::\d{2})? p\.m\. show$/i, '');
+    const date = String(p.EVENT_DATE || '').replace(/\//g, '-');
+    if (!title || !/^\d{4}-\d{2}-\d{2}$/.test(date) || (drop && drop.test(title))) return [];
+    return [{ venue, title, date, time: cardClock(p.acf?.start_time || ''), url: p.link || '', ...(type ? { type } : {}) }];
+  });
+}
+async function fetchAcfPosts(url, ua, label, opts) {
+  const posts = [];
+  for (let page = 1, last = 1; page <= last && page <= 8; page++) {
+    if (page > 1) await new Promise((r) => setTimeout(r, opts.feed?.gap || 1000));
+    const data = JSON.parse(await fetchText(`${url}?pg=${page}`, ua));
+    last = Number(data.max_num_pages) || 1;
+    posts.push(...(data.posts || []));
+  }
+  const evs = mapAcfPosts(posts, { venue: opts.venue, drop: opts.drop, type: opts.defaultType });
+  console.log(`${label} (event posts): ${evs.length} events from ${posts.length} posts`);
+  return evs;
+}
+
+const KINDS = { acfposts: fetchAcfPosts, dated: fetchDated, runs: fetchRuns, cbaprograma: fetchCbaPrograma, wixcards: fetchWixCards, prticket: fetchPrTicket, tixby: fetchTixby, carbonhouse: fetchCarbonhouse, tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu, eventbooking: fetchEventBooking, curlingio: fetchCurlingIo };
 
 export const feedFailedVenues = new Set();
 export const feedQuietVenues = new Map();

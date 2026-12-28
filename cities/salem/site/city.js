@@ -55,7 +55,8 @@
       cssVar: '--v-elsinore',
       color: '#ea8686',
       url: 'https://www.elsinoretheatre.com/',
-      tm: { id: 'ZFr9jZkddk,KovZpa6cne', match: 'elsinore', fallbackUrl: 'https://www.elsinoretheatre.com/', exclude: TM_EXCLUDE },
+      feed: { kind: 'cards', url: 'https://www.elsinoretheatre.com/', item: 'jet-listing-grid__item ', title: /<a href="(https:\/\/elsinoretheatre\.com\/events\/[^"]+)"[^>]*>([^<]+)</, when: /__content"\s*>\s*([A-Z][a-z]{2}\.\s+[A-Z][a-z]{2,4}\.?\s+\d{1,2}, 20\d\d)[\s\S]*?__content"\s*>\s*(\d{1,2}:\d\d\s*[AP]M)/, drop: /seat campaign|gift card/i },
+      tm: { id: 'ZFr9jZkddk,KovZpa6cne', match: 'elsinore', fallbackUrl: 'https://www.elsinoretheatre.com/', exclude: TM_EXCLUDE, secondary: true },
       alias: /elsinore/i,
     },
     'Rose Auditorium': {

@@ -100,7 +100,8 @@
       color: '#a2ea86',
       url: 'https://foxtheaterspokane.org/events/',
       icon: 'marks/venues/foxtheaterspokane.org.png',
-      tm: { id: 'KovZ917A53V', match: 'fox', fallbackUrl: 'https://foxtheaterspokane.org/events/' },
+      feed: { kind: 'tribe', ua: 'here.events calendar build (+https://here.events)', url: 'https://foxtheaterspokane.org/wp-json/tribe/events/v1/events', venues: /^the fox/i, ownPage: true, showtimes: true },
+      tm: { id: 'KovZ917A53V', match: 'fox', fallbackUrl: 'https://foxtheaterspokane.org/events/', secondary: true },
       alias: /woldson|fox theat/i,
     },
     'Bing Crosby Theater': {
@@ -157,7 +158,8 @@
       color: '#8694ea',
       url: 'https://www.northernquest.com/entertainment/',
       icon: 'marks/venues/northernquest.com.png',
-      tm: { ids: ['KovZpZAIv7JA', 'KovZ917AiIF'], match: 'northern quest', fallbackUrl: 'https://www.northernquest.com/entertainment/' },
+      feed: { kind: 'cards', url: 'https://www.northernquest.com/entertainment/', item: '<div class="card">', title: /class="card__media[^"]*" href="([^"]+)"[\s\S]*?card__title">([^<]+)</, when: /card__meta">([^<]+)</, clocks: />\s*(\d{1,2}(?::\d\d)?\s*[ap]m) Tickets/gi },
+      tm: { ids: ['KovZpZAIv7JA', 'KovZ917AiIF'], match: 'northern quest', fallbackUrl: 'https://www.northernquest.com/entertainment/', secondary: true },
       alias: /northern quest|becu live/i,
     },
     'Spokane Tribe Casino': {

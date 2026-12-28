@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs, ebDate, dayRange, parseEventBooking, titleRange, parseCurlingIo, textDays, pageDays } from './feeds.mjs';
+import { runDates, parseRuns, datedDays, parseCards as cardsWithMore, parseCbaPrograma, wixCardDates, parseWixCards, parsePrTicket, parseTixbyEvents, parseCarbonhouseList, mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS, cffiArgs, ebDate, dayRange, parseEventBooking, titleRange, parseCurlingIo, textDays, showClock, mapAcfPosts, pageDays } from './feeds.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
@@ -766,4 +766,36 @@ test('jsonld: a UTC start moves to the city clock only when the feed asks', () =
   assert.equal(parseJsonLdEvents(html, { venue: 'V', utcTo: 'America/Los_Angeles' })[0].date, '2027-01-23');
   assert.equal(parseJsonLdEvents(html, { venue: 'V', utcTo: 'America/Los_Angeles' })[0].time, '20:00');
   assert.equal(parseJsonLdEvents(html, { venue: 'V' })[0].date, '2027-01-24');
+});
+
+test('jsonld: a page whose event data has a backtick description and raw line breaks is read only when the feed asks', () => {
+  const html = '<script type="application/ld+json">{"@type":"Event","name":"La boheme",\n"description": `He said "go"`,\n"startDate":"2027-04-22T19:30-08:00","eventStatus":"https://schema.org/EventScheduled\n","location":{"name":"Sydney Laurence Theatre"},"offers":{"price":"91.00", }}</script>';
+  assert.deepEqual(parseJsonLdEvents(html, { loose: true }).map((e) => [e.venue, e.title, e.date, e.time]), [['Sydney Laurence Theatre', 'La boheme', '2027-04-22', '19:30']]);
+  assert.deepEqual(parseJsonLdEvents(html), []);
+});
+
+test('eventLinks: links kept in a data block are found by the feed\'s own pattern', () => {
+  const html = '{"event_url": "https://x.com/events/a", "venues":[{"venue_title": "Atwood"}]} {"event_url": "https://x.com/events/b", "venues":[{"venue_title": "Elsewhere"}]}';
+  assert.deepEqual(eventLinks(html, /x\.com\/events\//, 'https://x.com/', /"event_url": "([^"]+)"(?:(?!"event_url")[\s\S])*?"venue_title": "Atwood/g), ['https://x.com/events/a']);
+});
+
+test('tribe showtimes: an all-day run becomes one row a day, each with that weekday\'s own show time', () => {
+  const text = '<p>SATURDAY DOORS 6PM | PRECONCERT TALK 6:30PM | SHOW 7:30PM</p><p>SUNDAY DOORS 1:30PM | SHOW 3PM</p><p>SATURDAY TICKETS SUNDAY TICKETS</p>';
+  assert.equal(showClock('DOORS 6PM | SHOW 7PM', '2027-05-14'), '19:00');
+  const row = { title: 'The Sea', start_date: '2027-02-06 00:00:00', end_date: '2027-02-07 23:59:59', all_day: true, description: text, url: 'https://x.com/e' };
+  assert.deepEqual(mapTribeEvents([row], 'Fox', { showtimes: true }).map((e) => [e.date, e.time]), [['2027-02-06', '19:30'], ['2027-02-07', '15:00']]);
+  assert.deepEqual(mapTribeEvents([row], 'Fox').map((e) => [e.date, e.time]), [['2027-02-06', '']]);
+  const typo = { ...row, start_date: '2027-06-04 07:00:00', end_date: '2027-06-04 09:00:00', all_day: false, description: 'DOORS 6PM | SHOW 7PM' };
+  assert.deepEqual(mapTribeEvents([typo], 'Fox', { showtimes: true }).map((e) => [e.date, e.time]), [['2027-06-04', '19:00']]);
+});
+
+test('acfposts: date, clock and page from an event post, the clock taken out of the title', () => {
+  assert.deepEqual(mapAcfPosts([{ post_title: 'Michael Blaustein - Bad Bad Boy Tour 9:30 p.m. show', EVENT_DATE: '2027/01/29', link: 'https://x.com/e', acf: { start_time: '9:30 PM' } }], { venue: 'Meyer Theatre' }), [{ venue: 'Meyer Theatre', title: 'Michael Blaustein - Bad Bad Boy Tour', date: '2027-01-29', time: '21:30', url: 'https://x.com/e' }]);
+});
+
+test('cards clocks: a card with two ticket buttons becomes two shows, one button stays one', () => {
+  const card = (b) => `<div class="card"><a href="/e">x</a><h3>Jimmy Carr</h3><p>Nov 7, 2027 / 7pm</p>${b}</div>`;
+  const opts = { item: '<div class="card">', title: /href="([^"]+)"[\s\S]*?<h3>([^<]+)</, when: /<p>([^<]+)</, clocks: />\s*(\d{1,2}(?::\d\d)?\s*[ap]m) Tickets/gi, venue: 'V' };
+  assert.deepEqual(parseCards(card('<a>7pm Tickets</a><a>9:30pm Tickets</a>'), opts).map((e) => e.time), ['19:00', '21:30']);
+  assert.deepEqual(parseCards(card('<a>Tickets</a>'), opts).map((e) => e.time), ['19:00']);
 });

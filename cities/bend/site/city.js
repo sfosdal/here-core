@@ -137,7 +137,7 @@
       color: '#86eac8',
       url: 'https://belfryevents.com/events/',
       icon: 'marks/venues/belfryevents.com.png',
-      feed: { kind: 'tribe', url: 'https://www.belfryevents.com/wp-json/tribe/events/v1/events', drop: /rental|private event|volunteer/i },
+      feed: { kind: 'tribe', ua: 'here.events calendar build (+https://here.events)', url: 'https://www.belfryevents.com/wp-json/tribe/events/v1/events', drop: /rental|private event|volunteer/i },
       alias: /\bbelfry\b/i,
     },
   };

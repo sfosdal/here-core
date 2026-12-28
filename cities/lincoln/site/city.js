@@ -94,6 +94,16 @@
       tm: { id: 'KovZpZA1Iv7A', match: 'royal grove', fallbackUrl: 'https://www.theroyalgrove.com/', exclude: /parking/i },
       alias: /royal grove/i,
     },
+    'Zoo Bar': {
+      geo: [40.81438, -96.70082],
+      type: 'concert',
+      cssVar: '--v-zoobar',
+      color: '#ea86cf',
+      url: 'https://zoobar.com/',
+      icon: 'marks/venues/zoobar.com.png',
+      feed: { kind: 'cards', ua: 'here.events calendar build (+https://here.events)', url: 'https://zoobar.com/', item: '<li class="simcal-event ', title: /()simcal-event-title" itemprop="name">([^<]+)</, when: /itemprop="startDate" content="(\d{4}-\d\d-\d\dT\d\d:\d\d)/, drop: /^closed\b|private (?:party|event)/i, rename: [[/\s*[-–]?\s*\(?(?:\$\d+(?:\/\$\d+)?|no cover(?: charge)?)\)?\s*$/i, '']] },
+      alias: /zoo bar/i,
+    },
     'The Ice Box': {
       geo: [40.8165, -96.7074],
       capacity: 4500,
@@ -106,7 +116,7 @@
     },
   };
 
-  var DEFAULT_ON = ['Memorial Stadium', 'Pinnacle Bank Arena', 'Bob Devaney Sports Center', 'Lied Center for Performing Arts', 'Bourbon Theatre', 'Royal Grove', 'The Ice Box'];
+  var DEFAULT_ON = ['Memorial Stadium', 'Pinnacle Bank Arena', 'Bob Devaney Sports Center', 'Lied Center for Performing Arts', 'Bourbon Theatre', 'Royal Grove', 'The Ice Box', 'Zoo Bar'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null;
 
@@ -124,11 +134,12 @@
     ['badge', 'concert'], ['badge', 'sports'], ['badge', 'arts'], ['badge', 'community'],
     ['team', 'huskers'], ['team', 'huskersbasketball'], ['team', 'huskersvolleyball'], ['team', 'stars'],
     ['cap', 'stadium'], ['cap', 'arena'], ['cap', 'hall'], ['cap', 'room'],
+    ['venue', 'Zoo Bar'],
   ];
 
   var WORDS = {
     teamCity: 'Lincoln',
-    presetDefault: 'Every venue — Memorial Stadium, Pinnacle Bank Arena, the Devaney Center, the Lied Center, the Haymarket clubs and the Ice Box — every team and type',
+    presetDefault: 'Every venue — Memorial Stadium, Pinnacle Bank Arena, the Devaney Center, the Lied Center, the Haymarket clubs, the Zoo Bar and the Ice Box — every team and type',
     presetNeighborhood: 'Lincoln proper only',
     presetBig: 'Only the places that hold 2,000 or more — Memorial Stadium, the arena, the Devaney Center, the Lied Center and the Ice Box',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing Lincoln proper only.', big: 'Showing the big venues only — Memorial Stadium, the arena, the Devaney Center, the Lied Center and the Ice Box.' },
@@ -142,7 +153,7 @@
     tz: 'America/Chicago', tzName: 'Central',
     state: "Nebraska", stateOutline: 'M6.6 16.6L6.6 16.2L6.6 15.8L6.6 15.4L6.6 15.1L6.6 14.7L6.6 14.3L6.6 13.9L6.6 13.5L6.0 13.5L5.5 13.5L4.9 13.5L4.3 13.5L3.7 13.5L3.2 13.5L2.6 13.5L2.0 13.5L2.0 12.8L2.0 12.0L2.0 11.2L2.0 10.5L2.0 9.7L2.0 8.9L2.0 8.2L2.0 7.4L2.8 7.4L3.6 7.4L4.4 7.4L5.2 7.4L6.0 7.4L6.8 7.4L7.6 7.4L8.4 7.4L9.2 7.4L10.0 7.4L10.8 7.4L11.6 7.4L12.4 7.4L13.2 7.4L14.0 7.4L14.9 7.4L15.6 7.9L16.0 8.0L16.2 7.9L16.6 7.8L17.2 7.8L17.6 7.8L17.8 8.0L18.1 8.1L18.6 8.3L18.9 8.5L19.0 8.7L19.2 8.9L19.4 8.9L19.5 8.9L19.6 9.2L19.7 9.7L19.8 10.1L20.0 10.4L20.1 10.6L20.1 10.7L20.2 10.9L20.3 11.0L20.3 11.3L20.3 11.7L20.4 11.9L20.5 11.9L20.5 11.9L20.5 12.0L20.5 12.1L20.6 12.1L20.6 12.2L20.6 12.4L20.6 12.5L20.7 12.6L20.8 12.7L20.7 12.8L20.7 12.9L20.8 13.0L20.8 13.3L20.9 13.9L20.9 14.2L20.8 14.3L20.9 14.5L21.0 14.8L21.1 14.9L21.2 15.2L21.3 15.5L21.4 15.7L21.6 15.8L21.7 16.0L21.8 16.3L22.0 16.6L22.0 16.6L21.6 16.6L21.1 16.6L20.6 16.6L20.1 16.6L19.7 16.6L19.2 16.6L18.7 16.6L18.2 16.6L17.7 16.6L17.2 16.6L16.8 16.6L16.3 16.6L15.8 16.6L15.3 16.6L14.8 16.6L14.3 16.6L13.9 16.6L13.4 16.6L12.9 16.6L12.4 16.6L11.9 16.6L11.4 16.6L11.0 16.6L10.5 16.6L10.0 16.6L9.5 16.6L9.0 16.6L8.5 16.6L8.1 16.6L7.6 16.6L7.1 16.6L6.6 16.6Z',
     ics: { name: 'Lincoln Events', short: 'Lincoln Events', teams: 'Lincoln home teams — every season', prodid: '-//here.events//lincoln-events//EN', uidDomain: 'fosdal.net',
-      desc: 'Upcoming events in Lincoln\, NE — Memorial Stadium\, Pinnacle Bank Arena\, the Devaney Center\, the Lied Center\, the Haymarket clubs and the Ice Box' },
+      desc: 'Upcoming events in Lincoln\, NE — Memorial Stadium\, Pinnacle Bank Arena\, the Devaney Center\, the Lied Center\, the Haymarket clubs, the Zoo Bar and the Ice Box' },
     teams: TEAMS,
     map: {
       kind: 'urban',
