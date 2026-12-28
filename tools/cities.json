@@ -20,6 +20,9 @@
   "chicago": {
     "live": true
   },
+  "curling": {
+    "live": false
+  },
   "denver": {
     "live": true
   },

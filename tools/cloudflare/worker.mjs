@@ -17,6 +17,8 @@ export default {
         return withShared(res);
       }
     }
+    const own = await env.ASSETS.fetch(new Request(new URL('/404.html', url)));
+    if (own.status === 200) return withShared(new Response(own.body, { status: 404, headers: own.headers }));
     return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*' } });
   },
 };

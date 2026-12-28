@@ -50,6 +50,10 @@ export const wranglerConfig = (name, { live = false, host = '' } = {}) => ({
   assets: { directory: 'site', html_handling: 'none', binding: 'ASSETS', not_found_handling: 'none' },
 });
 
+export const mapDeploy = () => JSON.parse(readFileSync(path.join(CORE, 'map', 'deploy.json'), 'utf8'));
+
+export const mapConfig = (map = mapDeploy()) => ({ ...wranglerConfig('map', map), name: map.worker });
+
 export function keyOf(files) {
   return files.map((f) => /^([0-9a-f]{32})\.txt$/.exec(f)?.[1]).find(Boolean) || null;
 }
@@ -67,11 +71,13 @@ function main([cmd, arg]) {
     console.log(`cities=${JSON.stringify(chosen)}`);
   } else if (cmd === 'wrangler') {
     console.log(JSON.stringify(wranglerConfig(arg, { live: !!list()[arg]?.live, host: city(arg).host }), null, 2));
+  } else if (cmd === 'wrangler-map') {
+    console.log(JSON.stringify(mapConfig(), null, 2));
   } else if (cmd === 'indexnow') {
     const n = indexNow(arg);
     if (n) console.log(`host=${n.host}\nkey=${n.key}`);
   } else {
-    console.error('usage: node tools/cities.mjs pick | wrangler <city> | indexnow <city>');
+    console.error('usage: node tools/cities.mjs pick | wrangler <city> | wrangler-map | indexnow <city>');
     process.exit(2);
   }
 }

@@ -26,7 +26,7 @@ async function cached(name, fetcher) {
 const W = 1000;
 let proj, ground;
 const toLabel = px => (l) => ({ name: l.name, kind: l.kind || 'town', anchor: l.anchor || 'start', dy: l.dy, xy: px([l.lon, l.lat]).map(v => +fmt(v)) });
-const SISTER_DIR = path.join(process.env.HOME || '', 'Desktop/projects/here-events/repo/.cache');
+const SISTER_DIR = path.join(process.env.HOME || '', 'repos/here-core/map/.cache');
 const naturalEarth = (NAME) => cached(NAME + '.geojson', async () => {
   try { return JSON.parse(await readFile(path.join(SISTER_DIR, NAME + '.geojson'), 'utf8')); } catch { }
   const r = await fetch('https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/' + NAME + '.geojson', { headers: { 'User-Agent': UA } });

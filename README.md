@@ -10,6 +10,12 @@ hues in its styles.
 Until 2026-11-05 lqa-events was both a city and the source of every shared
 file. Now this repo is the source, and lqa-events is a city like the others.
 
+## The map and curling.events
+
+`map/` is the here.events front page, the US map and the changelog; see
+`map/README.md`. `cities/curling` is curling.events, built like a city by
+`cities.yml`.
+
 ## Twin Peaks, the test city
 
 `site/city.js` is **Twin Peaks**, a made-up town (Steve, 2026-11-05). It has

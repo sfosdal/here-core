@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { pick, noonHourUtc, wranglerConfig, keyOf, city, list } from './cities.mjs';
+import { pick, noonHourUtc, wranglerConfig, mapConfig, keyOf, city, list } from './cities.mjs';
 
 const winter = new Date(Date.UTC(2026, 11, 21));
 const summer = new Date(Date.UTC(2026, 6, 1));
@@ -35,6 +35,13 @@ test('wrangler config per city', () => {
   assert.equal(live.workers_dev, true);
 });
 
+test('the map has its own Worker, on the bare domain once live', () => {
+  const off = mapConfig({ worker: 'here-events-map', host: 'here.events', live: false });
+  assert.equal(off.name, 'here-events-map');
+  assert.equal(off.routes, undefined);
+  assert.deepEqual(mapConfig({ worker: 'here-events-map', host: 'here.events', live: true }).routes, [{ pattern: 'here.events', custom_domain: true }]);
+});
+
 test('IndexNow key from the key file name', () => {
   assert.equal(keyOf(['index.html', 'fe2ea473c89f46282202fd67297ff630.txt']), 'fe2ea473c89f46282202fd67297ff630');
   assert.equal(keyOf(['robots.txt']), null);
@@ -44,7 +51,7 @@ test('every listed city has a folder, a zone and a host', () => {
   for (const name of Object.keys(list())) {
     const c = city(name);
     assert.ok(c.tz && noonHourUtc(c.tz) >= 0, `${name} tz`);
-    assert.match(c.host, /\.here\.events$/, `${name} host`);
+    assert.match(c.host, /(\.here|^curling)\.events$/, `${name} host`);
   }
 });
 

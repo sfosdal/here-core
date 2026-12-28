@@ -1,0 +1,5 @@
+{
+  "worker": "here-events-map",
+  "host": "here.events",
+  "live": false
+}
