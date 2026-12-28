@@ -2467,6 +2467,28 @@
    "time": "19:00",
    "url": "https://barrymorelive.com/event/guys-on-ice-dec26/",
    "type": "concert"
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Guys On Ice",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "url": "https://barrymorelive.com/event/guys-on-ice-dec-27/",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Harlem Globetrotters: Rivalry Tour",
+   "date": "2026-12-27",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-madison-wisconsin-12-27-2026/event/070064FED23063CF",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-23T08:19:43.279Z",
+    "from": 56.05
+   },
+   "soldOut": true
   }
  ]
 }
