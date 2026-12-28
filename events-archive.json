@@ -7474,6 +7474,78 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/eric-moo-las-vegas-nevada-12-26-2026/event/39006524C7ED8DBB",
    "type": "concert"
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Super Bowl LXIII",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://www.allegiantstadium.com/events/detail/super-bowl-lxiii",
+   "type": "sports"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Gospel Brunch",
+   "date": "2026-12-27",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/gospel-brunch-las-vegas-nevada-12-27-2026/event/1700652C0F9BE9DD",
+   "type": "concert"
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Las Vegas Raiders vs. Tennessee Titans",
+   "date": "2026-12-27",
+   "time": "13:05:00",
+   "url": "https://www.ticketmaster.com/las-vegas-raiders-vs-tennessee-titans-las-vegas-nevada-12-27-2026/event/1700646CC3A0C3A4",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:29:43.961Z",
+    "from": 142.8
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "The Swinging Bronx Wanderers Christmas",
+   "date": "2026-12-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-swinging-bronx-wanderers-christmas-las-vegas-nevada-12-27-2026/event/17006528059151F7",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:30:03.970Z",
+    "from": 48.28
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Deuces Wild",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Sphere",
+   "title": "Backstreet Boys: Into The Millennium",
+   "date": "2026-12-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-27-2026/event/170064FFDAFD8BF9",
+   "type": "concert",
+   "tickets": {
+    "box": 89,
+    "resale": 257,
+    "checked": "2026-12-27T23:30:08.190Z",
+    "from": 242.5
+   }
   }
  ]
 }
