@@ -1700,6 +1700,35 @@
    "time": "20:30",
    "url": "https://www.ticketera.com/events/detail/ozuna-sempiterno",
    "type": "concert"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Les Misérables: El Musical en Español",
+   "date": "2026-12-27",
+   "time": "15:00",
+   "url": "https://www.cba.pr.gov/"
+  },
+  {
+   "venue": "Estadio Hiram Bithorn",
+   "title": "Senadores de San Juan vs Cangrejeros de Santurce",
+   "date": "2026-12-27",
+   "time": "16:21:00",
+   "url": "https://senadoresdesanjuan.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Centro de Bellas Artes",
+   "title": "Navidad Espectacular con los Caribbean Tenors",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "url": "https://www.cba.pr.gov/"
+  },
+  {
+   "venue": "Café Teatro El Shorty",
+   "title": "Kiko Blade: Cristiano a Medias",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "url": "https://boletos.prticket.com/events/es/cristiano"
   }
  ]
 }
