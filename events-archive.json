@@ -12309,8 +12309,8 @@
    "tickets": {
     "box": null,
     "resale": 0,
-    "checked": "2026-12-22T23:22:57.278Z",
-    "from": 104.94
+    "checked": "2026-12-27T23:48:34.904Z",
+    "from": 116.98
    }
   },
   {
@@ -12972,6 +12972,154 @@
    "date": "2026-12-26",
    "time": "23:30",
    "url": "https://www.reggieslive.com/show/holiday-of-horror-2026-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "World Famous Gospel Brunch at House of Blues (CHI)",
+   "date": "2026-12-27",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/world-famous-gospel-brunch-at-house-chicago-illinois-12-27-2026/event/040064E9C874D9FF",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "World Famous Gospel Brunch at House of Blues (CHI)",
+   "date": "2026-12-27",
+   "time": "12:30:00",
+   "url": "https://www.ticketmaster.com/world-famous-gospel-brunch-at-house-chicago-illinois-12-27-2026/event/040064E9C87BDA09",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-27-2026/event/070064D1AD1F765A",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:27:02.718Z",
+    "from": 159.8
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nederlander Theatre",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)",
+   "date": "2026-12-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-illinois-12-27-2026/event/070064EDC2263675",
+   "type": "arts"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Blackhawks vs. Philadelphia Flyers",
+   "date": "2026-12-27",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/chicago-blackhawks-vs-philadelphia-flyers-chicago-illinois-12-27-2026/event/040064F0908378C9",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "TVAS",
+     "CHSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-14T01:49:21.503Z",
+    "from": 135.3
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-27",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Chicago Wolves V Grand Rapids Griffins",
+   "date": "2026-12-27",
+   "time": "15:00",
+   "url": "https://rosemont.com/allstate/event/chicago-wolves-v-grand-rapids-griffins-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cadillac Palace",
+   "title": "The Sound of Music (Chicago)",
+   "date": "2026-12-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-chicago-chicago-illinois-12-27-2026/event/070064D1AD1A764A",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:28:23.441Z",
+    "from": 369.68
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-27",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Torch The Hive",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/torch-the-hive-6/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Delani Flores",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/delani-flores/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "Sejzelle // Hasani Cannon // Inga // Manasseh",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b002a42ad89d000019b42e3",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "Stacey Pullen",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b039f93f8420a000155362d",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "Tengo Funk [Transitions]",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aed2e1481a9b70001f4a65e",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "I Hate Models (18 and Over with Valid Government ID)",
+   "date": "2026-12-27",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/",
    "type": "concert"
   }
  ]
