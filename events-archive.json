@@ -8547,6 +8547,85 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/big-sandy-and-his-fly-rite-boys-james-intveld/711797?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "East Coast vs West Coast",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14445914/east-coast-vs-west-coast/",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Easy Wind",
+   "date": "2026-12-27",
+   "time": "",
+   "url": "https://bellyup.com/calendar/15000693/easy-wind-a-jerry-christmas",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-27",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-27",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Little Richards, Seby & The Graff Cats",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "url": "https://wl.seetickets.us/event/little-richards-seby-and-the-graff-cats/712598?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "San Diego Gulls vs. Tucson Roadrunners",
+   "date": "2026-12-27",
+   "time": "17:00:00",
+   "url": "https://www.pechangaarenasd.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Home for the Holidays Jazz Jam",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/home-for-the-holidays-jazz-jam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "The Erasers, Girls Got Nerve, The Big MT",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b04d1a12faee50001d7a280",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Easy Wind - A Jerry Christmas",
+   "date": "2026-12-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/easy-wind-a-belly-up-tickets/15000693",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:14:39.525Z",
+    "from": 30.55
+   }
   }
  ]
 }
