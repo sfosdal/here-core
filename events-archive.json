@@ -5320,6 +5320,35 @@
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1607328/toadies-tickets?skin=acllive&_gl=1*15sq0vw*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0NMLjE3OTc",
    "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Austin Spurs vs Stockton Kings",
+   "date": "2026-12-27",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/austin-spurs-vs-stockton-kings-cedar-park-texas-12-27-2026/event/3A00651C90668140",
+   "type": "sports",
+   "tickets": {
+    "box": 211,
+    "resale": 0,
+    "checked": "2026-12-20T22:30:46.634Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Antone's",
+   "title": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
+   "date": "2026-12-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-27-2026/event/3A00654C1BEC89FF",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T23:30:43.341Z"
+   },
+   "soldOut": true
   }
  ]
 }
