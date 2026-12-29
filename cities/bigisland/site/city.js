@@ -366,6 +366,7 @@
     prefsKnownFrom: PREFS_KNOWN_FROM,
     types: TYPES,
     movieVenue: MOVIE_VENUE,
+    defaultPreset: 'all',
     groundsVenue: null,
     codeLength: CODE_LENGTH,
     registry: REGISTRY,
