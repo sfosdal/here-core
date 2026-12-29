@@ -2615,6 +2615,14 @@
    "type": "concert"
   },
   {
+   "venue": "Aloha Theatre",
+   "title": "Die Hard",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "url": "https://www.apachawaii.org/events/die-hard",
+   "type": "arts"
+  },
+  {
    "venue": "Queens’ MarketPlace",
    "title": "Light The World: Giving Machine Pop-Up",
    "date": "2026-12-27",
@@ -2629,6 +2637,29 @@
    "time": "17:00",
    "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-27-17-00",
    "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-28",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-28/",
+   "type": "community"
+  },
+  {
+   "venue": "Aloha Theatre",
+   "title": "Rocky Mountain High Experience® A John Denver Christmas",
+   "date": "2026-12-28",
+   "time": "",
+   "url": "https://www.apachawaii.org/events/rocky-mountain-high-experience-a-john-denver-christmas",
+   "type": "arts"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Winter Break At HKM",
+   "date": "2026-12-28",
+   "time": "09:00",
+   "url": "https://kingsshops.com/event/winter-break-at-hkm/"
   }
  ]
 }
