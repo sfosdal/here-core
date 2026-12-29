@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import '../site/city.js';
+import '../site/filter.js';
 
 const CITY = globalThis.LQACity;
 export const EVENT_DAYS = 60;
@@ -238,6 +239,11 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/<\//g, 
 `;
 }
 
+const rowLi = (e, venue) => {
+  const title = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
+  const note = e.status === 'cancelled' ? ' <em>Cancelled</em>' : e.status === 'postponed' ? ' <em>Postponed</em>' : e.soldOut ? ' <em>Sold out</em>' : '';
+  return `    <li><time datetime="${isoStart(e)}">${fmtDay(e.date, { weekday: 'short', month: 'short', day: 'numeric' })} · ${clock(e.time)}</time><span>${title}${note}${venue ? ` <small>${esc(e.venue)}</small>` : ''}</span></li>\n`;
+};
 function rowsHtml(rows, { venue = false } = {}) {
   let out = '', month = '';
   for (const e of rows) {
@@ -246,11 +252,28 @@ function rowsHtml(rows, { venue = false } = {}) {
       month = e.date.slice(0, 7);
       out += `  <h2>${fmtDay(e.date, { month: 'long', year: 'numeric' })}</h2>\n  <ul class="vp-list">\n`;
     }
-    const title = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
-    const note = e.status === 'cancelled' ? ' <em>Cancelled</em>' : e.status === 'postponed' ? ' <em>Postponed</em>' : e.soldOut ? ' <em>Sold out</em>' : '';
-    out += `    <li><time datetime="${isoStart(e)}">${fmtDay(e.date, { weekday: 'short', month: 'short', day: 'numeric' })} · ${clock(e.time)}</time><span>${title}${note}${venue ? ` <small>${esc(e.venue)}</small>` : ''}</span></li>\n`;
+    out += rowLi(e, venue);
   }
   return month ? `${out}  </ul>\n` : '';
+}
+
+export const SITEMAP_MIN = 5, WEEK_DAYS = 7;
+const PICK_TYPES_OFF = ['bar', 'movie'];
+const dayAfter = (day, n) => { const d = new Date(`${day}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+export function pickSets(all, city = CITY) {
+  const F = globalThis.LQAFilter, P = F.picksFor(city);
+  const names = [...new Set([...Object.keys(city.venues || {}), ...all.map((e) => e.venue)])];
+  const plain = (e) => !PICK_TYPES_OFF.includes(F.eventType(e));
+  const crowd = names.filter(P.crowd), park = names.filter(P.parking);
+  const bar = (city.types || []).find((t) => t.key === 'bar');
+  const out = [];
+  if (crowd.length) out.push({ key: 'crowds', path: 'big-crowds/', name: 'Big Crowds', venues: crowd, rows: all.filter((e) => crowd.includes(e.venue) && plain(e)) });
+  if (park.length && park.join('|') !== crowd.join('|')) out.push({ key: 'parking', path: 'hard-to-park/', name: 'Hard to Park', venues: park, rows: all.filter((e) => park.includes(e.venue) && plain(e)) });
+  if (bar) {
+    const rows = all.filter((e) => F.eventType(e) === 'bar');
+    out.push({ key: 'local', path: 'local-scene/', name: 'The Local Scene', venues: [...new Set(rows.map((e) => e.venue))], rows, note: bar.title || '' });
+  }
+  return out;
 }
 
 const links = (items, up) => items.map((x) => `<a href="${up}${x.path}">${esc(x.name)}</a>`).join(' · ');
@@ -268,8 +291,10 @@ export function buildPages(events, place, { today, guides = {}, built = '', has 
   const names = [...new Set([...Object.keys(city.venues || {}), ...all.map((e) => e.venue)])];
   const venues = names.map((name) => ({ name, slug: slugify(name), path: `venues/${slugify(name)}/`, rows: all.filter((e) => e.venue === name), info: (city.venues || {})[name] || {} })).filter((x) => x.slug && !(guides.skip || []).includes(x.name) && !/^(elsewhere in|around) /i.test(x.name));
   const teams = (city.teams || []).filter((t) => t.venue && names.includes(t.venue)).map((t) => ({ ...t, name: t.name || t.label, path: `teams/${t.slug}/`, rows: all.filter((e) => e.venue === t.venue && t.re.test(e.title || '')) }));
+  const picks = guides.picks ? pickSets(all, city) : [];
+  const guideLinks = (self, up) => (picks.filter((x) => x !== self).length ? `  <h2>Guides</h2>\n  <p class="vp-links">${links(picks.filter((x) => x !== self), up)}</p>\n` : '');
   const updated = built ? `  <p class="ad-revised">Updated <time datetime="${built}">${longDate(built)}</time></p>\n` : '';
-  const more = (self, up) => `${venues.length > 1 ? `  <h2>Venues in ${esc(city.name)}</h2>\n  <p class="vp-links">${links(venues.filter((x) => x !== self), up)}</p>\n` : ''}${teams.length ? `  <h2>Home teams</h2>\n  <p class="vp-links">${links(teams.filter((x) => x !== self), up)}</p>\n` : ''}`;
+  const more = (self, up) => `${guideLinks(self, up)}${venues.length > 1 ? `  <h2>Venues in ${esc(city.name)}</h2>\n  <p class="vp-links">${links(venues.filter((x) => x !== self), up)}</p>\n` : ''}${teams.length ? `  <h2>Home teams</h2>\n  <p class="vp-links">${links(teams.filter((x) => x !== self), up)}</p>\n` : ''}`;
   const count = (n, one, many) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
   const foot = (up) => `  <p class="vp-foot">${[['about.html', 'About'], ['faq.html', 'FAQ'], ['how.html', 'How It’s Made'], ['sources.html', 'Sources']].filter(([f]) => has(f)).map(([f, n]) => `<a href="${up}${f}">${n}</a>`).concat(['<a href="https://here.events/privacy/">Privacy</a>', '<a href="mailto:hello@here.events">Contact</a>', '<a href="https://here.events/">More Cities</a>']).join(' · ')}</p>\n  <p class="vp-foot">A <a href="https://ghostwoodlabs.com/" target="_blank" rel="noopener">Ghostwood Sites</a> calendar.</p>\n`;
   const opponents = (rows) => { const n = {}; for (const e of rows) { const m = /\bvs?\.? (.+)$/i.exec(e.title || ''); if (m) n[m[1].trim()] = (n[m[1].trim()] || 0) + 1; } return Object.entries(n).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])); };
@@ -288,7 +313,7 @@ export function buildPages(events, place, { today, guides = {}, built = '', has 
     const body = `  <p class="ad-lead">${lead}</p>\n${paras((guides.venues || {})[x.name])}${x.info.capacity ? `  <p>It holds about ${Number(x.info.capacity).toLocaleString('en-US')} people.</p>\n` : ''}  <p class="vp-links">${tools}</p>\n${rowsHtml(shown)}${x.rows.length > shown.length ? `  <p>And ${count(x.rows.length - shown.length, 'more', 'more')} on <a href="${up2}">the full calendar</a>.</p>\n` : ''}${more(x, up2)}${updated}  <a class="ad-back" href="${up2}">← The full ${esc(city.name)} calendar</a>`;
     const title = `${x.name} Events and Schedule — ${where}`;
     const desc = x.rows.length ? `Upcoming events at ${x.name} in ${where}, updated daily. Next: ${x.rows.slice(0, 2).map((e) => `${e.title} (${fmtDay(e.date, { month: 'short', day: 'numeric' })})`).join('; ')}.` : `Events at ${x.name} in ${where}, updated daily.`;
-    pages.push({ path: x.path, count: x.rows.length, html: shell({ title, desc, canonical: base + x.path, eyebrow: `${city.name} Events`, h1: x.name, body, ld: x.rows.length ? pageLd(title, base + x.path, x.rows, place, built) : null, up: up2, v, tags, foot: foot(up2), noindex: !x.rows.length }) });
+    pages.push({ path: x.path, count: x.rows.length, sitemap: x.rows.length >= SITEMAP_MIN, html: shell({ title, desc, canonical: base + x.path, eyebrow: `${city.name} Events`, h1: x.name, body, ld: x.rows.length ? pageLd(title, base + x.path, x.rows, place, built) : null, up: up2, v, tags, foot: foot(up2), noindex: !x.rows.length }) });
   }
 
   for (const t of teams) {
@@ -306,12 +331,46 @@ export function buildPages(events, place, { today, guides = {}, built = '', has 
     const body = `  <p class="ad-lead">${lead}</p>\n${paras((guides.teams || {})[t.slug])}${opp.length > 1 ? `  <p>Visiting: ${opp.map(([n, c]) => `${esc(n)}${c > 1 ? ` (${c})` : ''}`).join(', ')}.</p>\n` : ''}  <p class="vp-links">${tools}</p>\n${rowsHtml(shown, { venue: true })}${more(t, up2)}${updated}  <a class="ad-back" href="${up2}">← The full ${esc(city.name)} calendar</a>`;
     const title = `${t.name} Home Schedule${t.venue ? ` — ${t.venue}` : ''}`;
     const desc = t.rows.length ? `${t.name} home games${t.venue ? ` at ${t.venue}` : ''} in ${where}, updated daily. Next: ${t.rows.slice(0, 2).map((e) => `${e.title} (${fmtDay(e.date, { month: 'short', day: 'numeric' })})`).join('; ')}.` : `${t.name} home games in ${where}, updated daily.`;
-    pages.push({ path: t.path, count: same ? 0 : t.rows.length, html: shell({ title, desc, canonical: base + (same ? home.path : t.path), eyebrow: `${city.name} Events`, h1: t.name, body, ld: t.rows.length && !same ? pageLd(title, base + t.path, t.rows, place, built) : null, up: up2, v, tags, foot: foot(up2), noindex: !t.rows.length }) });
+    pages.push({ path: t.path, count: same ? 0 : t.rows.length, sitemap: !same && t.rows.length >= SITEMAP_MIN, html: shell({ title, desc, canonical: base + (same ? home.path : t.path), eyebrow: `${city.name} Events`, h1: t.name, body, ld: t.rows.length && !same ? pageLd(title, base + t.path, t.rows, place, built) : null, up: up2, v, tags, foot: foot(up2), noindex: !t.rows.length }) });
+  }
+
+  const weekEnd = dayAfter(today, WEEK_DAYS), nums = (n) => Number(n).toLocaleString('en-US');
+  const spot = city.name === place.city ? where : [city.name, place.city].filter(Boolean).join(', ');
+  const list = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a.join(''));
+  const WORDS = {
+    crowds: (p) => ({
+      title: `Big Crowds in ${city.name} This Week — Concerts, Games and Festivals`,
+      lead: `The events that fill the bars and the streets in ${spot}`,
+      desc: `The big events in ${spot}, the nights the bars fill up, updated daily.`,
+      how: `This list counts ${count(p.venues.length, 'venue', 'venues')}: every one in ${city.name} that holds 2,000 people or more, the arenas and stadiums of 5,000 or more nearby, and the festivals. Convention halls, neighborhood bar nights and movies are left out.${p.venues.some((v) => ((city.venues || {})[v] || {}).crowds === true) ? ` Picked by hand, because ${p.venues.filter((v) => ((city.venues || {})[v] || {}).crowds === true).length > 1 ? 'they draw' : 'it draws'} a crowd anyway: ${list(p.venues.filter((v) => ((city.venues || {})[v] || {}).crowds === true))}.` : ''}`,
+    }),
+    parking: (p) => ({
+      title: `Hard to Park in ${city.name} This Week — The Big Events Nearby`,
+      lead: `The big events in ${city.name} itself, the days when parking nearby is hard to find`,
+      desc: `The days parking is hard to find in ${spot}: the big events at the venues in ${city.name} itself, updated daily.`,
+      how: `This list counts the ${count(p.venues.length, 'venue', 'venues')} inside ${city.name} that ${p.venues.length === 1 ? 'holds' : 'hold'} 2,000 people or more. Venues out of town are left out, because their crowds park somewhere else. Neighborhood bar nights and movies are left out too.`,
+    }),
+    local: (p) => ({
+      title: `${city.name}’s Local Scene This Week — Bar Nights and Small Stages`,
+      lead: `The local nights in ${spot}, at the bars and small stages rather than the arena`,
+      desc: `Open mics, trivia, karaoke and live nights at the local bars in ${spot}, updated daily.`,
+      how: p.note ? `${p.note.split(' — ')[0]}.` : '',
+    }),
+  };
+  for (const p of picks) {
+    const w = WORDS[p.key](p), up = '../';
+    const week = p.rows.filter((e) => e.date < weekEnd), later = p.rows.filter((e) => e.date >= weekEnd).slice(0, Math.max(0, PAGE_ROWS - week.length));
+    const lead = `${esc(w.lead)}: ${week.length ? count(week.length, 'event', 'events') : 'nothing'} in the next seven days${p.rows.length > week.length ? `, ${nums(p.rows.length)} on the calendar in all` : ''}.`;
+    const spots = p.venues.map((name) => ({ name, page: venues.find((x) => x.name === name), cap: ((city.venues || {})[name] || {}).capacity, n: p.rows.filter((e) => e.venue === name).length })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+    const spotLi = (x) => `    <li>${x.page ? `<a href="${up}${x.page.path}">${esc(x.name)}</a>` : esc(x.name)}<span>${[x.cap ? `holds ${nums(x.cap)}` : '', x.n ? count(x.n, 'event', 'events') : 'nothing listed now'].filter(Boolean).join(' · ')}</span></li>\n`;
+    const body = `  <p class="ad-lead">${lead}</p>\n${w.how ? `  <p>${esc(w.how)}</p>\n` : ''}  <h2>This Week</h2>\n${week.length ? `  <ul class="vp-list">\n${week.map((e) => rowLi(e, true)).join('')}  </ul>\n` : '  <p>Nothing on this list in the next seven days.</p>\n'}${rowsHtml(later, { venue: true })}${p.rows.length > week.length + later.length ? `  <p>And ${count(p.rows.length - week.length - later.length, 'more', 'more')} on <a href="${up}">the full calendar</a>.</p>\n` : ''}${spots.length ? `  <h2>The Venues on This List</h2>\n  <ul class="vp-list vp-index">\n${spots.map(spotLi).join('')}  </ul>\n` : ''}${more(p, up)}${updated}  <a class="ad-back" href="${up}">← The full ${esc(city.name)} calendar</a>`;
+    const desc = p.rows.length ? `${w.desc} Next: ${p.rows.slice(0, 2).map((e) => `${e.title} (${fmtDay(e.date, { month: 'short', day: 'numeric' })})`).join('; ')}.` : w.desc;
+    pages.push({ path: p.path, count: p.rows.length, sitemap: p.rows.length > 0, html: shell({ title: w.title, desc, canonical: base + p.path, eyebrow: `${city.name} Events`, h1: p.name, body, ld: p.rows.length ? pageLd(w.title, base + p.path, [...week, ...later], place, built) : null, up, v, tags, foot: foot(up), noindex: !p.rows.length }) });
   }
 
   const li = (x, up, word) => `    <li><a href="${up}${x.path}">${esc(x.name)}</a><span>${x.rows.length ? count(x.rows.length, word, `${word}s`) : 'nothing listed now'}</span></li>\n`;
-  const body = `  <p class="ad-lead">Every venue on the ${esc(city.name)} calendar has a page of its own, with what is on there next.</p>\n  <h2>Venues</h2>\n  <ul class="vp-list vp-index">\n${[...venues].sort((a, b) => b.rows.length - a.rows.length || a.name.localeCompare(b.name)).map((x) => li(x, '../', 'event')).join('')}  </ul>\n${teams.length ? `  <h2>Home teams</h2>\n  <ul class="vp-list vp-index">\n${teams.map((t) => li(t, '../', 'home game')).join('')}  </ul>\n` : ''}${updated}  <a class="ad-back" href="../">← The full ${esc(city.name)} calendar</a>`;
-  pages.unshift({ path: 'venues/', count: all.length, html: shell({ title: `${city.name} Venues and Home Teams — ${where}`, desc: `Every venue and home team on the ${city.name} events calendar, each with its upcoming events, updated daily.`, canonical: `${base}venues/`, eyebrow: `${city.name} Events`, h1: 'Venues', body, ld: null, up: '../', v, tags, foot: foot('../') }) });
+  const body = `  <p class="ad-lead">Every venue on the ${esc(city.name)} calendar has a page of its own, with what is on there next.</p>\n${guideLinks(null, '../')}  <h2>Venues</h2>\n  <ul class="vp-list vp-index">\n${[...venues].sort((a, b) => b.rows.length - a.rows.length || a.name.localeCompare(b.name)).map((x) => li(x, '../', 'event')).join('')}  </ul>\n${teams.length ? `  <h2>Home teams</h2>\n  <ul class="vp-list vp-index">\n${teams.map((t) => li(t, '../', 'home game')).join('')}  </ul>\n` : ''}${updated}  <a class="ad-back" href="../">← The full ${esc(city.name)} calendar</a>`;
+  pages.unshift({ path: 'venues/', count: all.length, sitemap: all.length > 0, html: shell({ title: `${city.name} Venues and Home Teams — ${where}`, desc: `Every venue and home team on the ${city.name} events calendar, each with its upcoming events, updated daily.`, canonical: `${base}venues/`, eyebrow: `${city.name} Events`, h1: 'Venues', body, ld: null, up: '../', v, tags, foot: foot('../') }) });
   return pages;
 }
 
@@ -339,10 +398,10 @@ export function main(siteDir = new URL('../site/', import.meta.url), today = new
     if (changed && revisedDate(read(page)) && revisedDate(read(page)) !== changed) writeFileSync(new URL(page, siteDir), stampRevised(read(page), changed));
     pages.push({ path: page, freq: 'monthly', lastmod: changed || revisedDate(read(page)) });
   }
-  for (const pg of made) if (pg.count) pages.push({ path: pg.path, freq: 'daily', lastmod: built ? localIso(built).slice(0, 10) : today });
+  for (const pg of made) if (pg.sitemap) pages.push({ path: pg.path, freq: 'daily', lastmod: built ? localIso(built).slice(0, 10) : today });
   writeFileSync(new URL('sitemap.xml', siteDir), sitemapXml(site, pages, today));
   writeFileSync(new URL('robots.txt', siteDir), robotsTxt(site));
-  console.log(`seo: ${ld['@graph'].filter((x) => x['@type'] === 'Event').length} events as JSON-LD (${place.city}, ${place.state}), More Cities link in the footer, Updated ${built ? longDate(built) : 'line off (the feed has no build time)'}, ${made.length ? `${made.length} venue and team pages, ` : ''}sitemap ${pages.length} url(s), robots.txt → ${site}`);
+  console.log(`seo: ${ld['@graph'].filter((x) => x['@type'] === 'Event').length} events as JSON-LD (${place.city}, ${place.state}), More Cities link in the footer, Updated ${built ? longDate(built) : 'line off (the feed has no build time)'}, ${made.length ? `${made.length} venue, team and guide pages, ` : ''}sitemap ${pages.length} url(s), robots.txt → ${site}`);
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) main(process.env.SITE_DIR ? new URL(process.env.SITE_DIR.replace(/\/?$/, '/'), `file://${process.cwd()}/`) : undefined);

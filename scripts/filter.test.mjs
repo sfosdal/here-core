@@ -123,3 +123,12 @@ test('Night Out: a start at 4 PM or later, or a late show before 5 AM; an event 
   assert.equal(F.matchesFilter(at('10:00:00'), {}), true);
   assert.equal(F.matchesFilter(at('19:00:00'), { nightOnly: true, venueMode: { KEXP: 'ex' } }), false);
 });
+
+test('picksFor: big venues, the ones in town for parking, and the crowd list with its hand picks, festivals and no expo halls', () => {
+  const P = F.picksFor({ groundsVenue: 'Grounds', venues: { Arena: { capacity: 8000 }, Hall: { capacity: 2000 }, Club: { capacity: 1999 }, Grounds: { capacity: 9000 }, Far: { capacity: 3000, area: 'town' }, FarBig: { capacity: 5000, area: 'town' },
+    FarFest: { capacity: 2500, area: 'town', festival: true }, Expo: { capacity: 4000, type: 'expo' }, Pick: { capacity: 300, crowds: true } } });
+  const names = ['Arena', 'Hall', 'Club', 'Grounds', 'Far', 'FarBig', 'FarFest', 'Expo', 'Pick', 'Unknown'];
+  assert.deepEqual(names.filter(P.big), ['Arena', 'Hall', 'Far', 'FarBig', 'FarFest', 'Expo']);
+  assert.deepEqual(names.filter(P.parking), ['Arena', 'Hall', 'Expo']);
+  assert.deepEqual(names.filter(P.crowd), ['Arena', 'Hall', 'FarBig', 'FarFest', 'Pick']);
+});

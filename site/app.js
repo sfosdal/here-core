@@ -201,7 +201,6 @@
   var VENUES_BEFORE_KNOWN = DEFAULT_VENUES_OFF.slice(0, DEFAULT_VENUES_OFF.indexOf(CITY.prefsKnownFrom));
   var BAND_BY_KEY = {};
   CAP_BANDS.forEach(function (b) { BAND_BY_KEY[b.key] = b; });
-  var BIG_NIGHT_SEATS = 2000;
   var PRESETS = [
     { key: 'default', label: 'Default', title: CITY.words.presetDefault,
       venuesOff: function () { return DEFAULT_VENUES_OFF.slice(); }, typesOff: cityTypes(['movie']), holidays: false },
@@ -214,11 +213,8 @@
       venuesOff: function () { return state.venues.slice(); }, typesOff: TYPE_LIST.map(function (t) { return t.key; }), teamsOff: true, holidays: false },
   ];
   function cityTypes(keys) { return keys.filter(function (k) { return TYPE_LIST.some(function (t) { return t.key === k; }); }); }
-  var CROWD_SEATS = 5000;
   function venuePool() { return state.venues.length ? state.venues : Object.keys(CITY.venues).filter(function (v) { return CITY.venues[v].type !== 'bar'; }); }
-  function bigHere(v) { return v !== CITY.groundsVenue && (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; }
-  function parkingVenue(v) { return bigHere(v) && venueArea(v) !== 'town'; }
-  function crowdVenue(v) { return (CITY.venues[v] || {}).crowds === true || (bigHere(v) && (CITY.venues[v] || {}).type !== 'expo' && (venueArea(v) !== 'town' || VENUE_CAPACITY[v] >= CROWD_SEATS || !!LQAFilter.VENUE_FESTIVAL[v])); }
+  var PICKS = LQAFilter.picksFor(CITY), parkingVenue = PICKS.parking, crowdVenue = PICKS.crowd;
   function presetByKey(k) { return PRESETS.filter(function (p) { return p.key === k; })[0]; }
   function homeFor(pool) {
     var h = presetByKey(CITY.defaultPreset || 'crowds') || presetByKey('default');

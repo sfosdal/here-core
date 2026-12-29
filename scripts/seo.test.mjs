@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tagsOf, STATIC_PER_VENUE, clock, staticAgenda, injectAgenda, injectVenuesLink, VENUES_LINK, buildPages, STATIC_ROWS,
+import { tagsOf, STATIC_PER_VENUE, clock, staticAgenda, injectAgenda, injectVenuesLink, VENUES_LINK, buildPages, pickSets, SITEMAP_MIN, STATIC_ROWS,
   utcOffset, isoStart, isoEnd, eventLd, pickEvents, jsonLd, sitemapXml, robotsTxt, injectLd, placeFor, injectMapLink, MAP_LINK, EVENT_CAP, localIso, longDate, injectUpdated, revisedDate, canonicalOf, noindexOf, stampRevised, gitDate } from './seo.mjs';
 
 const SEA = { city: 'Seattle', state: 'WA' };
@@ -244,4 +244,39 @@ test('tagsOf: the home page\'s Analytics and AdSense tags, carried onto every ge
   assert.equal(tagsOf('<title>x</title>'), '');
   const pages = buildPages(ROWS, { city: 'Twin Peaks', state: 'WA' }, { today: '2026-11-20', city: TP, site: 'https://twinpeaks.here.events/', tags });
   assert.ok(pages.every((p) => p.html.includes('adsbygoogle.js?client=ca-pub-123') && p.html.indexOf('G-TEST12345') < p.html.indexOf('<title>')));
+});
+
+test('guide pages: Big Crowds, Hard to Park and the Local Scene only where guides.json asks, each with its week, venues and links', () => {
+  const city = { ...TP, groundsVenue: 'Elsewhere in Twin Peaks', types: [{ key: 'bar', label: 'Neighborhood', title: 'Pie nights at the Double R — every Tuesday' }],
+    venues: { ...TP.venues, 'Packard Field': { capacity: 6000, area: 'town' }, 'Mill Stage': { capacity: 700, crowds: true }, 'Double R Diner': { type: 'bar' } } };
+  const rows = [...ROWS, { venue: 'Packard Field', title: 'Mill Days Concert', date: '2026-11-22', time: '18:00' }, { venue: 'Mill Stage', title: 'Log Lady Live', date: '2026-12-20', time: '20:00' },
+    { venue: 'Double R Diner', title: 'Pie Trivia', date: '2026-11-21', time: '19:00', type: 'bar' }];
+  const opts = { today: '2026-11-20', built: '2026-11-20T12:00:00-08:00', city, site: 'https://twinpeaks.here.events/' };
+  assert.ok(!buildPages(rows, { city: 'Twin Peaks', state: 'WA' }, { ...opts, guides: {} }).some((p) => /crowds|park|scene/.test(p.path)));
+  const pages = buildPages(rows, { city: 'Twin Peaks', state: 'WA' }, { ...opts, guides: { picks: true } });
+  const at = (path) => pages.find((p) => p.path === path);
+  assert.deepEqual(pickSets(rows.filter((e) => e.date >= '2026-11-20'), city).map((p) => [p.key, p.venues.join('|'), p.rows.length]), [['crowds', 'Timber Arena|Packard Field|Mill Stage', 4], ['parking', 'Timber Arena', 2], ['local', 'Double R Diner', 1]]);
+  const crowds = at('big-crowds/').html;
+  assert.ok(crowds.includes('<title>Big Crowds in Twin Peaks This Week — Concerts, Games and Festivals</title>') && crowds.includes('<link rel="canonical" href="https://twinpeaks.here.events/big-crowds/">'));
+  assert.ok(crowds.includes('1 event in the next seven days, 4 on the calendar in all.') && crowds.includes('This list counts 3 venues') && crowds.includes('Picked by hand, because it draws a crowd anyway: Mill Stage.'));
+  assert.ok(crowds.indexOf('<h2>This Week</h2>') < crowds.indexOf('Mill Days Concert <small>') && crowds.indexOf('Mill Days Concert <small>') < crowds.indexOf('<h2>November 2026</h2>') && crowds.includes('<small>Packard Field</small>'));
+  assert.ok(!crowds.includes('Pie Trivia') && !crowds.includes('Julee') && crowds.includes('<a href="../venues/timber-arena/">Timber Arena</a><span>holds 5,200 · 2 events</span>'));
+  assert.ok(crowds.includes('<a href="../hard-to-park/">Hard to Park</a>') && crowds.includes('<a href="../local-scene/">The Local Scene</a>') && !crowds.includes('<a href="../big-crowds/">'));
+  assert.equal(JSON.parse(crowds.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'].filter((x) => x['@type'] === 'Event').length, 4);
+  const park = at('hard-to-park/').html;
+  assert.ok(park.includes('nothing in the next seven days, 2 on the calendar in all.') && park.includes('Nothing on this list in the next seven days.') && !park.includes('Mill Days Concert') && park.includes('the 1 venue inside Twin Peaks that holds 2,000'));
+  const local = at('local-scene/').html;
+  assert.ok(local.includes('Pie Trivia') && local.includes('<p>Pie nights at the Double R.</p>') && local.includes('<h1>The Local Scene</h1>') && !local.includes('Ice Show'));
+  assert.ok(at('venues/timber-arena/').html.includes('<a href="../../big-crowds/">Big Crowds</a>') && at('venues/').html.includes('<a href="../big-crowds/">Big Crowds</a>'));
+  assert.deepEqual(pages.filter((p) => p.sitemap).map((p) => p.path), ['venues/', 'big-crowds/', 'hard-to-park/', 'local-scene/']);
+  const busy = buildPages(Array.from({ length: SITEMAP_MIN }, (_, i) => ({ venue: 'The Roadhouse', title: `Night ${i}`, date: '2026-12-01', time: `2${i}:00` })), { city: 'Twin Peaks', state: 'WA' }, { ...opts, guides: {} });
+  assert.deepEqual(busy.filter((p) => p.sitemap).map((p) => p.path), ['venues/', 'venues/the-roadhouse/']);
+  const none = buildPages([], { city: 'Twin Peaks', state: 'WA' }, { ...opts, guides: { picks: true } });
+  assert.ok(none.find((p) => p.path === 'big-crowds/').html.includes('<meta name="robots" content="noindex">') && !none.some((p) => p.sitemap));
+});
+
+test('guide pages in a neighborhood name it with its city', () => {
+  const pages = buildPages(ROWS, { city: 'Seattle', state: 'WA' }, { today: '2026-11-20', city: TP, site: 'https://twinpeaks.here.events/', guides: { picks: true } });
+  const crowds = pages.find((p) => p.path === 'big-crowds/').html;
+  assert.ok(crowds.includes('the streets in Twin Peaks, Seattle:') && crowds.includes('<title>Big Crowds in Twin Peaks This Week'));
 });

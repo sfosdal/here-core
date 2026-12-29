@@ -59,6 +59,16 @@
   var VENUE_AREA = venueTable('area');
   var VENUE_FESTIVAL = venueTable('festival');
 
+  var BIG_SEATS = 2000, CROWD_SEATS = 5000;
+  function picksFor(city) {
+    var V = city.venues || {};
+    function of(v) { return V[v] || {}; }
+    function big(v) { return v !== city.groundsVenue && (of(v).capacity || 0) >= BIG_SEATS; }
+    function parking(v) { return big(v) && (of(v).area || 'campus') !== 'town'; }
+    function crowd(v) { return of(v).crowds === true || (big(v) && of(v).type !== 'expo' && ((of(v).area || 'campus') !== 'town' || of(v).capacity >= CROWD_SEATS || !!of(v).festival)); }
+    return { big: big, parking: parking, crowd: crowd };
+  }
+
   function slugify(s) {
     return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   }
@@ -400,6 +410,7 @@
     bandOf: bandOf,
     VENUE_AREA: VENUE_AREA,
     VENUE_FESTIVAL: VENUE_FESTIVAL,
+    picksFor: picksFor,
     slugify: slugify,
     eventType: eventType,
     matchesFilter: matchesFilter,
