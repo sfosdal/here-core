@@ -375,8 +375,9 @@
    "venue": "Elsinore Theatre",
    "title": "A Christmas Story with Peter Billingsley",
    "date": "2026-12-18",
-   "time": "19:30:00",
-   "url": "https://elsinoretheatre.com/"
+   "time": "19:30",
+   "url": "https://elsinoretheatre.com/events/a-christmas-story-with-peter-billingsley/",
+   "type": "arts"
   },
   {
    "venue": "The Madhouse",
@@ -387,12 +388,36 @@
    "type": "community"
   },
   {
+   "venue": "Elsinore Theatre",
+   "title": "Premiere Academy of Performing Arts “Nutcracker Ballet”",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "url": "https://elsinoretheatre.com/events/premiere-academy-of-performing-arts-nutcracker-ballet/",
+   "type": "arts"
+  },
+  {
    "venue": "Willamette Heritage Center",
    "title": "Sensory-Friendly Santa",
    "date": "2026-12-21",
    "time": "11:00",
    "url": "https://www.willametteheritage.org/calendar/sensory-friendly-santa-3/",
    "type": "community"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Holiday Film Series: Die Hard",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://elsinoretheatre.com/events/holiday-film-series-die-hard/",
+   "type": "arts"
+  },
+  {
+   "venue": "Elsinore Theatre",
+   "title": "Salem Tuba Holiday",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "url": "https://elsinoretheatre.com/events/salem-tuba-holiday/",
+   "type": "arts"
   }
  ]
 }
