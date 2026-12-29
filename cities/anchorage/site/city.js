@@ -191,7 +191,7 @@
 
   var FEEDS = [
     { kind: 'linked', label: 'CenterTix', url: 'https://centertix.com/events', match: /centertix\.com\/events\/(?!genres|presenters|venues)[a-z0-9-]+$/, max: 80, loose: true, links: /"event_url": "([^"]+)"(?:(?!"event_url")[\s\S])*?"venue_title": "(?:Atwood|Discovery|Sydney Laurence|Cyrano)/g, at: /atwood concert|discovery theat|sydney laurence|cyrano/i, type: 'arts' },
-    { kind: 'icsfile', label: 'UAA Seawolves', url: 'https://goseawolves.com/calendar.ashx/calendar.ics', rooms: /alaska airlines center/i, type: 'sports',
+    { kind: 'icsfile', secondary: true, label: 'UAA Seawolves', url: 'https://goseawolves.com/calendar.ashx/calendar.ics', rooms: /alaska airlines center/i, type: 'sports',
       rename: [[/^\[[A-Z]\]\s*/, ''], [/^University of Alaska Anchorage /, 'UAA ']] },
   ];
 

@@ -50,7 +50,7 @@
       color: '#ea8686',
       url: 'https://www.apachawaii.org/',
       icon: 'marks/venues/apachawaii.org.png',
-      feed: { kind: 'ludus', url: 'https://thealohatheatre.ludus.com/index.php', drop: /^auditions?\b|^volunteer|^workshop|season (pass|ticket)|gift certificate|^class(es)?\b|camp\b/i },
+      feed: { kind: 'cards', url: 'https://www.apachawaii.org/programs/special-event', item: '<a class="group block h-full" href="', title: /^([^"]+)"[\s\S]*?<h3[^>]*>([^<]+)</, when: /text-theatre-red">([^<–-]+)<\/div>/, clocks: /(?<=text-theatre-red">[^<]*)(\d{1,2}(?::\d\d)?\s*[AP]M)/g },
       alias: /aloha theat|aloha performing arts|\bapac\b/i,
     },
     'Puʻuhonua o Hōnaunau National Historical Park': {
@@ -262,6 +262,7 @@
   };
 
   var FEEDS = [
+    { kind: 'cards', label: 'Aloha Theatre film series', url: 'https://www.apachawaii.org/programs/film', venue: 'Aloha Theatre', item: '<a class="group block h-full" href="', title: /^([^"]+)"[\s\S]*?<h3[^>]*>([^<]+)</, when: /text-theatre-red">([^<–-]+)<\/div>/, clocks: /(?<=text-theatre-red">[^<]*)(\d{1,2}(?::\d\d)?\s*[AP]M)/g },
     { kind: 'icsfile', label: 'UH Hilo Vulcans', url: 'https://hiloathletics.com/calendar.ics', type: 'sports',
       rooms: /^Hilo\b/, drop: /cancel+ed|intrasquad|scrimmage|golf|cross country|exhibition/i,
       rename: [[/^\[\w\]\s*/, ''], [/^UHH\s+/, 'Vulcans ']] },

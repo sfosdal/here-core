@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { calmTitle, isNotice, dropAddOns } from './titles.mjs';
 import { applySchedules } from './schedules.mjs';
 import { slugify, BADGE_FEEDS, TEAMS, CITY } from './badges.mjs';
-import { feedSources, emptyListGate, feedFailedVenues, feedQuietVenues, feedQuietSites } from './feeds.mjs';
+import { feedSources, splitFeeds, emptyListGate, feedFailedVenues, feedQuietVenues, feedQuietSites } from './feeds.mjs';
 import { tmFetch, tmFailed, keepFailedVenues, pickVenueRows, reportRenamed } from './tm-fetch.mjs';
 import { callScope } from './failures.mjs';
 import { stampFestivals } from './festivals.mjs';
@@ -139,8 +139,8 @@ export async function build(cfg = {}) {
   const s = {
     tmFirst: Object.entries(CITY.venues).filter(([, v]) => v.tm && !v.tm.secondary).map(tmVenue).map(cfg.sessionVenues ? firstSessionOnly(new Set(cfg.sessionVenues)) : (f) => f),
     tmSecond: Object.entries(CITY.venues).filter(([, v]) => v.tm && v.tm.secondary).map(tmVenue),
-    feedsFirst: feedSources({ ...CITY, venues: splitVenues((v) => !v.feed?.secondary), ...(cfg.cityFeedsSecond ? { feeds: [] } : {}) }, BROWSER_UA),
-    feedsSecond: feedSources({ ...CITY, venues: splitVenues((v) => v.feed?.secondary), ...(cfg.cityFeedsSecond ? {} : { feeds: [] }) }, BROWSER_UA),
+    feedsFirst: feedSources({ ...CITY, venues: splitVenues((v) => !v.feed?.secondary), feeds: splitFeeds(CITY.feeds, false, cfg.cityFeedsSecond) }, BROWSER_UA),
+    feedsSecond: feedSources({ ...CITY, venues: splitVenues((v) => v.feed?.secondary), feeds: splitFeeds(CITY.feeds, true, cfg.cityFeedsSecond) }, BROWSER_UA),
     ticketmasterVenue, tmPages, tmEvent, normalizeVenue: norm, BROWSER_UA,
   };
   const sources = cfg.primary ? cfg.primary(s) : [...s.tmFirst, ...s.feedsFirst];

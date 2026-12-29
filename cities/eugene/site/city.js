@@ -160,7 +160,7 @@
       color: '#86beea',
       url: 'https://thevlt.com/',
       icon: 'marks/venues/thevlt.com.png',
-      feed: { kind: 'ludus', url: 'https://thevlt.ludus.com/index.php', drop: /^auditions?\b|^volunteer|^workshop|season (pass|ticket)|gift certificate/i },
+      feed: { kind: 'linked', ua: 'here.events calendar build (+https://here.events)', url: 'https://thevlt.com/', match: /^https:\/\/thevlt\.com\/[^\/]+\/$/, links: /<a href="(https:\/\/thevlt\.com\/[^"\/]+\/)">[^<]+<br>[^<]*20\d\d/g, dates: /Performances:([\s\S]*?)(?:Cast\b|<\/p>)/, title: /<title>([\s\S]*?) (?:&#8211;|–|-) TheVLT<\/title>/ },
       alias: /very little theat|\bvlt\b/i,
     },
     'Hayward Field': {

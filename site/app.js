@@ -2930,7 +2930,7 @@
     if (!t) return e.soldOut ? 'Sold out' + (cap ? ' \u00b7 ' + n(cap) + ' seats' : '') : '';
     var parts = [];
     if (e.soldOut) parts.push('Sold out at the box office');
-    else if (t.box != null) parts.push(n(t.box) + (cap ? ' of ' + n(cap) : '') + ' tickets left');
+    else if (t.box != null && !(cap && t.box > cap)) parts.push(n(t.box) + (cap ? ' of ' + n(cap) : '') + ' tickets left');
     else parts.push('On sale');
     if (t.resale) parts.push(n(t.resale) + ' resale');
     if (t.from != null && Math.round(t.from) > 0) parts.push('from $' + Math.round(t.from));

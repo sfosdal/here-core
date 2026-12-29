@@ -1476,6 +1476,7 @@ export const feedFailedVenues = new Set();
 export const feedQuietVenues = new Map();
 export const feedQuietSites = new Map();
 const feedFailedHost = (url, check = globalThis[Symbol.for('here.events/failedHost')]) => { try { return !!check?.(new URL(url).hostname); } catch { return false; } };
+export const splitFeeds = (feeds, second, allSecond) => (feeds || []).filter((f) => !!(allSecond || f.secondary) === second);
 export function feedSources(city, ua) {
   const types = (city.types || []).map((t) => t.key);
   const run = (feed, label, venue) => async () => {

@@ -39,7 +39,7 @@
   var VENUES = {
     'La Crosse Center': {
       geo: [43.81224, -91.25567],
-      capacity: 7500,
+      capacity: 8000,
       type: 'concert',
       cssVar: '--v-lcc',
       color: '#ea8686',
