@@ -5093,6 +5093,39 @@
    "time": "18:30:00",
    "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-27-2026/event/070064F4A0B52560",
    "type": "arts"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Rockford IceHogs",
+   "date": "2026-12-28",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-rockford-icehogs-milwaukee-wisconsin-12-28-2026/event/07006515F8A6E148",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-13T00:53:18.034Z",
+    "from": 27.96
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Blonde • eunoia • oh my god",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/blonde-eunoia-oh-my-god/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-28-2026/event/070064F4A0BC256D",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-11-12T18:43:27.544Z"
   }
  ]
 }
