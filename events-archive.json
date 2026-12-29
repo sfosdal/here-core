@@ -2159,6 +2159,30 @@
    "time": "19:00",
    "url": "https://proartsmaui.org/event/free-range-comedy-dec-27-2026/",
    "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Magic Shows",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "url": "https://lahainacannerymall.com/event/magic-shows-3/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-9/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Monday Night Football: Giants vs. Lions",
+   "date": "2026-12-28",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/monday-night-football-giants-vs-lions/",
+   "type": "community"
   }
  ]
 }
