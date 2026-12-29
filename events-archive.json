@@ -2489,6 +2489,14 @@
     "from": 56.05
    },
    "soldOut": true
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Guys On Ice",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "url": "https://barrymorelive.com/event/guys-on-ice-dec-28/",
+   "type": "concert"
   }
  ]
 }
