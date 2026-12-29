@@ -2594,6 +2594,14 @@
    "time": "19:30:00",
    "url": "https://www.omahaperformingarts.org",
    "type": "concert"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Tri-City Storm",
+   "date": "2026-12-28",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
   }
  ]
 }
