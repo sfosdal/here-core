@@ -1,6 +1,11 @@
 {
  "links": {
-  "https://fieldhallevents.org/calendar/": "2026-12-26",
+  "https://7cedars.com/events/almost-taylor-a-taylor-swift-tribute/": "2026-12-29",
+  "https://7cedars.com/events/almost-taylor-brunch/": "2026-12-29",
+  "https://7cedars.com/events/new-years-eve-party/": "2026-12-29",
+  "https://7cedars.com/events/noon-years-eve/": "2026-12-29",
+  "https://7cedars.com/specialevents/": "2026-12-29",
+  "https://fieldhallevents.org/calendar/": "2026-12-29",
   "https://fieldhallevents.org/event/ailey-ii/": "2026-12-27",
   "https://fieldhallevents.org/event/amanda-lynn-bacon-a-tribute-to-patsy-cline-2/": "2026-12-27",
   "https://fieldhallevents.org/event/b-b-me/": "2026-12-27",
@@ -40,18 +45,25 @@
   "https://fieldhallevents.org/event/runa/": "2026-12-27",
   "https://fieldhallevents.org/event/saving-natures-symphony-with-ben-mirin/": "2026-12-27",
   "https://fieldhallevents.org/event/tentacle-tribe-prism/": "2026-12-27",
-  "https://fieldhallevents.org/event/the-new-shanghai-circus-amazing-acrobats/": "2026-12-27"
+  "https://fieldhallevents.org/event/the-new-shanghai-circus-amazing-acrobats/": "2026-12-27",
+  "https://keycitypublictheatre.org/events": "2026-12-29",
+  "https://keycitypublictheatre.org/events/wild-man-of-the-wynoochee-jan2027tour-0124": "2026-12-29",
+  "https://portangelessymphony.org/symphony-4-february-20-2027/": "2026-12-29",
+  "https://portangelessymphony.org/symphony-5-march-27-2027/": "2026-12-29",
+  "https://portangelessymphony.org/symphony-6-may-1-2027/": "2026-12-29"
  },
  "guard": {
-  "https://7cedars.com/specialevents/": "2026-12-25",
-  "https://fieldhallevents.org/calendar/": "2026-12-25",
-  "https://jeffcofairgrounds.org/events/": "2026-12-25",
+  "https://7cedars.com/specialevents/": "2026-12-29",
+  "https://fieldhallevents.org/calendar/": "2026-12-29",
+  "https://jeffcofairgrounds.org/events/": "2026-12-29",
+  "https://keycitypublictheatre.org/events": "2026-12-29",
   "https://paleftiesbaseball.com/schedule/": "2026-12-27",
-  "https://storm.wnba.com/schedule/": "2026-12-25",
-  "https://www.clallamcountywa.gov/399/Fairgrounds": "2026-12-25",
-  "https://www.nhl.com/kraken/schedule": "2026-12-25",
-  "https://www.reignfc.com/schedule": "2026-12-25",
-  "https://www.seahawks.com/schedule/": "2026-12-25",
-  "https://www.soundersfc.com/schedule/": "2026-12-25"
+  "https://portangelessymphony.org/": "2026-12-29",
+  "https://storm.wnba.com/schedule/": "2026-12-29",
+  "https://www.clallamcountywa.gov/399/Fairgrounds": "2026-12-29",
+  "https://www.nhl.com/kraken/schedule": "2026-12-29",
+  "https://www.reignfc.com/schedule": "2026-12-29",
+  "https://www.seahawks.com/schedule/": "2026-12-29",
+  "https://www.soundersfc.com/schedule/": "2026-12-29"
  }
 }
