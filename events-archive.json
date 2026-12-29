@@ -4120,6 +4120,30 @@
    "time": "18:30:00",
    "url": "https://www.fabulousfox.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "url": "https://www.fabulousfox.com/events/detail/great-gatsby",
+   "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-28",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blueberry Hill Duck Room",
+   "title": "EIGHTY-ONE",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "url": "https://blueberryhill.com/event/eighty-one-2/",
+   "type": "concert"
   }
  ]
 }
