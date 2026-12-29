@@ -1,23 +1,33 @@
 {
  "links": {
-  "http://www.kingcenter.com/": "2026-12-26",
+  "http://www.kingcenter.com/": "2026-12-29",
   "https://ho-chunkgaming.com/": "2026-12-28",
-  "https://www.lacrossecenter.com/": "2026-12-26",
-  "https://www.mayociviccenter.com/events": "2026-12-26",
-  "https://www.pablocenter.org/events/": "2026-12-26",
-  "https://www.ticasino.com/events": "2026-12-26"
+  "https://www.lacrossecenter.com/": "2026-12-29",
+  "https://www.lacrossecommunitytheatre.org/": "2026-12-29",
+  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/come-back": "2026-12-29",
+  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/enduring-families-project": "2026-12-29",
+  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/god-carnage": "2026-12-29",
+  "https://www.lacrossesymphony.org/event/2027-rising-stars-concerto-competition/": "2026-12-29",
+  "https://www.lacrossesymphony.org/event/rising-stars-and-the-firebird-suite/": "2026-12-29",
+  "https://www.lacrossesymphony.org/event/salute-to-the-big-band/": "2026-12-29",
+  "https://www.lacrossesymphony.org/event/sibelius-symphony-no-2/": "2026-12-29",
+  "https://www.mayociviccenter.com/events": "2026-12-29",
+  "https://www.pablocenter.org/events/": "2026-12-29",
+  "https://www.ticasino.com/events": "2026-12-29"
  },
  "guard": {
-  "http://www.kingcenter.com/": "2026-12-25",
-  "https://ho-chunkgaming.com/": "2026-12-25",
-  "https://uwlathletics.com/sports/football/schedule": "2026-12-25",
-  "https://www.cavaliertheater.com/": "2026-12-25",
-  "https://www.lacrossecenter.com/": "2026-12-25",
+  "http://www.kingcenter.com/": "2026-12-29",
+  "https://ho-chunkgaming.com/": "2026-12-29",
+  "https://uwlathletics.com/sports/football/schedule": "2026-12-29",
+  "https://www.cavaliertheater.com/": "2026-12-29",
+  "https://www.lacrossecenter.com/": "2026-12-29",
+  "https://www.lacrossecommunitytheatre.org/": "2026-12-29",
+  "https://www.lacrossesymphony.org/": "2026-12-29",
   "https://www.mayociviccenter.com/events": "2026-12-26",
-  "https://www.nba.com/bucks/schedule": "2026-12-25",
-  "https://www.pablocenter.org/events/": "2026-12-25",
-  "https://www.packers.com/schedule/": "2026-12-25",
-  "https://www.ticasino.com/events": "2026-12-25",
-  "https://www.vikings.com/schedule/": "2026-12-25"
+  "https://www.nba.com/bucks/schedule": "2026-12-29",
+  "https://www.pablocenter.org/events/": "2026-12-29",
+  "https://www.packers.com/schedule/": "2026-12-29",
+  "https://www.ticasino.com/events": "2026-12-29",
+  "https://www.vikings.com/schedule/": "2026-12-29"
  }
 }
