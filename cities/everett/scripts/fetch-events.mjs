@@ -57,11 +57,11 @@ async function nwacTrojans() {
   return out;
 }
 
-function squarespace(label, base, path, venue) {
+function squarespace(label, base, path, venue, drop) {
   return async function () {
     const res = await fetch(`${base}${path}?format=json`, { headers: { 'user-agent': BROWSER_UA } });
     if (!res.ok) { console.error(`${label} HTTP ${res.status}`); return []; }
-    const events = parseSquarespaceEvents(await res.json(), { base, fallbackVenue: 'Everett', venue });
+    const events = parseSquarespaceEvents(await res.json(), { base, fallbackVenue: 'Everett', venue, drop });
     console.log(`${label}: ${events.length} upcoming`);
     return events;
   };
@@ -69,7 +69,7 @@ function squarespace(label, base, path, venue) {
 const everettMusicInitiative = squarespace('Everett Music Initiative', 'https://www.everettmusicinitiative.com', '/shows');
 const lateShiftEverett = squarespace('Late Shift Everett', 'https://www.lateshifteverett.com', '/eventscalendar');
 const schackArtCenter = squarespace('Schack Art Center', 'https://www.schack.org', '/classes-workshops-events', 'Schack Art Center');
-const scuttlebuttBrewing = squarespace('Scuttlebutt Brewing', 'https://www.scuttlebuttbrewing.com', '/events', 'Scuttlebutt Brewing');
+const scuttlebuttBrewing = squarespace('Scuttlebutt Brewing', 'https://www.scuttlebuttbrewing.com', '/events', 'Scuttlebutt Brewing', /^clos(?:ed|ing)\b/i);
 
 const CFFI = new URL('./cffi-fetch.py', import.meta.url).pathname;
 async function fetchText(url, label, { walled = false } = {}) {

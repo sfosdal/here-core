@@ -204,3 +204,10 @@ test('parseSquarespaceEvents pins a room\'s own calendar to its row when asked',
   assert.equal(parseSquarespaceEvents(data, { base: 'https://www.scuttlebuttbrewing.com', venue: 'Scuttlebutt Brewing' })[0].venue, 'Scuttlebutt Brewing');
   assert.equal(parseSquarespaceEvents(data, { base: 'https://www.scuttlebuttbrewing.com' })[0].venue, 'Taproom');
 });
+
+test('parseSquarespaceEvents: drop leaves out notices that are not events', () => {
+  const at = Date.UTC(2027, 0, 5, 3, 0);
+  const data = { upcoming: [{ title: 'Closing @ 5pm today', startDate: at }, { title: 'Closing Early For Private Event', startDate: at }, { title: 'Closed for the holiday', startDate: at }, { title: 'Trivia Night', startDate: at }, { title: 'Season Closer Party', startDate: at }] };
+  const rows = parseSquarespaceEvents(data, { base: 'https://www.scuttlebuttbrewing.com', venue: 'Scuttlebutt Brewing', drop: /^clos(?:ed|ing)\b/i });
+  assert.deepEqual(rows.map((e) => e.title), ['Trivia Night', 'Season Closer Party']);
+});

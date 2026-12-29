@@ -221,7 +221,7 @@
       url: 'https://albertarosetheatre.com/calendar/',
       icon: 'marks/venues/albertarosetheatre.com.png',
       tm: { id: 'KovZpa4spe', match: 'alberta rose', fallbackUrl: 'https://albertarosetheatre.com/calendar/', secondary: true },
-      feed: { kind: 'cards', url: 'https://albertarosetheatre.com/calendar/', item: /class\s*=\s*"col-12 eventWrapper rhpSingleEvent/, title: /<a id\s*=\s*"eventTitle" class="url" href="([^"]*)"[^>]*>\s*<h2[^>]*>\s*([\s\S]*?)\s*<\/h2>/, when: /singleEventDate[^>]*>\s*([^<]*?)\s*<(?:[\s\S]*?<span[^>]*rhp-event__time-text--list[^>]*>\s*(?:[^<]*?(?=Show\s*:))?(Show\s*:\s*[^<]*|[^<]*))?/ },
+      feed: { kind: 'cards', url: 'https://albertarosetheatre.com/calendar/', item: /class\s*=\s*"col-12 eventWrapper rhpSingleEvent[^"]*--list/, title: /<a id\s*=\s*"eventTitle" class="url" href="([^"]*)"[^>]*>\s*<h2[^>]*>\s*([\s\S]*?)\s*<\/h2>/, when: /singleEventDate[^>]*>\s*([^<]*?)\s*<(?:[\s\S]*?<span[^>]*rhp-event__time-text--list[^>]*>\s*(?:[^<]*?(?=Show\s*:))?(Show\s*:\s*[^<]*|[^<]*))?/ },
       alias: /alberta rose/i,
     },
     'Siren Theater': {

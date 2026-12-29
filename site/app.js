@@ -3518,9 +3518,10 @@
 
   function fitFooter() {
     var inner = document.querySelector('.foot-inner');
-    inner.classList.remove('is-tight', 'is-tighter');
+    inner.classList.remove('is-tight', 'is-tighter', 'is-tightest');
     if (inner.scrollWidth > inner.clientWidth + 1) inner.classList.add('is-tight');
     if (inner.scrollWidth > inner.clientWidth + 1) inner.classList.add('is-tighter');
+    if (inner.scrollWidth > inner.clientWidth + 1) inner.classList.add('is-tightest');
   }
   fitFooter();
   window.addEventListener('resize', fitFooter);

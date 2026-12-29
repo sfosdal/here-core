@@ -49,7 +49,7 @@ function decodeEntities(s) {
   });
 }
 
-export function parseSquarespaceEvents(data, { base, fallbackVenue = 'Everett', venue } = {}) {
+export function parseSquarespaceEvents(data, { base, fallbackVenue = 'Everett', venue, drop } = {}) {
   const tz = data?.website?.timeZone || 'America/Los_Angeles';
   const fmtDate = new Intl.DateTimeFormat('sv-SE', { timeZone: tz, dateStyle: 'short' });
   const fmtTime = new Intl.DateTimeFormat('sv-SE', { timeZone: tz, timeStyle: 'medium' });
@@ -57,9 +57,11 @@ export function parseSquarespaceEvents(data, { base, fallbackVenue = 'Everett', 
   for (const it of data?.upcoming || []) {
     if (!Number.isFinite(it.startDate)) continue;
     const start = new Date(it.startDate);
+    const title = decodeEntities(it.title || '').replace(/\s+/g, ' ').trim();
+    if (drop && drop.test(title)) continue;
     out.push({
       venue: venue || (it.location?.addressTitle || '').trim() || fallbackVenue,
-      title: decodeEntities(it.title || '').replace(/\s+/g, ' ').trim(),
+      title,
       date: fmtDate.format(start),
       time: fmtTime.format(start),
       url: it.fullUrl ? new URL(it.fullUrl, base).href : base,

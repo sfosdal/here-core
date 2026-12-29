@@ -716,6 +716,7 @@ footer .foot-link:hover { color: var(--ink-soft); }
 footer .foot-link, footer .share summary { font-family: var(--mono); font-size: .9rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
 footer .foot-link svg, footer .share summary svg:not(.chev) { width: 1.1rem; height: 1.1rem; color: var(--ink-bright); }
 footer .share summary .chev { color: var(--ink-bright); }
+.foot-inner.is-tightest, .foot-inner.is-tightest .foot-links { gap: .8rem; }
 .foot-inner.is-tight .foot-link span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .ad-page { max-width: 40rem; margin: 0 auto 4rem; padding: 0 1.25rem; }
 .ad-page h2 { font: 700 1.3rem/1.2 var(--body); margin: 1.6rem 0 .5rem; }

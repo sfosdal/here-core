@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tagsOf, STATIC_PER_VENUE, clock, staticAgenda, injectAgenda, injectVenuesLink, VENUES_LINK, buildPages, pickSets, SITEMAP_MIN, STATIC_ROWS,
+import { tagsOf, STATIC_PER_VENUE, clock, staticAgenda, injectAgenda, injectVenuesLink, VENUES_LINK, injectCrowdsLink, CROWDS_LINK, buildPages, pickSets, SITEMAP_MIN, STATIC_ROWS,
   utcOffset, isoStart, isoEnd, eventLd, pickEvents, jsonLd, sitemapXml, robotsTxt, injectLd, placeFor, injectMapLink, MAP_LINK, EVENT_CAP, localIso, longDate, injectUpdated, revisedDate, canonicalOf, noindexOf, stampRevised, gitDate } from './seo.mjs';
 
 const SEA = { city: 'Seattle', state: 'WA' };
@@ -279,4 +279,13 @@ test('guide pages in a neighborhood name it with its city', () => {
   const pages = buildPages(ROWS, { city: 'Seattle', state: 'WA' }, { today: '2026-11-20', city: TP, site: 'https://twinpeaks.here.events/', guides: { picks: true } });
   const crowds = pages.find((p) => p.path === 'big-crowds/').html;
   assert.ok(crowds.includes('the streets in Twin Peaks, Seattle:') && crowds.includes('<title>Big Crowds in Twin Peaks This Week'));
+});
+
+test('injectCrowdsLink: after Venues, once, and gone again when the city has no Big Crowds page', () => {
+  const page = `<div class="foot-links">\n  ${MAP_LINK}\n  ${VENUES_LINK}\n</div>`;
+  const on = injectCrowdsLink(page, true);
+  assert.ok(on.indexOf(VENUES_LINK) < on.indexOf(CROWDS_LINK) && on.includes('href="big-crowds/"') && on.includes('<span>Big Crowds</span>'));
+  assert.equal(injectCrowdsLink(on, true), on);
+  assert.equal(injectCrowdsLink(on, false), page);
+  assert.equal(injectCrowdsLink(`<div class="foot-links">\n  ${MAP_LINK}\n</div>`, true), `<div class="foot-links">\n  ${MAP_LINK}\n</div>`);
 });

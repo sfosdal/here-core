@@ -188,6 +188,12 @@ export function injectVenuesLink(html, on) {
   return on && stripped.includes(MAP_LINK) ? stripped.replace(MAP_LINK, `${MAP_LINK}\n  ${VENUES_LINK}`) : stripped;
 }
 
+export const CROWDS_LINK = '<a class="foot-link" id="crowdsLink" href="big-crowds/" title="The big events this week, the ones that fill the bars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 0 1 4 5.5"/></svg><span>Big Crowds</span></a>';
+export function injectCrowdsLink(html, on) {
+  const stripped = html.replace(/\s*<a class="foot-link" id="crowdsLink"[\s\S]*?<\/a>/, '');
+  return on && stripped.includes(VENUES_LINK) ? stripped.replace(VENUES_LINK, `${VENUES_LINK}\n  ${CROWDS_LINK}`) : stripped;
+}
+
 export const PAGE_ROWS = 150;
 
 export function tagsOf(html) {
@@ -385,7 +391,7 @@ export function main(siteDir = new URL('../site/', import.meta.url), today = new
   const guidesFile = new URL('../guides.json', siteDir);
   const made = existsSync(guidesFile) ? buildPages(events, place, { today, guides: JSON.parse(readFileSync(guidesFile, 'utf8')), built: built ? localIso(built) : '', has: (f) => existsSync(new URL(f, siteDir)), site, tags: tagsOf(read('index.html')) }) : [];
   for (const pg of made) { mkdirSync(new URL(pg.path, siteDir), { recursive: true }); writeFileSync(new URL(`${pg.path}index.html`, siteDir), pg.html); }
-  const home = injectVenuesLink(injectUpdated(injectMapLink(read('index.html')), built, { how }), made.length > 0);
+  const home = injectCrowdsLink(injectVenuesLink(injectUpdated(injectMapLink(read('index.html')), built, { how }), made.length > 0), made.some((pg) => pg.path === 'big-crowds/' && pg.sitemap));
   writeFileSync(new URL('index.html', siteDir), injectLd(injectAgenda(home, staticAgenda(events, today, CITY.defaultOff || [])), ld));
   const stamp = process.env.GITHUB_ACTIONS === 'true' || process.env.STAMP_REVISED === '1';
   const pages = [{ path: '', freq: 'daily', lastmod: built ? localIso(built).slice(0, 10) : today }];
