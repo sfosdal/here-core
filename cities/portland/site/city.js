@@ -145,7 +145,7 @@
       url: 'https://wonderballroom.com/events/',
       icon: 'marks/venues/wonderballroom.com.png',
       tm: { id: 'KovZpa9hBe', match: 'wonder ballroom', fallbackUrl: 'https://wonderballroom.com/events/', secondary: true },
-      feed: { kind: 'cards', url: 'https://wonderballroom.com/events/', item: /class\s*=\s*"col-12 eventWrapper rhpSingleEvent/, title: /<a id\s*=\s*"eventTitle" class="url" href="([^"]*)"[^>]*>\s*<h2[^>]*>\s*([\s\S]*?)\s*<\/h2>/, when: /dateEvent text-uppercase">\s*([^<]*?)\s*<(?:[\s\S]*?<span[^>]*rhp-event__time-text--list[^>]*>\s*(?:[^<]*?(?=Show\s*:))?(Show\s*:\s*[^<]*|[^<]*))?/, place: /class="[^"]*venueLink"[^>]*>([^<]*)</, venues: /wonder ballroom/i },
+      feed: { kind: 'cards', url: 'https://wonderballroom.com/events/', item: /class\s*=\s*"col-12 eventWrapper rhpSingleEvent/, title: /<a id\s*=\s*"eventTitle" class="url" href="([^"]*)"[^>]*>\s*<h2[^>]*>\s*([\s\S]*?)\s*<\/h2>/, when: /singleEventDate[^>]*>\s*([^<]*?)\s*<(?:[\s\S]*?<span[^>]*rhp-event__time-text--list[^>]*>\s*(?:[^<]*?(?=Show\s*:))?(Show\s*:\s*[^<]*|[^<]*))?/, place: /id\s*=\s*"eventTitle" class="url" href="[^"]*\/event\/[^"\/]+\/([^"\/]+)\//, venues: /^wonder-ballroom$/, drop: /moved to/i },
       alias: /wonder ballroom/i,
     },
     'Aladdin Theater': {

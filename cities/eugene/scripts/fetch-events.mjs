@@ -39,56 +39,8 @@ async function whirledPies() {
   return evs;
 }
 
-const JAZZ_URL = 'https://www.thejazzstation.org/';
-export function parseJazzStation(html) {
-  const toks = [];
-  for (const m of String(html || '').matchAll(/<a [^>]*href="(https?:\/\/[^"]*calendar#!event\/(\d{4})\/(\d{1,2})\/(\d{1,2})\/[^"]+)"[^>]*>([\s\S]*?)<\/a>|<(h6|p)\b[^>]*>([\s\S]*?)<\/\6>/g)) {
-    if (m[1]) toks.push({ kind: 'link', url: m[1], date: `${m[2]}-${m[3].padStart(2, '0')}-${m[4].padStart(2, '0')}`, text: htmlText(m[5]) });
-    else { const text = htmlText(m[7]); if (text) toks.push({ kind: m[6], text }); }
-  }
-  const fragment = (t) => /^\d{1,2}$|^(st|nd|rd|th)$|^(january|february|march|april|may|june|july|august|september|october|november|december)$/i.test(t);
-  const dayLine = (t) => /^(mon|tue|wed|thu|fri|sat|sun)\w*\s*[·•]\s*[A-Za-z]{3,9}\.?\s+\d{1,2}$/i.test(t);
-  const titleCase = (t) => t.toLowerCase().replace(/(^|\s|-)([a-z])/g, (_, a, b) => a + b.toUpperCase());
-  const out = []; const seen = new Map();
-  for (let i = 0; i < toks.length; i++) {
-    const L = toks[i]; if (L.kind !== 'link') continue;
-    let title = '';
-    for (let j = i + 1; j < toks.length && toks[j].kind !== 'link'; j++) {
-      if (toks[j].kind === 'p' && dayLine(toks[j].text)) { const h = toks.slice(j + 1).find((t) => t.kind !== 'p'); if (h && h.kind === 'h6') title = h.text; break; }
-    }
-    if (!title) {
-      const caps = [];
-      for (let j = i - 1; j >= 0 && toks[j].kind !== 'link'; j--) {
-        const t = toks[j];
-        if (t.kind === 'h6' && !fragment(t.text)) { title = t.text; break; }
-        if (t.kind === 'p' && /^[A-Z][A-Z .'&-]+$/.test(t.text) && t.text.length < 40) caps.unshift(t.text);
-      }
-      if (!title && caps.length) title = titleCase(caps.join(' '));
-    }
-    if (!title && i > 0 && toks[i - 1].kind === 'link' && toks[i - 1].date === L.date) title = seen.get(toks[i - 1].url) || '';
-    if (!title) continue;
-    const c = /(\d{1,2})(?::(\d{2}))?\s*([AP])M\b/i.exec(L.text);
-    const time = c ? `${String((Number(c[1]) % 12) + (c[3].toUpperCase() === 'P' ? 12 : 0)).padStart(2, '0')}:${c[2] || '00'}` : '';
-    const key = `${L.url}|${time}`;
-    if (seen.has(L.url) && !time) continue;
-    seen.set(L.url, title);
-    if (out.some((e) => `${e.url}|${e.time}` === key)) continue;
-    const ev = { venue: 'The Jazz Station', title, date: L.date, time, url: L.url, type: 'concert' };
-    if (/sold out/i.test(L.text)) ev.soldOut = true;
-    out.push(ev);
-  }
-  return out;
-}
-async function jazzStation() {
-  const res = await fetch(JAZZ_URL, { headers: { 'User-Agent': BROWSER_UA, Accept: 'text/html' } });
-  if (!res.ok) throw new Error(`Jazz Station HTTP ${res.status}`);
-  const evs = parseJazzStation(await res.text());
-  console.log(`The Jazz Station: ${evs.length} shows`);
-  return evs;
-}
-
 await build({
   feedUrl: 'https://eugene.here.events/events.json',
   archiveUrl: 'https://raw.githubusercontent.com/sfosdal/here-core/refs/heads/archive/eugene/events-archive.json',
-  primary: (s) => [...s.tmFirst, whirledPies, jazzStation, ...s.feedsFirst],
+  primary: (s) => [...s.tmFirst, whirledPies, ...s.feedsFirst],
 });

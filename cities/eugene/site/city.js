@@ -150,6 +150,7 @@
       color: '#86dcea',
       url: 'https://www.thejazzstation.org/shows',
       icon: 'marks/venues/thejazzstation.org.jpg',
+      feed: { kind: 'cards', url: 'https://www.thejazzstation.org/', item: /role="listitem"/, title: /(?=[\s\S]*?href="([^"]*#!event\/[^"]*)")[\s\S]*?<h2[^>]*>([\s\S]*?)<\/h2>/, when: /<p\b[^>]*>((?:(?!<\/p>)[\s\S])*?\|(?:(?!<\/p>)[\s\S])*?[AP]M(?:(?!<\/p>)[\s\S])*?)<\/p>/ },
       alias: /jazz station/i,
     },
     'Very Little Theatre': {

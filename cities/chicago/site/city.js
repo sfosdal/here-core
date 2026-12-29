@@ -369,8 +369,7 @@
       url: 'https://ramovachicago.com/calendar',
       icon: 'marks/venues/ramovachicago.com.png',
       tm: { id: 'KovZ917ARPG', match: 'ramova', fallbackUrl: 'https://ramovachicago.com/calendar', exclude: /vip upgrade|early entry/i, secondary: true },
-      feed: { kind: 'cards', url: 'https://www.ramovachicago.com/',
-        item: /role="listitem" class="ca-info w-dyn-item"/, title: /<a href="([^"]+)"[^>]*class="cal-container-2[\s\S]*?class="b-show-2">([^<]*)</, when: /class="b-venue-2 date">([A-Z][a-z]{2} \d{1,2})<(?:[\s\S]*?DOOR time:<\/p><p class="b-venue-2 date">([^<]*)<)?/ },
+      feed: { kind: 'jsonld', utc: true, url: 'https://ramovachicago.com/calendar', at: /ramova/i },
       alias: /ramova/i,
     },
     'Reggies': {
