@@ -4753,6 +4753,28 @@
     "checked": "2026-12-27T22:14:43.659Z",
     "from": 34.28
    }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-28/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "David Yamasaki & Friends 'A Christmas Wish'",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/david-yamasaki-friends-a-blue-note-hawaii-tickets/14448634",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:15:51.874Z",
+    "from": 34.28
+   }
   }
  ]
 }
