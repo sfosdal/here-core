@@ -9023,6 +9023,22 @@
    "time": "21:30",
    "url": "https://www.eddiesattic.com/event/mothers-finest-9/",
    "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "John Oliver Live",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://foxtheatre.evenue.net/events/OLI",
+   "type": "arts"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Eddie’s Attic Songwriters Open Mic Night",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "url": "https://www.eddiesattic.com/event/eddies-attic-songwriters-open-mic-night-137/",
+   "type": "concert"
   }
  ]
 }
