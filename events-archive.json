@@ -8626,6 +8626,51 @@
     "checked": "2026-12-27T22:14:39.525Z",
     "from": 30.55
    }
+  },
+  {
+   "venue": "Snapdragon Stadium",
+   "title": "The Onion Holiday Bowl:  Arizona Vs Duke",
+   "date": "2026-12-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-onion-holiday-bowl-arizona-vs-san-diego-california-12-28-2026/event/0A00650CB198BC04",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T22:40:48.095Z",
+    "from": 65.24
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-28",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-28",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Steely Damned 2 - Holiday Show",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/the-steely-damned-2-belly-up-tickets/15000833",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T00:45:29.243Z"
+   },
+   "soldOut": true
   }
  ]
 }
