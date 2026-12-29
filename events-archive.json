@@ -13121,6 +13121,29 @@
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Zack’s Open Mic",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/zacks-open-mic-45/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Monday Night Bingo!",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/monday-night-bingo-41/",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Disco Dom (18+ Event)",
+   "date": "2026-12-28",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/"
   }
  ]
 }
