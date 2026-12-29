@@ -892,6 +892,20 @@
    "time": "19:30:00",
    "url": "https://www.ticketmaster.com/for-kids-from-1-to-92-appleton-wisconsin-12-23-2026/event/070064F6D93F78DF",
    "type": "concert"
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "UW-Oshkosh BSN Winter Classic",
+   "date": "2026-12-28",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/uwoshkosh-bsn-winter-classic-oshkosh-wisconsin-12-28-2026/event/07006572A42840B4",
+   "type": "concert",
+   "tickets": {
+    "box": 4974,
+    "resale": 0,
+    "checked": "2026-12-27T22:42:31.395Z",
+    "from": 18
+   }
   }
  ]
 }
