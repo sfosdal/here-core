@@ -1191,6 +1191,14 @@
    "time": "21:00",
    "url": "https://www.ticketweb.com/event/silver-ticket-karaoke-bourbon-theatre-tickets/15099623",
    "type": "concert"
+  },
+  {
+   "venue": "Zoo Bar",
+   "title": "Emily Bass and The Near Miracle",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "url": "https://zoobar.com/",
+   "type": "concert"
   }
  ]
 }
