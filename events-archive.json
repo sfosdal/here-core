@@ -16396,10 +16396,10 @@
    "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-28-2026/event/0F00651CD9C637DC",
    "type": "arts",
    "tickets": {
-    "box": null,
-    "resale": 0,
-    "checked": "2026-12-23T09:46:37.241Z",
-    "from": 61.6
+    "box": 64,
+    "resale": 9,
+    "checked": "2026-12-29T02:19:40.618Z",
+    "from": 50
    }
   }
  ]
