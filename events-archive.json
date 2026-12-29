@@ -5349,6 +5349,29 @@
     "checked": "2026-12-27T23:30:43.341Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Womens Basketball vs. Harvard Crimson Womens Basketball",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Antone's",
+   "title": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
+   "date": "2026-12-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-28-2026/event/3A00654C1BEE8A08",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 80,
+    "resale": 0,
+    "checked": "2026-12-27T22:53:11.838Z",
+    "from": 86.5
+   }
   }
  ]
 }
