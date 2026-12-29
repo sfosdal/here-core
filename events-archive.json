@@ -7484,6 +7484,83 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea03af8723ec00012e16cc",
    "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-28",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-ft-lauderdale-florida-12-28-2026/event/0D0064D7E142E693",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:41:08.139Z",
+    "from": 51.92
+   }
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Women's Basketball vs. Bethune-Cookman Wildcats",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-womens-basketball-vs-bethunecookman-coral-gables-florida-12-28-2026/event/0D0065376D4C2A26",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:41:28.204Z",
+    "from": 5.75
+   }
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Nashville Predators",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-ft-lauderdale-florida-12-28-2026/event/0D0064D7E148E6A2",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:41:48.277Z",
+    "from": 51.92
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Maroon 5",
+   "date": "2026-12-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/maroon-5-hollywood-florida-12-28-2026/event/0D006532A1F78D5A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:42:08.524Z",
+    "from": 227.35
+   }
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Wrapped Up ft. Adora",
+   "date": "2026-12-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b12e7b07e0376000153e68a",
+   "type": "concert"
   }
  ]
 }
