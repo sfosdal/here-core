@@ -7479,6 +7479,45 @@
     "checked": "2026-12-27T23:31:03.526Z",
     "from": 32.08
    }
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-12-28",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Craftacular! (Mill Creek)",
+   "date": "2026-12-28",
+   "time": "13:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ad6ae6711bbf300684c9e6c"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Community Kitchen Dinner",
+   "date": "2026-12-28",
+   "time": "16:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4930"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Cornhole",
+   "date": "2026-12-28",
+   "time": "17:30:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/cornhole-zjyaf-ll8nm-8xmyb-k4f4c-mraxf-ftgft-4r9gl-2phah-cp6dt-a37nt-w2re7",
+   "type": "bar"
+  },
+  {
+   "venue": "El Sid",
+   "title": "Blues Night at El Sid",
+   "date": "2026-12-28",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/84yd8bbxxkbm754-3z2r7-dl9by-64ebm-r88e7-4ddxt-wzzjc-y7dr5-zj4zh-mdabh-f6np6-alcxh-c69j4-cmabx",
+   "type": "bar"
   }
  ]
 }
