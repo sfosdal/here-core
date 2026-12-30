@@ -5126,6 +5126,46 @@
    "type": "arts",
    "status": "cancelled",
    "statusSince": "2026-11-12T18:43:27.544Z"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Spafford",
+   "date": "2026-12-29",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/spafford-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Kwik Trip Holiday Face-Off presented by Toyota",
+   "date": "2026-12-29",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/kwik-trip-holiday-faceoff-presented-by-milwaukee-wisconsin-12-29-2026/event/070064BAE0295E52",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:51:14.387Z",
+    "from": 27
+   }
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "The Unauthorized Hallmark(ish) Parody Musical",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-musical-milwaukee-wisconsin-12-29-2026/event/070064F4A0C02576",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-11-12T18:43:27.544Z"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
   }
  ]
 }
