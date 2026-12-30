@@ -9039,6 +9039,73 @@
    "time": "19:30",
    "url": "https://www.eddiesattic.com/event/eddies-attic-songwriters-open-mic-night-137/",
    "type": "concert"
+  },
+  {
+   "venue": "Gateway Center Arena",
+   "title": "College Park Skyhawks vs. Capital City Go-Go",
+   "date": "2026-12-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/college-park-skyhawks-vs-capital-city-college-park-georgia-12-29-2026/event/0E00651BD86F8CE3",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:45:32.843Z",
+    "from": 14.05
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Duke Jones: Hell, I don’t mind",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://www.eddiesattic.com/event/duke-jones-hell-i-dont-mind/",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "The Listening Xperience - 1 Year Anniversary",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/the-listening-xperience-1-year-anniversary-december-29-2026-802987",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Chicago Bulls",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-chicago-bulls-atlanta-georgia-12-29-2026/event/0E00650592745298",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:45:53.006Z",
+    "from": 42.1
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-greenville-swamp-rabbits-duluth-georgia-12-29-2026/event/0E0064C3DA5D25A5",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:46:13.126Z",
+    "from": 23.95
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Blue Ridge Poets Night: From Atlanta to Nashville",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "url": "https://www.eddiesattic.com/event/blue-ridge-poets-night-from-atlanta-to-nashville/",
+   "type": "concert"
   }
  ]
 }
