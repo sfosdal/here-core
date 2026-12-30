@@ -7561,6 +7561,101 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6b12e7b07e0376000153e68a",
    "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-29",
+   "time": "13:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-29",
+   "time": "14:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-29",
+   "time": "15:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-29",
+   "time": "16:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Holiday Family Ball",
+   "date": "2026-12-29",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/holiday-family-ball-ft-lauderdale-florida-12-29-2026/event/0D00654DCBF79DE4",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:44:32.254Z",
+    "from": 60.66
+   }
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Men's Basketball vs. North Carolina State Wolfpack",
+   "date": "2026-12-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-mens-basketball-vs-north-coral-gables-florida-12-29-2026/event/0D0065478FBE4A2A",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ACC Network"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:44:52.489Z",
+    "from": 11.5
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Maroon 5",
+   "date": "2026-12-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/maroon-5-hollywood-florida-12-29-2026/event/0D006532A41B91DA",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:45:12.653Z",
+    "from": 227.35
+   }
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "COUNTDOWN ft. Trevor Oldroyd",
+   "date": "2026-12-29",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b12f16982f23b0001d29d12",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Polo & Pan",
+   "date": "2026-12-29",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea47528723ec0001205ac2",
+   "type": "concert"
   }
  ]
 }
