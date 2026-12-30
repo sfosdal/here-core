@@ -11715,6 +11715,79 @@
     42.4606,
     -83.1346
    ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Gothenburg Mixed Doubles Cup — Gothenburg, Sweden",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9966",
+   "type": "sports",
+   "date": "2026-12-29",
+   "time": ""
+  },
+  {
+   "venue": "Midwest",
+   "title": "Intro to Curling — Ferndale, MI",
+   "date": "2026-12-29",
+   "time": "09:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "expo",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Ice Prep (Holiday Spiel) — Hartland, WI",
+   "date": "2026-12-29",
+   "time": "14:00",
+   "url": "https://kmcurlingclub.com/event/ice-prep-holiday-sp/",
+   "type": "sports",
+   "place": "Hartland, WI",
+   "geo": [
+    43.105,
+    -88.342
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Holiday Spiel — Hartland, WI",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "url": "https://kmcurlingclub.com/event/holiday-spiel/",
+   "type": "sports",
+   "place": "Hartland, WI",
+   "geo": [
+    43.105,
+    -88.342
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Group Event/Try Curling Availability",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "expo",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Laurel, MD",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://curldc.org/",
+   "type": "expo",
+   "place": "Laurel, MD",
+   "geo": [
+    39.0984,
+    -76.8485
+   ]
   }
  ]
 }
