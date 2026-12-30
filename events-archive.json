@@ -1963,6 +1963,14 @@
    "time": "18:00:00",
    "url": "https://firstinterstatecenter.org/events/upcoming-events/",
    "type": "arts"
+  },
+  {
+   "venue": "Spokane Arena",
+   "title": "Spokane Chiefs vs. Wenatchee Wild",
+   "date": "2026-12-29",
+   "time": "19:05:00",
+   "url": "https://www.spokanearena.com/events",
+   "type": "sports"
   }
  ]
 }
