@@ -8671,6 +8671,80 @@
     "checked": "2026-12-27T00:45:29.243Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-29",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-29",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "San Diego State Aztecs Women's Basketball vs Point Loma",
+   "date": "2026-12-29",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/san-diego-state-aztecs-womens-basketball-san-diego-california-12-29-2026/event/0A006553C98DA0B0",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:43:31.754Z",
+    "from": 11.8
+   }
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/elf-the-musical-touring-san-diego-california-12-29-2026/event/0A0064DE7B123C3D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:18:10.335Z",
+    "from": 52.47
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-jinkx-dela-holiday-show-san-diego-california-12-29-2026/event/0A0064DBD6C4B032",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T22:44:12.054Z",
+    "from": 71.55
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Steel Pulse - Reggae Against Racism Tour",
+   "date": "2026-12-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382744",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-28T23:07:47.238Z"
+   },
+   "soldOut": true
   }
  ]
 }
