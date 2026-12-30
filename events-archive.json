@@ -2215,6 +2215,62 @@
     "checked": "2026-12-20T21:03:53.611Z",
     "from": 30
    }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - All Sessions Pass",
+   "date": "2026-12-29",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-all-sessions-pass-la-crosse-wisconsin-12-29-2026/event/07006589BA259C26",
+   "type": "sports",
+   "tickets": {
+    "box": 6937,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:24.282Z",
+    "from": 40
+   }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - Session 1",
+   "date": "2026-12-29",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-session-1-la-crosse-wisconsin-12-29-2026/event/07006589BA0E9BFA",
+   "type": "sports",
+   "tickets": {
+    "box": 7882,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:27.653Z",
+    "from": 12
+   }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - Sessions 1 & 2",
+   "date": "2026-12-29",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-sessions-1-2-la-crosse-wisconsin-12-29-2026/event/07006589BA059BE9",
+   "type": "sports",
+   "tickets": {
+    "box": 7743,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:30.597Z",
+    "from": 24
+   }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - Session 2",
+   "date": "2026-12-29",
+   "time": "19:15:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-session-2-la-crosse-wisconsin-12-29-2026/event/07006589BA0A9BEF",
+   "type": "sports",
+   "tickets": {
+    "box": 8000,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:33.547Z",
+    "from": 12
+   }
   }
  ]
 }
