@@ -13144,6 +13144,114 @@
    "date": "2026-12-28",
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-29",
+   "time": "14:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-29",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presented-by-rosemont-illinois-12-29-2026/event/040065047F4639A8",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:46:33.374Z",
+    "from": 49.15
+   }
+  },
+  {
+   "venue": "Reggies",
+   "title": "South Loop Stand Up",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://www.reggieslive.com/show/south-loop-stand-up-50/",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Blackhawks vs. Vegas Golden Knights",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-blackhawks-vs-vegas-golden-knights-chicago-illinois-12-29-2026/event/040064F0908878D4",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CHSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T22:46:53.568Z",
+    "from": 118.75
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Credit Union 1 Arena",
+   "title": "UIC Flames Women's Basketball v Evansville",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/uic-flames-womens-basketball-v-evansville-chicago-illinois-12-29-2026/event/04006545BFE0A961",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:47:13.756Z",
+    "from": 15.3
+   }
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Allstate Arena",
+   "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presented-by-rosemont-illinois-12-29-2026/event/040065047F5739D1",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-27T22:49:48.533Z",
+    "from": 49.15
+   }
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Neptune's Core",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "url": "https://lh-st.com/shows/12-29-2026-neptunes-core/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Tipsy Tuesday w/ Mr. Blotto",
+   "date": "2026-12-29",
+   "time": "20:30",
+   "url": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-217/",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Gorgon City - Ages 18+",
+   "date": "2026-12-29",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
   }
  ]
 }
