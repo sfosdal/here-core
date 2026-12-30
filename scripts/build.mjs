@@ -183,6 +183,7 @@ export async function build(cfg = {}) {
   if (!emptyListGate(fresh, today, cfg.gateSources ? cfg.gateSources(sources.length, secondary.length) : nSources)) process.exit(1);
 
   const cleanArchive = (d) => dropAddOns((Array.isArray(d) ? d : (d.events || []))
+    .filter((e) => !(cfg.archiveDrop && cfg.archiveDrop(e)))
     .map((e) => (cfg.archiveRow ? cfg.archiveRow(e) : e))
     .filter((e) => cfg.church === false || !isChurch(e))
     .map(norm)
