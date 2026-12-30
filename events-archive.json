@@ -5372,6 +5372,42 @@
     "checked": "2026-12-27T22:53:11.838Z",
     "from": 86.5
    }
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Mens Basketball vs. East Texas A&M Lions Mens Basketball",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SECN+"
+    ]
+   }
+  },
+  {
+   "venue": "Antone's",
+   "title": "Benny Turner Album Release & Freddie King Celebration",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/benny-turner-album-release-freddie-king-austin-texas-12-29-2026/event/3A00655540470F53",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 354,
+    "resale": 0,
+    "checked": "2026-12-27T22:53:14.232Z",
+    "from": 19.5
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Temptations",
+   "date": "2026-12-29",
+   "time": "19:30:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
   }
  ]
 }
