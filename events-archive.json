@@ -6948,6 +6948,58 @@
    "time": "19:30",
    "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-live-stream/alberta-rose-theatre/portland-oregon/",
    "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Kat Edmonson",
+   "date": "2026-12-29",
+   "time": "",
+   "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-29",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280449-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Kat Edmonson",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Jet Black Pearl",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279777-jet-black-pearl",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. Brooklyn Nets",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-brooklyn-nets-portland-oregon-12-29-2026/event/0F0065049D048F1D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "KUNP 16",
+     "BlazerVision"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-27T22:50:31.459Z"
+   },
+   "soldOut": true
   }
  ]
 }
