@@ -1199,6 +1199,30 @@
    "time": "17:00",
    "url": "https://zoobar.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Zoo Bar",
+   "title": "Basil & Gina Lee Holiday Show",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "url": "https://zoobar.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Womens Basketball vs. Washington Huskies Womens Basketball",
+   "date": "2026-12-29",
+   "time": "19:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Zoo Bar",
+   "title": "Shake a Tail Feather Tuesday",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "url": "https://zoobar.com/",
+   "type": "concert"
   }
  ]
 }
