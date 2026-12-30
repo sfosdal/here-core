@@ -28111,7 +28111,8 @@
    "date": "2026-12-29",
    "time": "19:30:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
-   "type": "arts"
+   "type": "arts",
+   "soldOut": true
   },
   {
    "venue": "Tractor Tavern",
