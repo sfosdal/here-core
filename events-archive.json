@@ -2497,6 +2497,22 @@
    "time": "19:00",
    "url": "https://barrymorelive.com/event/guys-on-ice-dec-28/",
    "type": "concert"
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Womens Basketball vs. USC Trojans Womens Basketball",
+   "date": "2026-12-29",
+   "time": "14:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Guys On Ice",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "url": "https://barrymorelive.com/event/guys-on-ice-dec-29/",
+   "type": "concert"
   }
  ]
 }
