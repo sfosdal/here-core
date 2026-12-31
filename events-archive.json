@@ -9106,6 +9106,53 @@
    "time": "21:00",
    "url": "https://www.eddiesattic.com/event/blue-ridge-poets-night-from-atlanta-to-nashville/",
    "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Goldpine",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://www.eddiesattic.com/event/goldpine/",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "4th Annual NYE Eve Bash with Parasolace, Villarreal, Sweet Lotus, and Melody Kiser (of Hey Dreamer)",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/4th-annual-nye-eve-bash-december-30-2026-742812",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Gateway Center Arena",
+   "title": "College Park Skyhawks vs. Capital City Go-Go",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/college-park-skyhawks-vs-capital-city-college-park-georgia-12-30-2026/event/0E00651BD8738CF1",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:11:05.621Z",
+    "from": 14.05
+   }
+  },
+  {
+   "venue": "McCamish Pavilion",
+   "title": "Georgia Tech Yellow Jackets Mens Basketball vs. Duke Blue Devils Mens Basketball",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://ramblinwreck.com/sports/m-baskbl/schedule/",
+   "type": "sports"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Trina Meade & Co: Shut’em Down!",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "url": "https://www.eddiesattic.com/event/trina-meade-co-shutem-down/",
+   "type": "concert"
   }
  ]
 }
