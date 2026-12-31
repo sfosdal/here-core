@@ -2271,6 +2271,56 @@
     "checked": "2026-12-29T03:33:33.547Z",
     "from": 12
    }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - Session 3",
+   "date": "2026-12-30",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-session-3-la-crosse-wisconsin-12-30-2026/event/07006589BA1F9C1F",
+   "type": "sports",
+   "tickets": {
+    "box": 7995,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:36.681Z",
+    "from": 12
+   }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - Sessions 3 & 4",
+   "date": "2026-12-30",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-sessions-3-4-la-crosse-wisconsin-12-30-2026/event/07006589BA139C0B",
+   "type": "sports",
+   "tickets": {
+    "box": 7989,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:39.144Z",
+    "from": 26
+   }
+  },
+  {
+   "venue": "La Crosse Center",
+   "title": "Bi-State Classic - Session 4",
+   "date": "2026-12-30",
+   "time": "16:15:00",
+   "url": "https://www.ticketmaster.com/bistate-classic-session-4-la-crosse-wisconsin-12-30-2026/event/07006589BA1A9C15",
+   "type": "sports",
+   "tickets": {
+    "box": 7994,
+    "resale": 0,
+    "checked": "2026-12-29T03:33:42.369Z",
+    "from": 14
+   }
+  },
+  {
+   "venue": "RCU Theatre",
+   "title": "Mannheim Steamroller",
+   "date": "2026-12-30",
+   "time": "18:30:00",
+   "url": "https://www.pablocenter.org/events/",
+   "type": "concert"
   }
  ]
 }
