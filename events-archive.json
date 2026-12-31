@@ -9360,6 +9360,87 @@
    "time": "19:00:00",
    "url": "https://www.ticketweb.com/event/the-twins-dueling-pianos-show-blue-note-hawaii-tickets/14312764",
    "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-30/",
+   "type": "community"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Winter Break At HKM",
+   "date": "2026-12-30",
+   "time": "09:00",
+   "url": "https://kingsshops.com/event/winter-break-at-hkm/",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-30",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-30",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-30/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-30-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-30",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "Lance orillo",
+   "date": "2026-12-30",
+   "time": "18:30",
+   "url": "https://hbsocialclub.com/event/lance-orillo/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "WAR",
+   "date": "2026-12-30",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/war-blue-note-hawaii-tickets/14958343",
+   "type": "concert",
+   "soldOut": true
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "John Cruz Island Style Series",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/john-cruz-island-style-series-dec-30-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "WAR",
+   "date": "2026-12-30",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/war-blue-note-hawaii-tickets/14958353",
+   "type": "concert"
   }
  ]
 }
