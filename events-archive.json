@@ -7656,6 +7656,49 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea47528723ec0001205ac2",
    "type": "concert"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Buffalo Sabres",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slavas Snowshow",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/slavas-snowshow-ft-lauderdale-florida-12-30-2026/event/0D00652F8D144823",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:10:45.373Z",
+    "from": 100.3
+   }
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Ben UFO",
+   "date": "2026-12-30",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af76f74fd864c00010f921a",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Jamie xx + Avalon Emerson",
+   "date": "2026-12-30",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea28be1652850001aa993f",
+   "type": "concert"
   }
  ]
 }
