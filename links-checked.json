@@ -44,20 +44,21 @@
   "https://www.cocacolamusichall.com/events/detail/karen-espinosa": "2026-12-30",
   "https://www.cocacolamusichall.com/events/detail/la-familia-travieso": "2026-12-30",
   "https://www.cocacolamusichall.com/events/detail/le-lo-lai": "2026-12-30",
-  "https://www.cocacolamusichall.com/events/detail/santos-bravos": "2026-12-30"
+  "https://www.cocacolamusichall.com/events/detail/santos-bravos": "2026-12-30",
+  "https://www.pietix.com/standoperos-5to-aniversario": "2026-12-31"
  },
  "guard": {
-  "https://boletos.prticket.com/": "2026-12-27",
-  "https://bsnpr.com/": "2026-12-27",
-  "https://coliseodepuertorico.com/": "2026-12-27",
-  "https://ligapr.com/": "2026-12-27",
-  "https://pietix.com/": "2026-12-27",
-  "https://senadoresdesanjuan.com/": "2026-12-27",
-  "https://vivobeachclub.com/": "2026-12-27",
-  "https://www.bellasartescaguas.com/": "2026-12-27",
-  "https://www.bellasartescaguas.com/moner%C3%B3caf%C3%A9teatro": "2026-12-27",
-  "https://www.cba.pr.gov/": "2026-12-27",
-  "https://www.cocacolamusichall.com/": "2026-12-27",
-  "https://www.prconvention.com/": "2026-12-27"
+  "https://boletos.prticket.com/": "2026-12-31",
+  "https://bsnpr.com/": "2026-12-31",
+  "https://coliseodepuertorico.com/": "2026-12-31",
+  "https://ligapr.com/": "2026-12-31",
+  "https://senadoresdesanjuan.com/": "2026-12-31",
+  "https://vivobeachclub.com/": "2026-12-31",
+  "https://www.bellasartescaguas.com/": "2026-12-31",
+  "https://www.bellasartescaguas.com/moner%C3%B3caf%C3%A9teatro": "2026-12-31",
+  "https://www.cba.pr.gov/": "2026-12-31",
+  "https://www.cocacolamusichall.com/": "2026-12-31",
+  "https://www.pietix.com/": "2026-12-31",
+  "https://www.prconvention.com/": "2026-12-31"
  }
 }
