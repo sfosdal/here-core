@@ -13252,6 +13252,101 @@
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-30",
+   "time": "13:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wintrust Arena",
+   "title": "DePaul Blue Demons Mens Basketball vs. Seton Hall Pirates Mens Basketball",
+   "date": "2026-12-30",
+   "time": "15:00:00",
+   "url": "https://www.wintrustarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Cobra Lounge",
+   "title": "Gorilla Tuesday / The Raspberry Jams / Sweetie",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ac665aeede6160001764d97",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "United Center",
+   "title": "Chicago Bulls vs. Boston Celtics",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chicago-bulls-vs-boston-celtics-chicago-illinois-12-30-2026/event/0400650EE8C82C98",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:11:25.791Z",
+    "from": 233.7
+   }
+  },
+  {
+   "venue": "Chicago Shakespeare",
+   "title": "A Midsummer Night's Dream",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.chicagoshakes.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Epiphany Center for the Arts",
+   "title": "Anne & Mark Burnell’s Eve of the Eve: A Chicago Musical Tradition",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6abf29f0fcb08b000130127e",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Shreeve X Bernhard",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://www.reggieslive.com/show/shreeve-x-bernhard/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Greensky Bluegrass with Holly Bowling",
+   "date": "2026-12-30",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/greensky-bluegrass-with-holly-bowling-chicago-illinois-12-30-2026/event/040064EDD0E2DC6B",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:12:06.055Z",
+    "from": 58.25
+   }
+  },
+  {
+   "venue": "Spybar",
+   "title": "Eve of the Eve ft. Will Clarke",
+   "date": "2026-12-30",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aed4b4d45019d0001c0f336",
+   "type": "concert"
+  },
+  {
+   "venue": "Radius",
+   "title": "Beltran (18 and Over with Valid Government ID)",
+   "date": "2026-12-30",
+   "time": "22:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
   }
  ]
 }
