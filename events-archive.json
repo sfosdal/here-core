@@ -28129,6 +28129,193 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-29-2026/event/0F006537D0C3C86D",
    "type": "arts"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Sensory-Friendly Hours",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/sensory-hours/"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47971",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "KEXP",
+   "title": "Music's In Our Blood: KEXP Drive Tour",
+   "date": "2026-12-30",
+   "time": "09:00:00",
+   "url": "https://www.kexp.org/events/kexp-events/musics-in-our-blood-kexp-drive-tour-12-30/",
+   "end": "15:00:00"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-30",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-30",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51775"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-30",
+   "time": "12:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "15:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-30",
+   "time": "12:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "14:15:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Werwulf",
+   "date": "2026-12-30",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "movie": true,
+   "end": "14:45:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-30",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-30",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-30",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51776"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-30",
+   "time": "15:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "18:20:00"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Kat Edmonson - Have Your Merry Christmas With Me",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "url": "https://thetripledoor.net/event/6684094/774527528/kat-edmonson-have-your-merry-christmas-with-me",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Songs of Dreams ft. Fredy Andrés & The Essence",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/187940830/songs-of-dreams-ft-fredy-andr-s-the-essence",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-30-2026/event/0F00651CD9D7380D",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T02:20:40.809Z",
+    "from": 132.6
+   }
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Jenny Don't & The Spurs w/ Jesco Payne & The Pain Killers",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://app.opendate.io/e/jenny-don-t-the-spurs-w-jesco-payne-the-pain-killers-december-30-2026-781377",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Old Coast, Mike Frazier & the MF Band, Brenna Bruce",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b107bb5604b7c000155ba9e",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling Of The Holidays",
+   "date": "2026-12-30",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-30-2026/event/0F006537D0C9C872",
+   "type": "arts"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Dillon Francis",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "url": "https://calendar.thecrocodile.com/shows/dillon-francis-30-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest New Year's Eve Celebration: New Years at the Needle",
+   "date": "2026-12-30",
+   "time": "23:58:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-new-years-at-the-needle",
+   "type": "community"
   }
  ]
 }
