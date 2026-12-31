@@ -6784,6 +6784,54 @@
     "checked": "2026-12-27T22:50:31.459Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280441-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "New Year’s Eve with Beethoven’s Ninth",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://www.portland5.com/event/new-years-eve-beethovens-ninth",
+   "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Tony Smiley",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279778-tony-smiley",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "A Magical Cirque Christmas",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "High On Fire",
+   "date": "2026-12-30",
+   "time": "19:50:00",
+   "url": "http://roselandpdx.com/",
+   "type": "concert"
   }
  ]
 }
