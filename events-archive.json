@@ -2513,6 +2513,41 @@
    "time": "19:00",
    "url": "https://barrymorelive.com/event/guys-on-ice-dec-29/",
    "type": "concert"
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Guys On Ice",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://barrymorelive.com/event/guys-on-ice-dec-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Kohl Center",
+   "title": "Wisconsin Badgers Mens Basketball vs. Colorado State University Pueblo Mens Basketball",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.kohlcenter.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Lovb Madison v Lovb Austin",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lovb-madison-v-lovb-austin-madison-wisconsin-12-30-2026/event/07006557C1357F9C",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T08:15:51.324Z",
+    "from": 20.7
+   }
   }
  ]
 }
