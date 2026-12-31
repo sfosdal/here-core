@@ -4152,6 +4152,53 @@
    "time": "19:30:00",
    "url": "https://www.fabulousfox.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-30",
+   "time": "13:00:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-30",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-saint-louis-missouri-12-30-2026/event/06006518DECC3331",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-30T01:12:26.213Z",
+    "from": 47.6
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chaifetz Arena",
+   "title": "Saint Louis Billikens Women's Basketball vs. Saint Joseph's Women's Basketball",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/saint-louis-billikens-womens-basketball-vs-saint-louis-missouri-12-30-2026/event/0600654C3DAA0CFE",
+   "type": "sports"
+  },
+  {
+   "venue": "Enterprise Center",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-saint-louis-missouri-12-30-2026/event/06006518DEC5331A",
+   "type": "concert"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-30",
+   "time": "19:30:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
   }
  ]
 }
