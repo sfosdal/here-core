@@ -11788,6 +11788,109 @@
     39.0984,
     -76.8485
    ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Gothenburg Mixed Doubles Cup — Gothenburg, Sweden",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9966",
+   "type": "sports",
+   "date": "2026-12-30",
+   "time": ""
+  },
+  {
+   "venue": "South",
+   "title": "Southern Mixed Doubles Bonspiel — Charlotte, NC",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://charlottecurling.com/index.php",
+   "type": "sports",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Laurel, MD",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "url": "https://curldc.org/",
+   "type": "expo",
+   "place": "Laurel, MD",
+   "geo": [
+    39.0984,
+    -76.8485
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn To Curl — Ithaca, NY",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "url": "https://fingerlakescurling.org/calendar-event/learn-to-curl-123026/",
+   "type": "expo"
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Wednesday Night Veteran-Beginner — Racine, WI",
+   "date": "2026-12-30",
+   "time": "17:30",
+   "url": "https://racinecurlingclub.com/event/fall-wednesday-night-veteran-beginner/2026-12-30/",
+   "type": "expo",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Group Event/Try Curling Availability",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "expo",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Learn to Curl — Kalamazoo, MI",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "url": "https://kalamazoocurlingclub.com/index.php/component/eventbooking/learn-to-curls/learn-to-curl-12-30-2026",
+   "type": "expo",
+   "soldOut": true
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling — Traverse City, MI",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-wed-12-30-6pm/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Intro to Curling — Ferndale, MI",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "expo",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
   }
  ]
 }
