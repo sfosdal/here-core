@@ -7595,6 +7595,34 @@
     "checked": "2026-12-27T22:50:11.358Z",
     "from": 162.5
    }
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Alex Warren: Live in Las Vegas for New Year's Eve",
+   "date": "2026-12-30",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-30-2026/event/39006529C1AA5D7A",
+   "type": "concert",
+   "tickets": {
+    "box": 260,
+    "resale": 108,
+    "checked": "2026-12-30T01:13:30.070Z",
+    "from": 59
+   }
+  },
+  {
+   "venue": "PH Live",
+   "title": "Jeezy: The Legend of The Snowman",
+   "date": "2026-12-30",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jeezy-the-legend-of-the-snowman-las-vegas-nevada-12-30-2026/event/39006497FB78E7E5",
+   "type": "concert",
+   "tickets": {
+    "box": 84,
+    "resale": 93,
+    "checked": "2026-12-30T01:13:33.755Z",
+    "from": 1017.79
+   }
   }
  ]
 }
