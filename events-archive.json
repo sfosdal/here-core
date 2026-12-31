@@ -2610,6 +2610,20 @@
    "time": "19:30:00",
    "url": "https://www.theslowdown.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Mount Marty (S.D.)",
+   "date": "2026-12-30",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-mount-marty-omaha-nebraska-12-30-2026/event/060065379A7199D4",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:13:26.481Z",
+    "from": 19.13
+   }
   }
  ]
 }
