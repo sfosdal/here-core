@@ -1223,6 +1223,27 @@
    "time": "21:00",
    "url": "https://zoobar.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Pinnacle Bank Arena",
+   "title": "Nebraska Cornhuskers Mens Basketball vs. New Haven Chargers Mens Basketball",
+   "date": "2026-12-30",
+   "time": "13:00:00",
+   "url": "https://www.pinnaclebankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   }
+  },
+  {
+   "venue": "Zoo Bar",
+   "title": "Gabe with Pants",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "url": "https://zoobar.com/",
+   "type": "concert"
   }
  ]
 }
