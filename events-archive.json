@@ -8425,6 +8425,84 @@
     "checked": "2026-12-28T00:13:55.826Z",
     "from": 69.99
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Mike Finoia",
+   "date": "2026-12-30",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/mike-finoia",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Magic Ultimates",
+   "date": "2026-12-30",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/magic-ultimates-denver-colorado-12-30-2026/event/1E00655431D9AD46",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-28T00:16:23.360Z",
+    "from": 69.99
+   }
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "The Infamous Stringdusters - Night 1",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.bouldertheater.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Umphrey's McGee",
+   "date": "2026-12-30",
+   "time": "19:15",
+   "url": "https://www.axs.com/events/1635959/umphrey-s-mcgee-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "DeadPhish Orchestra w/ Gabe Mintz & the Sparrows **WEDNESDAY 12/30**",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/deadphish-orchestra-w-gabe-mintz-the-sparrows-wednesday-12-30/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Frankie & The Witch Fingers with Colfax Speed Queen + DJ Glueman (Sold Out)",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/frankie-the-witch-fingers-with-colfax-speed-queen/",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "The Infamous Stringdusters - 2 Nights! with Broken Compass Bluegrass (12/31 Only)",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://www.z2ent.com/events/detail/stringdusters-nye-2026-bt",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "NYE Merch Pop-Up & Mikey Thunder Birthday Party",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/nye-merch-pop-up-mikey-thunder-birthday-party/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
   }
  ]
 }
