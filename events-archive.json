@@ -2888,6 +2888,19 @@
    "time": "19:30",
    "url": "https://hultcenter.org/events/a-magical-cirque-christmas-26/",
    "type": "arts"
+  },
+  {
+   "venue": "Gill Coliseum",
+   "title": "Oregon State Beavers Mens Basketball vs. Western Oregon Wolves Mens Basketball",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://osubeavers.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "USA Net"
+    ]
+   }
   }
  ]
 }
