@@ -8745,6 +8745,92 @@
     "checked": "2026-12-28T23:07:47.238Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-30",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-30",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Temper Festival - Ages 18+",
+   "date": "2026-12-30",
+   "time": "15:00:00",
+   "url": "https://www.mlb.com/padres/schedule"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Cadillac Fringe",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/cadillac-fringe/2026-12-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Thee Heart Tones x The McCharmlys",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aeb8630c4cc0d0001459c1d",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "San Diego Gulls vs. San Jose Barracuda",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.pechangaarenasd.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/elf-the-musical-touring-san-diego-california-12-30-2026/event/0A0064DE7B183C41",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Steel Pulse - Reggae Against Racism Tour",
+   "date": "2026-12-30",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382754",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-30T00:12:57.750Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Casbah",
+   "title": "The Rightovers, Magical Animals, Bobby Ricky",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/the-rightovers-magical-animals-bobby-ricky/712329?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Led presents Club Temper with Whethan at Soma San Diego",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "url": "https://www.somasandiego.com/event/led-presents-club-temper-with-whethan-at-soma-san-diego/",
+   "type": "concert"
   }
  ]
 }
