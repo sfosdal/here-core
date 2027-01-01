@@ -586,6 +586,22 @@
    "time": "18:30",
    "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
    "type": "concert"
+  },
+  {
+   "venue": "Sullivan Arena",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. Colorado College Tigers Hockey",
+   "date": "2026-12-31",
+   "time": "18:00:00",
+   "url": "https://www.sullivanarena.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "New Year’s Eve Fireworks at 49th State Brewing",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
   }
  ]
 }
