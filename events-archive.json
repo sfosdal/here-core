@@ -26748,22 +26748,6 @@
    ]
   },
   {
-   "title": "Tango Esta Noche BEG. Class — Washington, DC",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "end": "20:00:00",
-   "stage": "Homewood Friends",
-   "url": "https://sites.google.com/site/dctangocalendar/tango-esta-noche",
-   "type": "class",
-   "venue": "Mid-Atlantic & Carolinas",
-   "tz": "America/New_York",
-   "place": "Washington, DC",
-   "geo": [
-    38.8951,
-    -77.0364
-   ]
-  },
-  {
    "title": "Pablo's Práctica — Washington, DC",
    "date": "2026-12-30",
    "time": "19:30",
@@ -26781,22 +26765,6 @@
   },
   {
    "title": "ArTS of Greater Washington Int. Class — Washington, DC",
-   "date": "2026-12-30",
-   "time": "19:30",
-   "end": "20:30:00",
-   "stage": "5608 Randolph Road",
-   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
-   "type": "class",
-   "venue": "Mid-Atlantic & Carolinas",
-   "tz": "America/New_York",
-   "place": "Washington, DC",
-   "geo": [
-    38.8951,
-    -77.0364
-   ]
-  },
-  {
-   "title": "ArTS of Greater Washington INT. Class — Washington, DC",
    "date": "2026-12-30",
    "time": "19:30",
    "end": "20:30:00",
@@ -26924,22 +26892,6 @@
    ]
   },
   {
-   "title": "ArTS of Greater Washington BEG. Class — Washington, DC",
-   "date": "2026-12-30",
-   "time": "20:30",
-   "end": "21:30:00",
-   "stage": "5608 Randolph Road",
-   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
-   "type": "class",
-   "venue": "Mid-Atlantic & Carolinas",
-   "tz": "America/New_York",
-   "place": "Washington, DC",
-   "geo": [
-    38.8951,
-    -77.0364
-   ]
-  },
-  {
    "title": "Milonga Recuerdo — New York, NY",
    "date": "2026-12-30",
    "time": "21:00",
@@ -26969,6 +26921,193 @@
    "geo": [
     42.3588,
     -71.0578
+   ]
+  },
+  {
+   "title": "New Year's Eve Milonga — Boston, MA",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://bostontango.org/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "Boston, MA",
+   "geo": [
+    42.3588,
+    -71.0578
+   ]
+  },
+  {
+   "venue": "Festivals & Marathons",
+   "title": "San Diego Tango Festival — San Diego, CA",
+   "url": "https://tangofestivals.net/location/united-states/",
+   "type": "festival",
+   "date": "2026-12-31",
+   "time": "",
+   "place": "San Diego, CA",
+   "geo": [
+    32.7157,
+    -117.1638
+   ]
+  },
+  {
+   "title": "Stony Brook Tango Practice — New York, NY",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "end": "21:30:00",
+   "stage": "Stony Brook Practice",
+   "url": "https://www.newyorktango.com/",
+   "type": "practica",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Terri's Firehouse Milonga II — New York, NY",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "end": "23:15:00",
+   "stage": "118 Ridge Avenue, Park Ridge, NJ 07656",
+   "url": "http://www.firehousetango.com",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "New Year's Eve Party by TLN & Esa! — New York, NY",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "end": "02:00:00",
+   "stage": "Ukrainian Private Ballroom",
+   "url": "https://www.newyorktango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Practica - MonTango — Montréal, QC",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "end": "22:00:00",
+   "stage": "MonTango Argentine Tango School",
+   "url": "https://www.montango.ca/milongas-pr%C3%A1cticas",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Viva Tango — New York, NY",
+   "date": "2026-12-31",
+   "time": "20:15",
+   "end": "23:00:00",
+   "stage": "45 Stockton Street, Princeton, NJ",
+   "url": "https://vivatango.org/author/vivatango/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga - Tango Club Rive Nord — Montréal, QC",
+   "date": "2026-12-31",
+   "time": "20:15",
+   "end": "00:00:00",
+   "stage": "Grand Studio",
+   "url": "https://tangoclubrivenord.com/milongas",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Seattle 29th Annual New Year's Eve Tango Ball with Live Music — Seattle, WA",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "end": "01:30:00",
+   "stage": "Dance Underground",
+   "url": "https://www.allseattletango.com/",
+   "type": "milonga",
+   "venue": "Pacific Northwest",
+   "tz": "America/Los_Angeles",
+   "place": "Seattle, WA",
+   "geo": [
+    47.6038,
+    -122.3301
+   ]
+  },
+  {
+   "title": "NYE Celebration: Esquina Style! — Austin, TX",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "end": "01:30:00",
+   "stage": "Esquina Tango",
+   "url": "https://www.esquinatango.org/nyeesquinaparty/",
+   "type": "milonga",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "New Year's Eve Black & Gold Gala — New York, NY",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "end": "02:00:00",
+   "stage": "Hungarian House",
+   "url": "https://tangoschool.nyc/nye.html",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - New Year’s Eve Celebration — Washington, DC",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "end": "04:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
    ]
   }
  ]
