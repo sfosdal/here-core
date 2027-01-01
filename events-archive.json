@@ -1971,6 +1971,50 @@
    "time": "19:05:00",
    "url": "https://www.spokanearena.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "Northern Quest",
+   "title": "Q Year's Eve",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.northernquest.com/q-years-eve",
+   "type": "concert"
+  },
+  {
+   "venue": "McCarthey Athletic Center",
+   "title": "Gonzaga vs Cornell Big Red",
+   "date": "2026-12-31",
+   "time": "17:00:00",
+   "url": "https://gozags.com/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
+  },
+  {
+   "venue": "The Fox Theater",
+   "title": "New Year’s Eve: Beethoven’s Ninth",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "url": "https://foxtheaterspokane.org/event/new-years-eve-beethovens-ninth-2/",
+   "type": "community",
+   "soldOut": true
+  },
+  {
+   "venue": "Knitting Factory",
+   "title": "Rewind: 2000s NYE Rave",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.ticketweb.com/event/rewind-2000s-nye-rave-knitting-factory-spokane-tickets/14420794",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:43:51.527Z",
+    "from": 32.86
+   }
   }
  ]
 }
