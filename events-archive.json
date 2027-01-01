@@ -463,6 +463,22 @@
    "time": "19:30",
    "url": "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/2/",
    "type": "concert"
+  },
+  {
+   "venue": "7 Cedars Casino",
+   "title": "Noon Year’s Eve",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://7cedars.com/events/noon-years-eve/",
+   "type": "concert"
+  },
+  {
+   "venue": "7 Cedars Casino",
+   "title": "New Year’s Eve Party",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://7cedars.com/events/new-years-eve-party/",
+   "type": "concert"
   }
  ]
 }
