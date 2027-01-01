@@ -1244,6 +1244,36 @@
    "time": "18:00",
    "url": "https://zoobar.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Zoo Bar",
+   "title": "Open at 10:30 for Bowl Game",
+   "date": "2026-12-31",
+   "time": "10:30",
+   "url": "https://zoobar.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Zoo Bar",
+   "title": "Sold Out! Lloyd McCarter and The Honkey Tonk Revival",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "url": "https://zoobar.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bourbon Theatre",
+   "title": "NYE Masquerade Ball w/ Petrock: Smooth Masquerader Edition",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "url": "https://www.ticketweb.com/event/nye-masquerade-ball-w-petrock-bourbon-theatre-tickets/14420694",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:44:43.514Z",
+    "from": 45.78
+   }
   }
  ]
 }

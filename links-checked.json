@@ -1,14 +1,12 @@
 {
  "links": {
-  "http://www.huskers.com": "2026-12-29",
-  "https://huskers.com/sports/volleyball/schedule": "2026-12-29",
-  "https://lincolnstars.com/": "2026-12-29",
-  "https://theroyalgrove.com/": "2026-12-29",
-  "https://www.bourbontheatre.com/calendar/": "2026-12-29",
+  "http://www.huskers.com": "2027-01-01",
+  "https://huskers.com/sports/volleyball/schedule": "2027-01-01",
+  "https://lincolnstars.com/": "2027-01-01",
+  "https://theroyalgrove.com/": "2027-01-01",
   "https://www.pinnaclebankarena.com/": "2026-12-30",
-  "https://www.pinnaclebankarena.com/events": "2026-12-29",
   "https://www.theroyalgrove.com/": "2026-12-31",
-  "https://zoobar.com/": "2026-12-29"
+  "https://zoobar.com/": "2027-01-01"
  },
  "guard": {
   "https://huskers.com/sports/football/schedule": "2026-12-29",
