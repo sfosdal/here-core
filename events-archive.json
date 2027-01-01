@@ -13347,6 +13347,186 @@
    "time": "22:00:00",
    "url": "https://www.radius-chicago.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Lincoln Hall",
+   "title": "Mr. Dave Baby Rave",
+   "date": "2026-12-31",
+   "time": "11:00",
+   "url": "https://lh-st.com/shows/12-31-2026-mr-dave-baby-rave/",
+   "type": "concert"
+  },
+  {
+   "venue": "Navy Pier",
+   "title": "Whethan",
+   "date": "2026-12-31",
+   "time": "19:00:00",
+   "url": "https://www.tixr.com/groups/navypiereventcenter/events/whethan-207828",
+   "type": "concert"
+  },
+  {
+   "venue": "Riviera Theatre",
+   "title": "Redline NYE",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://www.jamusa.com/events/detail/redline-nye-1745872",
+   "type": "concert"
+  },
+  {
+   "venue": "Ramova Theatre",
+   "title": "NYE 2027 With Roy Davis Jr.",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://www.tixr.com/groups/ramovatheatre/events/nye-2027-with-roy-davis-jr--215944",
+   "type": "concert"
+  },
+  {
+   "venue": "Color Club",
+   "title": "Party Out Of Bounds: NYE",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b0e129b19643d00013216fe",
+   "type": "concert"
+  },
+  {
+   "venue": "The Burlington",
+   "title": "New Years Grief w/ The Breathing Light // Lovers Remains // Velour Tomb // DJ Scary Lady Sarah",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b002ca82ccd4c0001974b62",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "R&B Only Live - Chicago, IL",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.universe.com/events/r-b-only-live-chicago-il-tickets-CWX3V2?ref=ticketmaster",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Greensky Bluegrass with Holly Bowling 2 Day Pass (Valid 12/30 - 12/31)",
+   "date": "2026-12-31",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/greensky-bluegrass-with-holly-bowling-2-chicago-illinois-12-31-2026/event/040064EDD0F0DC82",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:11:45.871Z",
+    "from": 119.3
+   }
+  },
+  {
+   "venue": "Park West",
+   "title": "DJ Lex",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.jamusa.com/events/detail/dj-lex-1692171",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Reggies Rooftop New Years Eve Package 2026",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.reggieslive.com/show/reggies-rooftop-new-years-eve-package-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Glotaku",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.reggieslive.com/show/glotaku/",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Shop",
+   "title": "Everywhere Between NYE",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6afdb99df671e60001e5a4d0",
+   "type": "concert"
+  },
+  {
+   "venue": "Smoke & Mirrors",
+   "title": "Mutual Rytm NYE :: Shdw + AnnĒ + Sera J [Transitions]",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aed30219180b80001d0f53b",
+   "type": "concert"
+  },
+  {
+   "venue": "Thalia Hall",
+   "title": "House Calls 'In the Round' with Paul Woolford AKA. Special Request",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/house-calls-in-the-round-thalia-hall-tickets/14407594",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:42:34.964Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "Radius",
+   "title": "D.O.D. (Ages 18 & Over w/ Valid Government ID)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.radius-chicago.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Reggies",
+   "title": "Jamiah Rogers & The Dirty Chxrch Band",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "url": "https://www.reggieslive.com/show/jamiah-rogers-the-dirty-chxrch-band/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Salt Shed",
+   "title": "Greensky Bluegrass with Holly Bowling",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/greensky-bluegrass-with-holly-bowling-chicago-illinois-12-31-2026/event/040064EDD0E9DC74",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:20:16.371Z",
+    "from": 75.7
+   }
+  },
+  {
+   "venue": "Concord Music Hall",
+   "title": "Boots NYE",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://concordmusichall.com/calendar/boots-nye/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sleeping Village",
+   "title": "Doss w/ Cfcf, Prosperity Room",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aff1e64781e620001f90b0f",
+   "type": "concert"
+  },
+  {
+   "venue": "Spybar",
+   "title": "New Years Eve 2027 ft. Bushbaby",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aed4b6d9180b800013e9623",
+   "type": "concert"
   }
  ]
 }
