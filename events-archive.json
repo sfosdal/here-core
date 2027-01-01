@@ -362,6 +362,27 @@
    "time": "19:00",
    "url": "https://www.paradisecreekbrewery.com/events/",
    "type": "community"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Utah Tech Trailblazers",
+   "date": "2026-12-31",
+   "time": "18:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Trailside Taproom",
+   "title": "Open mic!",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "url": "https://www.paradisecreekbrewery.com/events/",
+   "type": "community"
   }
  ]
 }
