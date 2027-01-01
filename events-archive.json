@@ -11891,6 +11891,85 @@
     42.4606,
     -83.1346
    ]
+  },
+  {
+   "venue": "South",
+   "title": "Southern States Mixed Doubles — Charlotte, NC",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9714",
+   "type": "sports",
+   "date": "2026-12-31",
+   "time": "",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Southern Mixed Doubles Cashspiel — Charlotte, NC",
+   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "type": "sports",
+   "date": "2026-12-31",
+   "time": "",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "Mountain & Southwest",
+   "title": "New Year's Eve Bonspiel 2027 — Golden, CO",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://denvercurlingclub.com/index.php/component/eventbooking/events/bonspiels/294-nye-27",
+   "type": "sports",
+   "soldOut": true,
+   "place": "Golden, CO",
+   "geo": [
+    39.7546,
+    -105.2206
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling — Traverse City, MI",
+   "date": "2026-12-31",
+   "time": "15:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-thurs-12-31-3pm/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "New Year's Eve Bonspiel — Ferndale, MI",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "sports",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "2027 Hogmanay Open Bonspiel — Austin, TX",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "url": "https://lonestarcurling.com/event/2027-hogmanay-open-bonspiel/",
+   "type": "sports",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
   }
  ]
 }
