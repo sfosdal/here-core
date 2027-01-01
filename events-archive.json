@@ -5447,6 +5447,90 @@
    "time": "21:00",
    "url": "https://wl.seetickets.us/event/Klangkuenstler-at-The-Concourse-Project/707883?afflky=TheConcourseProject",
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Monthly Ticket Raffle: December 2026",
+   "date": "2026-12-31",
+   "time": "00:00",
+   "url": "https://comeandtakeitproductions.com/event/monthly-ticket-raffle-december-2026/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Vegas",
+   "title": "Madchester New Years Eve at Hotel Vegas",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b0e5b5fa50039000109f08b",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Kill Tony",
+   "date": "2026-12-31",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/kill-tony-austin-texas-12-31-2026/event/3A00650DAA3A94EF",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:32:25.276Z",
+    "from": 53.6
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Spoon",
+   "date": "2026-12-31",
+   "time": "20:30:00",
+   "url": "https://www.axs.com/events/1621563/spoon-tickets?skin=acllive&_gl=1*1o8imoi*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0NMLjE3OTcyN",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "HeartByrne",
+   "date": "2026-12-31",
+   "time": "20:45:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Big NYE Party at The 13th Floor ft. Gran Moreno (Rock N’ Roll de Mexico City), Loose Springsteen (Austin’s Premier Bruce Springsteen Tribute Group!) & Brother (Danzig Tribute) + Special Guests",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af68cbd1bcff300017ddb9a",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Magoo w/ Gus Miller & The Buzz Killers",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/magoo-w-gus-miller-the-buzz-austin-texas-12-31-2026/event/3A00652AD679B71B",
+   "type": "concert",
+   "tickets": {
+    "box": 151,
+    "resale": 0,
+    "checked": "2026-12-30T01:32:29.119Z",
+    "from": 31.5
+   }
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Gorgon City (21+ Event)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://concourseproject.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Baths",
+   "title": "Marsolo",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b072c666497b500019ddd2e",
+   "type": "concert"
   }
  ]
 }
