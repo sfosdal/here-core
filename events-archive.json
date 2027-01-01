@@ -16672,6 +16672,169 @@
    "time": "23:58:00",
    "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-new-years-at-the-needle",
    "type": "community"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Laser New Year’s Eve",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/laser-nye/"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47972",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-31",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-31",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51777"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-31",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-31-2026/event/0F00651CD9DC3818",
+   "type": "arts",
+   "capacity": 3016,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T02:21:00.842Z",
+    "from": 132.6
+   }
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Torrent vs. New York Sirens",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/seattle-torrent-vs-new-york-sirens-seattle-washington-12-31-2026/event/0F00653DCD29C7E2",
+   "type": "sports",
+   "capacity": 15692,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T02:59:35.971Z",
+    "from": 38.3
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "17:15:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Werwulf",
+   "date": "2026-12-31",
+   "time": "14:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "movie": true,
+   "end": "16:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-31",
+   "time": "15:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "17:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Moulin Rouge!",
+   "date": "2026-12-31",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
+   "end": "20:07:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol: NYE Countdown with Klingons!",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-nye-countdown-with-klingons"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest New Year's Eve Celebration: CopaStetic Band",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-copastetic-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Y2K NYE",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://calendar.thecrocodile.com/shows/y2k-dance-party-31-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest New Year's Eve Celebration: Fountain of Light",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-fountain-of-light",
+   "free": true,
+   "type": "community"
   }
  ]
 }
