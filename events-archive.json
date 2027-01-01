@@ -7699,6 +7699,124 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea28be1652850001aa993f",
    "type": "concert"
+  },
+  {
+   "venue": "FPL Solar Amphitheater",
+   "title": "The Countdown Miami 2027",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "url": "https://www.bayfrontparkmiami.com/events/the-countdown-miami-2027",
+   "type": "concert"
+  },
+  {
+   "venue": "Queen Miami Beach",
+   "title": "Crimson Ball - Queen NYE '27",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6aee406cb1ce6500017ed23e",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "John Oliver",
+   "date": "2026-12-31",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/john-oliver-ft-lauderdale-florida-12-31-2026/event/0D006503C3867B92",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:19:56.365Z",
+    "from": 94.4
+   }
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "New Years Eve 2027 at Revolution/Stache",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.jointherevolution.net/concerts/new-years-eve-2026-at-revolution-stache/",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "React NYE 2027: Morse X Code",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ae2d8728294f200017be159",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "NYE 2027 ft. Rhythm Machine",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ad682824e2c3400012929d8",
+   "type": "concert"
+  },
+  {
+   "venue": "Aire",
+   "title": "New Years Eve: Gab Rhome, Aviv, Conosur, IZQ",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af6675d153c1d0001091ca1",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Dom Dolla Presents Good Fortune",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ae37fbe8bf64200012df1ae",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "Devault @ M2 Nightclub - New Year's Eve",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af2318cdbec6c00018e3de2",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Do Not Sit On NYE ft Shai T",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ad74a5e46bb100001569969",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "New Year's Eve",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6acea6ba0671d7000182aa7e",
+   "type": "concert"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Popcaan New Years Eve Concert",
+   "date": "2026-12-31",
+   "time": "22:00:00",
+   "url": "https://www.amerantbankarena.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "NYE: Dennis Cruz + DJ Harvey + The Martinez Brothers",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea29511b1d7a0001fad588",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "NYE: Lisa's Kickback",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea036373dd35000163f300",
+   "type": "concert"
   }
  ]
 }
