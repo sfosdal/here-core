@@ -8831,6 +8831,234 @@
    "time": "21:00",
    "url": "https://www.somasandiego.com/event/led-presents-club-temper-with-whethan-at-soma-san-diego/",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Massane",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://musicboxsd.com/event/15117353/this-never-happened-feat-massane-qrion-paris/",
+   "type": "concert"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "San Diego State Aztecs Mens Basketball vs. Life Pacific Warriors Men's Basketball",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/san-diego-state-aztecs-mens-basketball-san-diego-california-12-31-2026/event/0A00654CC50F7BFD",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-30T01:18:20.613Z",
+    "from": 15
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-12-31",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/elf-the-musical-touring-san-diego-california-12-31-2026/event/0A0064DE7B1D3C46",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Atomic Groove Happy Hour (2-day Ticket)",
+   "date": "2026-12-31",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/atomic-groove-happy-hour-2-belly-up-tickets/14391924",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-31T22:37:18.223Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Atomic Groove's Special Edition Thursday New Year's Eve Bash Dance Party Happy Hour",
+   "date": "2026-12-31",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/atomic-grooves-special-edition-thursday-belly-up-tickets/14391904",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:42:27.160Z",
+    "from": 31.55
+   }
+  },
+  {
+   "venue": "The Sound",
+   "title": "Tribal Seeds, Dubbest, Eureka Sound",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/tribal-seeds-dubbest-eureka-sound-the-sound-tickets/15035993",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sound",
+   "title": "Tribal Seeds with Dubbest and Eureka Sound",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tribal-seeds-with-dubbest-and-eureka-del-mar-california-12-31-2026/event/0A00650E801A75EC",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:19:00.984Z",
+    "from": 71.6
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Detroit Underground New Years Eve Celebration",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/detroit-underground-new-years-eve-celebration-san-diego-california-12-31-2026/event/0A00653787BA7388",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T00:23:14.706Z",
+    "from": 135.95
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "New Years Eve with Detroit Underground",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "url": "https://www.humphreysbackstagelive.com/event/new-years-eve-with-detroit-underground-2-2/",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "The McCharmlys x Thee Heart Tones",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "url": "https://dice.fm/event/6aeb87508dda16000107e782",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Fngrs Crssd x Proper NYE present Odd Mob + Will Clarke at Soma San Diego",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.somasandiego.com/event/fngrs-crssd-x-proper-nye-present-odd-mob-will-clarke-at-soma-san-diego/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Neon Rewind Flashback to the 80s at KELSEYS",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/neon-rewind-flashback-to-the-80s-temecula-california-12-31-2026/event/0A00656EE67CB22A",
+   "age21": true,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-30T01:19:26.161Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "NYE All Access Pass",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/nye-all-access-pass-temecula-california-12-31-2026/event/0A00656ED9D1A230",
+   "age21": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Midnight Party at 1882 Cantina",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/midnight-party-at-1882-cantina-temecula-california-12-31-2026/event/0A00656FDA1FDC2C",
+   "age21": true,
+   "tickets": {
+    "box": 25,
+    "resale": 0,
+    "checked": "2026-12-30T01:19:29.112Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Beyond the Looking Glass at The Grand Ballroom",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/beyond-the-looking-glass-at-the-temecula-california-12-31-2026/event/0A00656FD920DA68",
+   "age21": true,
+   "tickets": {
+    "box": 697,
+    "resale": 0,
+    "checked": "2026-12-30T01:19:31.150Z",
+    "from": 75
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Back to the 90's Bash at Kelsey's Loft",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/back-to-the-90s-bash-at-temecula-california-12-31-2026/event/0A00656FD9B0DB76",
+   "age21": true,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-30T01:19:36.263Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Floozies - NYE! w/ Kaipora & Bray Radbury",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.ticketweb.com/event/the-floozies-nye-belly-up-tickets/14369984",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:37:20.150Z",
+    "from": 66.55
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Starcrawler, Plague Vendor (21+)",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
