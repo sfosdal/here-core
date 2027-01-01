@@ -4199,6 +4199,53 @@
    "time": "19:30:00",
    "url": "https://www.fabulousfox.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Fabulous Fox Theatre",
+   "title": "The Great Gatsby (Touring) - Recommended for ages 10+",
+   "date": "2026-12-31",
+   "time": "13:00:00",
+   "url": "https://www.fabulousfox.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Family Arena",
+   "title": "St. Louis Ambush vs Kansas City Comets",
+   "date": "2026-12-31",
+   "time": "15:05:00",
+   "url": "https://www.ticketmaster.com/st-louis-ambush-vs-kansas-city-saint-charles-missouri-12-31-2026/event/0600654A4544AD4A",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:20:36.554Z",
+    "from": 35.85
+   }
+  },
+  {
+   "venue": "Old Rock House",
+   "title": "Mike Zito",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://oldrockhouse.com/event/mike-zito/old-rock-house/st.-louis-missouri/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Factory",
+   "title": "Ninajirachi",
+   "date": "2026-12-31",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/ninajirachi-saint-louis-missouri-12-31-2026/event/210065544D81562C",
+   "age21": true,
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-30T18:48:22.814Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:20:56.750Z",
+    "from": 65.15
+   }
   }
  ]
 }
