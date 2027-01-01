@@ -1,19 +1,19 @@
 {
  "links": {
-  "http://www.kingcenter.com/": "2026-12-29",
+  "http://www.kingcenter.com/": "2027-01-01",
   "https://ho-chunkgaming.com/": "2026-12-31",
-  "https://www.lacrossecenter.com/": "2026-12-29",
-  "https://www.lacrossecommunitytheatre.org/": "2026-12-29",
-  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/come-back": "2026-12-29",
-  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/enduring-families-project": "2026-12-29",
-  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/god-carnage": "2026-12-29",
-  "https://www.lacrossesymphony.org/event/2027-rising-stars-concerto-competition/": "2026-12-29",
-  "https://www.lacrossesymphony.org/event/rising-stars-and-the-firebird-suite/": "2026-12-29",
-  "https://www.lacrossesymphony.org/event/salute-to-the-big-band/": "2026-12-29",
-  "https://www.lacrossesymphony.org/event/sibelius-symphony-no-2/": "2026-12-29",
-  "https://www.mayociviccenter.com/events": "2026-12-29",
-  "https://www.pablocenter.org/events/": "2026-12-29",
-  "https://www.ticasino.com/events": "2026-12-29"
+  "https://www.lacrossecenter.com/": "2027-01-01",
+  "https://www.lacrossecommunitytheatre.org/": "2027-01-01",
+  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/come-back": "2027-01-01",
+  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/enduring-families-project": "2027-01-01",
+  "https://www.lacrossecommunitytheatre.org/shows/2026-2027/god-carnage": "2027-01-01",
+  "https://www.lacrossesymphony.org/event/2027-rising-stars-concerto-competition/": "2027-01-01",
+  "https://www.lacrossesymphony.org/event/rising-stars-and-the-firebird-suite/": "2027-01-01",
+  "https://www.lacrossesymphony.org/event/salute-to-the-big-band/": "2027-01-01",
+  "https://www.lacrossesymphony.org/event/sibelius-symphony-no-2/": "2027-01-01",
+  "https://www.mayociviccenter.com/events": "2027-01-01",
+  "https://www.pablocenter.org/events/": "2027-01-01",
+  "https://www.ticasino.com/events": "2027-01-01"
  },
  "guard": {
   "http://www.kingcenter.com/": "2026-12-29",
