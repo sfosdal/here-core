@@ -7583,6 +7583,67 @@
    "date": "2026-12-30",
    "time": "15:00:00",
    "url": "https://sno-isle.bibliocommons.com/events/6b0e3df4c3c08a003368a423"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Thursday Movie Nights",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.exploretock.com/the-muse-whiskey-coffee-everett",
+   "type": "bar"
+  },
+  {
+   "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs S. Puget Sound (Men's Basketball)",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://nwacsports.com/sports/mbkb/2026-27/boxscores/20261231_hl0o.xml",
+   "type": "sports"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Community Kitchen Dinner",
+   "date": "2026-12-31",
+   "time": "16:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4931"
+  },
+  {
+   "venue": "El Sid",
+   "title": "New Years Eve 2026",
+   "date": "2026-12-31",
+   "time": "19:00:00",
+   "url": "https://www.everettmusicinitiative.com/shows/nyeparty2026",
+   "type": "bar"
+  },
+  {
+   "venue": "Tulalip Resort Casino",
+   "title": "The Wolf NYE Party featuring The Chattahoochees",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/the-wolf-nye-party-featuring-the-tulalip-washington-12-31-2026/event/0F00657198087452",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:24:34.472Z",
+    "from": 84.5
+   }
+  },
+  {
+   "venue": "Tulalip Resort Casino",
+   "title": "NYE Party featuring Ten Souljers",
+   "date": "2026-12-31",
+   "time": "22:30:00",
+   "url": "https://www.ticketmaster.com/nye-party-featuring-ten-souljers-tulalip-washington-12-31-2026/event/0F006577985D3848",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 498,
+    "resale": 0,
+    "checked": "2026-12-30T01:24:37.335Z",
+    "from": 50
+   }
   }
  ]
 }
