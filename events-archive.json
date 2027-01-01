@@ -2624,6 +2624,55 @@
     "checked": "2026-12-30T01:13:26.481Z",
     "from": 19.13
    }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Park (AZ.)",
+   "date": "2026-12-31",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-park-az-omaha-nebraska-12-31-2026/event/06006542BF9F1096",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:21:16.867Z",
+    "from": 28.83
+   }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Marquette Golden Eagles",
+   "date": "2026-12-31",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-marquette-golden-eagles-omaha-nebraska-12-31-2026/event/06006549D619F058",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-30T01:21:37.115Z",
+    "from": 26
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Saxsquatch: Encore into the New Year",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/saxsquatch-encore-into-the-new-year-la-vista-nebraska-12-31-2026/event/20006555A22F5C5F",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:21:57.194Z",
+    "from": 28.45
+   }
   }
  ]
 }
