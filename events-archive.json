@@ -5231,6 +5231,94 @@
    "type": "arts",
    "status": "cancelled",
    "statusSince": "2026-11-12T18:43:27.544Z"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Spafford",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/spafford-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-31",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presented-by-milwaukee-wisconsin-12-31-2026/event/0700650BE9687481",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:26:02.473Z",
+    "from": 35.55
+   }
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Wave vs. San Diego Sockers",
+   "date": "2026-12-31",
+   "time": "15:05:00",
+   "url": "https://www.ticketmaster.com/milwaukee-wave-vs-san-diego-sockers-milwaukee-wisconsin-12-31-2026/event/070065559916699B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:26:22.613Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+   "date": "2026-12-31",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presented-by-milwaukee-wisconsin-12-31-2026/event/0700650BE96B7485",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:26:42.639Z",
+    "from": 41.8
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Seven Lions @ Stellar Spark New Year's Eve",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8459",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Transport: Dreamscape",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/transport-dreamscape/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "New Years Eve 2027 Blacklight Glow Party",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/31/newyearseve2027",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Miramar NYE ft. Artifakts, OkayJake, Shanghai Doom + More",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/miramar-nye-ft-artifakts/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Heated RivalRave New Year's Eve",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8508",
+   "type": "concert"
   }
  ]
 }
