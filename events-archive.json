@@ -2901,6 +2901,37 @@
      "USA Net"
     ]
    }
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "Token Rhymes New Years Eve Party",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://whirledpies.com/event/12-31-token-rhymes-new-years-eve-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Carmen in Concert: A New Year's Eve Celebration of 50 Years",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "url": "https://hultcenter.org/events/carmen-in-concert-new-years/",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "Dyke NYE 2027",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/dyke-nye-2027-wow-hall-tickets/15084413",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T01:37:06.709Z",
+    "from": 15.1
+   }
   }
  ]
 }
