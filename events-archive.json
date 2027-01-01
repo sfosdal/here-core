@@ -4865,6 +4865,82 @@
     "checked": "2026-12-29T01:37:04.517Z",
     "from": 74.04
    }
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Queen Kapiʻolani’s Birthday Celebration",
+   "date": "2026-12-31",
+   "time": "09:00",
+   "url": "https://www.iolanipalace.org/event/queen-kapi%ca%bbolanis-birthday-celebration/?event_date=2026-12-31",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "My Sassy Girl (4K Restoration)",
+   "date": "2026-12-31",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/my-sassy-girl-4k-restoration-18pg",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "HŌLEI Music Performance",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/holei-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "WAR",
+   "date": "2026-12-31",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/war-blue-note-hawaii-tickets/14958363",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:42:31.098Z",
+    "from": 74.04
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Tom Segura Live",
+   "date": "2026-12-31",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tom-segura-live-honolulu-hawaii-12-31-2026/event/0A0064F1E8D3ECC5",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Big Blue: NYE 2026",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://hulas.com/event/big-blue-nye/",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "NYE – Gentlemen’s Club, Shosh, Krafty Kuts",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/nye-gentlemens-club-shosh-krafty-kuts/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "WAR",
+   "date": "2026-12-31",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/war-blue-note-hawaii-tickets/14958373",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:42:32.902Z",
+    "from": 74.04
+   }
   }
  ]
 }
