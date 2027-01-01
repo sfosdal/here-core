@@ -7623,6 +7623,204 @@
     "checked": "2026-12-30T01:13:33.755Z",
     "from": 1017.79
    }
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Super Bowl LXIII",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.allegiantstadium.com/events/detail/super-bowl-lxiii",
+   "type": "sports"
+  },
+  {
+   "venue": "Voltaire",
+   "title": "NYE at Voltaire",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://voltairelv.com/event/EVE108805100020261231/nye-at-voltaire/",
+   "type": "concert"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "St. Louis Blues vs Vegas Golden Knights",
+   "date": "2026-12-31",
+   "time": "12:00",
+   "url": "https://www.t-mobilearena.com/events/detail/st-louis-blues-vs-vegas-golden-knights",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Las Vegas Bowl XXXV: Usc v Ole Miss",
+   "date": "2026-12-31",
+   "time": "12:45:00",
+   "url": "https://www.ticketmaster.com/las-vegas-bowl-xxxv-usc-v-las-vegas-nevada-12-31-2026/event/170064C5E3F7AD52",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:22:17.242Z",
+    "from": 80.85
+   }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "New Year's At Noon The Sinatra Experience with Dave Halston",
+   "date": "2026-12-31",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/new-years-at-noon-the-sinatra-las-vegas-nevada-12-31-2026/event/17006545E13C2FF3",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:22:37.449Z",
+    "from": 39.11
+   }
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "The Happy Hours",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6b0325217fa86a000129edfd",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "24 Oxford",
+   "title": "Resolution New Year’s Eve Ball",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://virginhotelslv.com/event/resolution-new-years-eve-ball/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Alex Warren: Live in Las Vegas for New Year's Eve",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-31-2026/event/39006529C1B25D7C",
+   "type": "concert",
+   "tickets": {
+    "box": 619,
+    "resale": 236,
+    "checked": "2026-12-30T01:22:41.144Z",
+    "from": 59
+   }
+  },
+  {
+   "venue": "PH Live",
+   "title": "Jeezy: The Legend of The Snowman",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jeezy-the-legend-of-the-snowman-las-vegas-nevada-12-31-2026/event/39006497FB7DE7EB",
+   "type": "concert",
+   "tickets": {
+    "box": 6,
+    "resale": 332,
+    "checked": "2026-12-30T01:22:43.656Z",
+    "from": 7633.59
+   }
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Midnight Legends",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/midnight-legends-las-vegas-nevada-12-31-2026/event/17006578AD4F2B57",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 900,
+    "resale": 0,
+    "checked": "2026-12-30T01:22:45.544Z",
+    "from": 200
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Club 90s Heated Rivalry Rave",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/club-90s-heated-rivalry-rave-las-vegas-nevada-12-31-2026/event/17006570E46BD3F8",
+   "type": "concert"
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "The Offspring",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/the-offspring-las-vegas-nevada-12-31-2026/event/1700655CBA494112",
+   "type": "concert",
+   "tickets": {
+    "box": 302,
+    "resale": 0,
+    "checked": "2026-12-30T01:23:07.537Z",
+    "from": 129.95
+   }
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Emo Night Brooklyn",
+   "date": "2026-12-31",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/emo-night-brooklyn-las-vegas-nevada-12-31-2026/event/1700655B2DD78EAF",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1800,
+    "resale": 0,
+    "checked": "2026-12-30T01:23:10.883Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "The Chelsea",
+   "title": "Journey",
+   "date": "2026-12-31",
+   "time": "21:45:00",
+   "url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:23:30.928Z",
+    "from": 750.2
+   }
+  },
+  {
+   "venue": "Sphere",
+   "title": "Backstreet Boys: Into The Millennium",
+   "date": "2026-12-31",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-31-2026/event/170064FFDB3C8CA2",
+   "type": "concert",
+   "tickets": {
+    "box": 61,
+    "resale": 818,
+    "checked": "2026-12-30T01:23:34.012Z",
+    "from": 197.5
+   }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "The Swinging Bronx Wanderers New Years Party",
+   "date": "2026-12-31",
+   "time": "22:30:00",
+   "url": "https://www.ticketmaster.com/the-swinging-bronx-wanderers-new-years-las-vegas-nevada-12-31-2026/event/17006554CC682823",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:23:54.148Z",
+    "from": 75.81
+   }
   }
  ]
 }
