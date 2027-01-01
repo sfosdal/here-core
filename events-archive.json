@@ -4762,6 +4762,50 @@
    "time": "",
    "url": "https://owlnthistle.com/live-music-schedule",
    "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "New Years Eve At Trinity",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.eventbrite.com/e/new-years-eve-at-trinity-tickets-2003690689791",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Slander (Not an Event Ticket)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-slander-not-an-seattle-washington-12-31-2026/event/0F006555F95624E7",
+   "tickets": {
+    "box": 115,
+    "resale": 0,
+    "checked": "2026-12-30T01:24:39.410Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Insomniac Presents Slander Seattle NYE (18+)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/insomniac-presents-slander-seattle-nye-18-seattle-washington-12-31-2026/event/0F006555A420A9DE",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 2666,
+    "resale": 0,
+    "checked": "2026-12-30T01:24:41.821Z",
+    "from": 105
+   }
   }
  ]
 }
