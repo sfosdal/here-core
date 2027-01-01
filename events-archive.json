@@ -704,6 +704,30 @@
    "time": "18:00",
    "url": "https://www.tixr.com/groups/volcanictheatre/events/wintervention-217003",
    "type": "concert"
+  },
+  {
+   "venue": "Domino Room",
+   "title": "The Hasbens & Call Down Thunder - NYE Party",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://layitout.evvnt.com/events/bend-nye-party-call-down-thunder-the-hasbens-12-31-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "New Years Eve with Kota Dosa",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://bendticket.com/e/belfry-nye-w-kota-dosa",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "New Years Eve w/ MiMOSA and Goopsteppa",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.tixr.com/groups/volcanictheatre/events/new-years-eve-w-mimosa-and-goopsteppa-213317",
+   "type": "concert"
   }
  ]
 }
