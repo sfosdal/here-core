@@ -6832,6 +6832,129 @@
    "time": "19:50:00",
    "url": "http://roselandpdx.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Edmonton Oil Kings",
+   "date": "2026-12-31",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-edmonton-oil-kings-portland-oregon-12-31-2026/event/0F0064FB992C73BA",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-14T01:21:34.015Z",
+    "from": 37.28
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "New Year's Eve in the Winery",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279779-new-years-eve-in-the-winery",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Blade Rave",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Hall",
+   "title": "Disco Biscuits",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.revolutionhall.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Aladdin Theater",
+   "title": "Jenny Don't and the Spurs",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.aladdin-theater.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "2000s New Year’s Eve Y2K Ball",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "The Macks",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.etix.com/ticket/p/49920507",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Glitterfox with special guests Camp Crush – New Year’s Eve",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "New Year’s Eve with My Siamese Twin",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.mcmenamins.com/events/279432-new-years-eve-with-my-siamese-twin",
+   "type": "concert"
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "The Bridge City Sinners w/ Riley Downing",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "http://roselandpdx.com/"
+  },
+  {
+   "venue": "ilani",
+   "title": "Radical Revolution",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://ilaniresort.com/events-and-promotions/schedule-of-events/cowlitz-ballroom/radical-revolution-1231/",
+   "type": "concert"
+  },
+  {
+   "venue": "Star Theater",
+   "title": "Mother NYE Drag Extravaganza starring Raja!",
+   "date": "2026-12-31",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/mother-nye-drag-extravaganza-starring-star-theater-tickets/15085803",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T01:36:04.257Z",
+    "from": 31.39
+   }
   }
  ]
 }
