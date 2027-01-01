@@ -2548,6 +2548,87 @@
     "checked": "2026-12-23T08:15:51.324Z",
     "from": 20.7
    }
+  },
+  {
+   "venue": "Barrymore Theatre",
+   "title": "Guys On Ice",
+   "date": "2026-12-31",
+   "time": "14:00",
+   "url": "https://barrymorelive.com/event/guys-on-ice-dec-31/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sylvee",
+   "title": "Black & White New Year's Eve at The Sylvee: Family Countdown",
+   "date": "2026-12-31",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/black-white-new-years-eve-at-madison-wisconsin-12-31-2026/event/07006579ADA72F19",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T23:29:32.977Z",
+    "from": 19.65
+   }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "The Kissers Irish New Year's Eve",
+   "date": "2026-12-31",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/the-kissers-irish-new-years-eve-madison-wisconsin-12-31-2026/event/07006587C2B4473B",
+   "type": "concert",
+   "tickets": {
+    "box": 45,
+    "resale": 0,
+    "checked": "2026-12-31T23:30:36.060Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "The Sylvee",
+   "title": "Black & White New Year's Eve at The Sylvee (Ages 18+)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/black-white-new-years-eve-at-madison-wisconsin-12-31-2026/event/07006579ADAD2F21",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T23:29:53.159Z",
+    "from": 48.55
+   }
+  },
+  {
+   "venue": "Majestic Theatre",
+   "title": "Granny Shot (Ages 18+)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/granny-shot-ages-18-madison-wisconsin-12-31-2026/event/0700655BD2FB6638",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T23:28:52.700Z",
+    "from": 26
+   }
+  },
+  {
+   "venue": "High Noon Saloon",
+   "title": "A Very Jerry New Year's (Ages 21+)",
+   "date": "2026-12-31",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/a-very-jerry-new-years-ages-madison-wisconsin-12-31-2026/event/0700658F90752506",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 388,
+    "resale": 0,
+    "checked": "2026-12-28T00:31:56.973Z",
+    "from": 20
+   }
   }
  ]
 }
