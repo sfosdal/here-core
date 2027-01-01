@@ -28316,6 +28316,349 @@
    "time": "23:58:00",
    "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-new-years-at-the-needle",
    "type": "community"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "New Years Eve At Trinity",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.eventbrite.com/e/new-years-eve-at-trinity-tickets-2003690689791",
+   "type": "concert"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Laser New Year’s Eve",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/laser-nye/"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47972",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-31",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-31",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51777"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-31",
+   "time": "12:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "15:20:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-31",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-31-2026/event/0F00651CD9DC3818",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T02:21:00.842Z",
+    "from": 132.6
+   }
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Torrent vs. New York Sirens",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/seattle-torrent-vs-new-york-sirens-seattle-washington-12-31-2026/event/0F00653DCD29C7E2",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-29T02:59:35.971Z",
+    "from": 38.3
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "17:15:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-31",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Werwulf",
+   "date": "2026-12-31",
+   "time": "14:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "movie": true,
+   "end": "16:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-31",
+   "time": "15:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "17:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Moulin Rouge!",
+   "date": "2026-12-31",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
+   "end": "20:07:00"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "New Year's Eve with The Long Winters",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6763349/782818708/new-year-s-eve-with-the-long-winters",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "New Years Eve with Justified",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://www.strangertickets.com/events/189483460/new-years-eve-with-justified",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "New Year's Eve with Kenny G",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8841",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling's New Year's Extravaganza",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/lucy-darlings-new-years-extravaganza-seattle-washington-12-31-2026/event/0F006545E5A6C2F4",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol: NYE Countdown with Klingons!",
+   "date": "2026-12-31",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-nye-countdown-with-klingons"
+  },
+  {
+   "venue": "The Shop",
+   "title": "Anjunabeats NYE Seattle",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6acfd544e5ae0c00017b1a39",
+   "type": "concert"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "We are closing early tonight",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/we-are-closing-early-tonight-clock-out-lounge-tickets/15101583"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Back to the 80s  - Ages 21+",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "http://nectarlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest New Year's Eve Celebration: CopaStetic Band",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-copastetic-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Neumos",
+   "title": "The Official Neumos & Barboza NYE Party!",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.neumos.com/events/detail/the-official-neumos-barboza-nye-party-tickets-1735830",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "New Year’s Eve Bollywood Dance Party w/ DJ Prashant & Friends",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.elcorazonseattle.com/shows/new-year-s-eve-bollywood-dance-party-w-dj-prashant-friends-31-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "The Glitch Mob NYE with Sam Binga",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.eventbrite.com/e/the-glitch-mob-nye-with-sam-binga-tickets-1984823079260",
+   "type": "concert"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Y2K NYE",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://calendar.thecrocodile.com/shows/y2k-dance-party-31-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Artist Home's 13th Annual NYE Bash!",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://app.opendate.io/e/artist-home-s-13th-annual-nye-bash-december-31-2026-797017",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Slander (Not an Event Ticket)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-slander-not-an-seattle-washington-12-31-2026/event/0F006555F95624E7",
+   "tickets": {
+    "box": 115,
+    "resale": 0,
+    "checked": "2026-12-30T01:24:39.410Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Insomniac Presents Slander Seattle NYE (18+)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/insomniac-presents-slander-seattle-nye-18-seattle-washington-12-31-2026/event/0F006555A420A9DE",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 2666,
+    "resale": 0,
+    "checked": "2026-12-30T01:24:41.821Z",
+    "from": 105
+   }
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Reboot: A NYE Countdown Club Night",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/reboot-a-nye-countdown-club-chop-suey-tickets/15097183",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-31T22:44:47.405Z",
+    "from": 36.82
+   }
+  },
+  {
+   "venue": "Emerald Queen Casino",
+   "title": "NYE Midnight Mix Tape featuring DJ Skribble",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/nye-midnight-mix-tape-featuring-dj-tacoma-washington-12-31-2026/event/0F006571E601DA4C",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:25:22.167Z",
+    "from": 33.5
+   }
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest New Year's Eve Celebration: Fountain of Light",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-fountain-of-light",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "NYE Bash @ Sunset w/ Constant Lovers, Anthers, Stetson Heat Seeker",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "url": "https://dice.fm/event/6ae903f4814cb70001107ee2",
+   "type": "concert"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "New Year's Eve with The Long Winters",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "url": "https://thetripledoor.net/event/6763351/782818711/new-year-s-eve-with-the-long-winters",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling's New Year's Extravaganza",
+   "date": "2026-12-31",
+   "time": "22:30:00",
+   "url": "https://www.ticketmaster.com/lucy-darlings-new-years-extravaganza-seattle-washington-12-31-2026/event/0F006545E5AEC2FD",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T22:01:41.140Z",
+    "from": 108.6
+   }
   }
  ]
 }
