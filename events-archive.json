@@ -9153,6 +9153,83 @@
    "time": "21:00",
    "url": "https://www.eddiesattic.com/event/trina-meade-co-shutem-down/",
    "type": "concert"
+  },
+  {
+   "venue": "The Loft",
+   "title": "NonsenseATL Presents: Nonsense Intergalactic NYE",
+   "date": "2026-12-31",
+   "time": "00:00",
+   "url": "https://www.centerstage-atlanta.com//events//nonsenseatl-presents-nonsense-intergalactic-nye//",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Milwaukee Bucks",
+   "date": "2026-12-31",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-milwaukee-bucks-atlanta-georgia-12-31-2026/event/0E0065059279529F",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-30T01:32:05.158Z",
+    "from": 35.1
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Sonia Leigh & Levi Lowrey’s New Year’s Eve Bash ft. Sally Jaye and Mark Miller",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "url": "https://www.eddiesattic.com/event/sonia-leigh-levi-lowreys-new-years-eve-bash-ft-sally-jaye-and-mark-miller/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Toy Factory Project",
+   "date": "2026-12-31",
+   "time": "20:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Emo Nite NYE",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.masqueradeatlanta.com/events/emo-nite-nye/",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Smith's Olde Bar New Years Eve",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://app.opendate.io/e/smith-s-olde-bar-new-year-s-eve-december-31-2026-807303",
+   "type": "concert"
+  },
+  {
+   "venue": "The Loft",
+   "title": "NonsenseATL Presents: Nonsense Intergalactic NYE",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/nonsenseatl-presents-nonsense-intergalactic-nye-atlanta-georgia-12-31-2026/event/0E006584C697BAAA",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 216,
+    "resale": 0,
+    "checked": "2026-12-29T02:14:36.612Z",
+    "from": 19.25
+   }
+  },
+  {
+   "venue": "Aisle 5",
+   "title": "Hive Mind",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "url": "https://www.aisle5atl.com/",
+   "type": "concert"
   }
  ]
 }
