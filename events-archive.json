@@ -7,6 +7,30 @@
    "time": "19:07",
    "url": "https://www.7thstreettheatre.com/event-swan-lake-a-symphony-of-lights",
    "type": "arts"
+  },
+  {
+   "venue": "7 Cedars Casino",
+   "title": "Noon Year’s Eve",
+   "date": "2026-12-31",
+   "time": "",
+   "url": "https://7cedars.com/events/noon-years-eve/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ocean Shores Convention Center",
+   "title": "New Years Eve Beach Bash",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "url": "https://tourismoceanshores.com/event/new-years-eve-beach-bash-2025/",
+   "type": "concert"
+  },
+  {
+   "venue": "7 Cedars Casino",
+   "title": "New Year’s Eve Party",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://7cedars.com/events/new-years-eve-party/",
+   "type": "concert"
   }
  ]
 }
