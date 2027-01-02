@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { pick, noonHourUtc, wranglerConfig, mapConfig, keyOf, city, list } from './cities.mjs';
+import { pick, noonHourUtc, wranglerConfig, mapConfig, keyOf, freshUrls, indexNow, city, list } from './cities.mjs';
 
 const winter = new Date(Date.UTC(2026, 11, 21));
 const summer = new Date(Date.UTC(2026, 6, 1));
@@ -46,6 +46,20 @@ test('the map has its own Worker, on the bare domain once live', () => {
 test('IndexNow key from the key file name', () => {
   assert.equal(keyOf(['index.html', 'fe2ea473c89f46282202fd67297ff630.txt']), 'fe2ea473c89f46282202fd67297ff630');
   assert.equal(keyOf(['robots.txt']), null);
+});
+
+test('IndexNow names the pages this build changed, not only the home page', () => {
+  const row = (path, day) => `  <url><loc>https://x.here.events/${path}</loc>${day ? `<lastmod>${day}</lastmod>` : ''}<changefreq>daily</changefreq></url>`;
+  const xml = `<urlset>\n${[row('', '2027-01-01'), row('venues/', '2027-01-01'), row('big-crowds/', '2027-01-01'), row('faq.html', '2026-12-30'), row('sources.html', '2026-11-24'), row('about.html', '')].join('\n')}\n<url><loc>https://other.events/</loc><lastmod>2027-01-01</lastmod></url></urlset>`;
+  assert.deepEqual(freshUrls(xml, 'x.here.events'), ['', 'venues/', 'big-crowds/', 'faq.html'].map((p) => `https://x.here.events/${p}`));
+  assert.deepEqual(freshUrls('', 'x.here.events'), ['https://x.here.events/'], 'no sitemap: the home page alone');
+});
+
+test('IndexNow body for a live city, none for one that is not', () => {
+  const n = indexNow('everett', '', { everett: { live: true } });
+  assert.deepEqual(Object.keys(n), ['host', 'key', 'urlList']);
+  assert.match(n.key, /^[0-9a-f]{32}$/);
+  assert.equal(indexNow('everett', '', { everett: { live: false } }), null);
 });
 
 test('every listed city has a folder, a zone and a host', () => {

@@ -162,10 +162,10 @@ jobs:
       - name: IndexNow ping
         continue-on-error: true
         run: |
-          eval "$(node tools/cities.mjs indexnow "$CITY")"
-          if [ -z "${host:-}" ]; then echo "$CITY is not served from Cloudflare yet: no ping"; exit 0; fi
+          node tools/cities.mjs indexnow "$CITY" "$DIR/site/sitemap.xml" > "$RUNNER_TEMP/indexnow.json"
+          if [ ! -s "$RUNNER_TEMP/indexnow.json" ]; then exit 0; fi
           curl -sS -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' \
-            -d "{\"host\":\"$host\",\"key\":\"$key\",\"urlList\":[\"https://$host/\"]}" -o /dev/null -w "indexnow $host: HTTP %{http_code}\n"
+            --data-binary @"$RUNNER_TEMP/indexnow.json" -o /dev/null -w "indexnow $CITY: HTTP %{http_code}\n"
       - name: Report calls still failing after their retries
         if: always()
         continue-on-error: true
